@@ -567,7 +567,7 @@ Overall, LiteratureExplorer appears useful for initial literature exploration. H
 
 ## 11. Use of AI tools
 
-ChatGPT was used to support evaluation planning, coding, debugging and writing. Lehmus AI was used for test set generation, reference verification and Ragas evaluation. The experiments were run locally, and the measured results are reported.
+ChatGPT was used to support coding, debugging and writing. Lehmus AI was used for test set generation, reference verification and Ragas evaluation. The experiments were run locally, and the measured results are reported.
 
 ## References
 
