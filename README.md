@@ -248,7 +248,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 scores = pd.read_csv(
-    "results/metrics/ragas_lehmus_full.csv"
+    "results/metrics/ragas_wnofibsjlomanbprgbdp_full.csv"
 )
 
 metrics = {
