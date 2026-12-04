@@ -1,0 +1,137 @@
+[
+  {
+    "evaluation_key": "0a1acf443ccccfbd97b7f03b71e81e8ba75172e608f0f3698a151b0c267ec50e",
+    "question_id": "Q001",
+    "category": "factual",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.67,
+    "repetition": 1,
+    "score": 0.88
+  },
+  {
+    "evaluation_key": "0a1acf443ccccfbd97b7f03b71e81e8ba75172e608f0f3698a151b0c267ec50e",
+    "question_id": "Q001",
+    "category": "factual",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.67,
+    "repetition": 2,
+    "score": 0.92
+  },
+  {
+    "evaluation_key": "0a1acf443ccccfbd97b7f03b71e81e8ba75172e608f0f3698a151b0c267ec50e",
+    "question_id": "Q001",
+    "category": "factual",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.67,
+    "repetition": 3,
+    "score": 0.92
+  },
+  {
+    "evaluation_key": "6645556b50f53d612c8f0e13075750309fb9318daf27316eeaa0bff7790c6167",
+    "question_id": "Q013",
+    "category": "technical",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.0,
+    "repetition": 1,
+    "score": 0.0
+  },
+  {
+    "evaluation_key": "6645556b50f53d612c8f0e13075750309fb9318daf27316eeaa0bff7790c6167",
+    "question_id": "Q013",
+    "category": "technical",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.0,
+    "repetition": 2,
+    "score": 0.0
+  },
+  {
+    "evaluation_key": "6645556b50f53d612c8f0e13075750309fb9318daf27316eeaa0bff7790c6167",
+    "question_id": "Q013",
+    "category": "technical",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.0,
+    "repetition": 3,
+    "score": 0.0
+  },
+  {
+    "evaluation_key": "6377d35c3022db4eac69232a82342d29fa03dc9d1eb109abb3dd6898c56ab34c",
+    "question_id": "Q021",
+    "category": "comparative",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.0,
+    "repetition": 1,
+    "score": 0.0
+  },
+  {
+    "evaluation_key": "6377d35c3022db4eac69232a82342d29fa03dc9d1eb109abb3dd6898c56ab34c",
+    "question_id": "Q021",
+    "category": "comparative",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.0,
+    "repetition": 2,
+    "score": 0.0
+  },
+  {
+    "evaluation_key": "6377d35c3022db4eac69232a82342d29fa03dc9d1eb109abb3dd6898c56ab34c",
+    "question_id": "Q021",
+    "category": "comparative",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.0,
+    "repetition": 3,
+    "score": 0.0
+  },
+  {
+    "evaluation_key": "d3c54d17be7cf4aced2859608a05fe66283204f4bac92316b0c9ae41afd7fa55",
+    "question_id": "Q025",
+    "category": "numerical",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 1.0,
+    "repetition": 1,
+    "score": 1.0
+  },
+  {
+    "evaluation_key": "d3c54d17be7cf4aced2859608a05fe66283204f4bac92316b0c9ae41afd7fa55",
+    "question_id": "Q025",
+    "category": "numerical",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 1.0,
+    "repetition": 2,
+    "score": 1.0
+  },
+  {
+    "evaluation_key": "d3c54d17be7cf4aced2859608a05fe66283204f4bac92316b0c9ae41afd7fa55",
+    "question_id": "Q025",
+    "category": "numerical",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 1.0,
+    "repetition": 3,
+    "score": 1.0
+  },
+  {
+    "evaluation_key": "4fcef710bd059e4d225c33831d228b322539d622b7d05a25e537c4f9859675a4",
+    "question_id": "Q030",
+    "category": "false_premise",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.6,
+    "repetition": 1,
+    "score": 0.73
+  },
+  {
+    "evaluation_key": "4fcef710bd059e4d225c33831d228b322539d622b7d05a25e537c4f9859675a4",
+    "question_id": "Q030",
+    "category": "false_premise",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.6,
+    "repetition": 2,
+    "score": 0.73
+  },
+  {
+    "evaluation_key": "4fcef710bd059e4d225c33831d228b322539d622b7d05a25e537c4f9859675a4",
+    "question_id": "Q030",
+    "category": "false_premise",
+    "judge_model": "wnofibsjlomanbprgbdp",
+    "original_score": 0.6,
+    "repetition": 3,
+    "score": 0.6
+  }
+]

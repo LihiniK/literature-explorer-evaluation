@@ -1,0 +1,14 @@
+{
+  "total_questions": 34,
+  "successful_questions": 34,
+  "valid_latency_measurements": 34,
+  "success_rate": 1.0,
+  "mean_seconds": 1.1953098264673505,
+  "median_seconds": 0.8969399000052363,
+  "std_seconds": 0.7042299372177079,
+  "p25_seconds": 0.7450997999985702,
+  "p75_seconds": 1.4682479499970214,
+  "p95_seconds": 2.4564639800082646,
+  "min_seconds": 0.5573312999913469,
+  "max_seconds": 3.7911159000068437
+}

@@ -1,0 +1,2529 @@
+[
+  {
+    "paper_id": 1,
+    "paper_ids": [
+      1
+    ],
+    "title": "Attention Is All You Need",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+    "urls": [
+      "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 2,
+    "paper_ids": [
+      2
+    ],
+    "title": "More Agents Is All You Need",
+    "url": "https://arxiv.org/abs/2402.05120",
+    "urls": [
+      "https://arxiv.org/abs/2402.05120"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 3,
+    "paper_ids": [
+      3
+    ],
+    "title": "Can AI Expand the Human Mind?",
+    "url": "https://dx.doi.org/10.1145/3748644",
+    "urls": [
+      "https://dx.doi.org/10.1145/3748644"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 4,
+    "paper_ids": [
+      4
+    ],
+    "title": "The Real Barrier to LLM Agent Usability is Agentic ROI",
+    "url": "https://arxiv.org/abs/2505.17767",
+    "urls": [
+      "https://arxiv.org/abs/2505.17767"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 5,
+    "paper_ids": [
+      5
+    ],
+    "title": "AI Agents That Matter",
+    "url": "https://arxiv.org/abs/2407.01502",
+    "urls": [
+      "https://arxiv.org/abs/2407.01502"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 6,
+    "paper_ids": [
+      6
+    ],
+    "title": "Prompt engineering as a new 21st century skill",
+    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1366434/full",
+    "urls": [
+      "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1366434/full"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 7,
+    "paper_ids": [
+      7
+    ],
+    "title": "A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities",
+    "url": "https://arxiv.org/abs/2604.11048",
+    "urls": [
+      "https://arxiv.org/abs/2604.11048"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 8,
+    "paper_ids": [
+      8
+    ],
+    "title": "A Survey on Large Language Model based Autonomous Agents",
+    "url": "https://arxiv.org/abs/2308.11432",
+    "urls": [
+      "https://arxiv.org/abs/2308.11432"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 9,
+    "paper_ids": [
+      9
+    ],
+    "title": "A qualitative shift in AI capabilities: A “bitter lesson” for human-AI interaction research?",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2949882126000046",
+    "urls": [
+      "https://www.sciencedirect.com/science/article/pii/S2949882126000046"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 10,
+    "paper_ids": [
+      10
+    ],
+    "title": "Measuring AI agent autonomy in practice",
+    "url": "https://www.anthropic.com/research/measuring-agent-autonomy",
+    "urls": [
+      "https://www.anthropic.com/research/measuring-agent-autonomy"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 11,
+    "paper_ids": [
+      11
+    ],
+    "title": "Toward Efficient Agents: Memory, Tool learning, and Planning",
+    "url": "https://arxiv.org/abs/2601.14192",
+    "urls": [
+      "https://arxiv.org/abs/2601.14192"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 12,
+    "paper_ids": [
+      12
+    ],
+    "title": "A warning about ‘model welfare’",
+    "url": "https://mustafa-suleyman.ai/a-warning-about-model-welfare",
+    "urls": [
+      "https://mustafa-suleyman.ai/a-warning-about-model-welfare"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 13,
+    "paper_ids": [
+      13
+    ],
+    "title": "The Value of Prompting Skills",
+    "url": "https://docs.iza.org/dp18871.pdf",
+    "urls": [
+      "https://docs.iza.org/dp18871.pdf"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 14,
+    "paper_ids": [
+      14
+    ],
+    "title": "Kimi K2.5: Visual Agentic Intelligence",
+    "url": "https://arxiv.org/abs/2602.02276",
+    "urls": [
+      "https://arxiv.org/abs/2602.02276"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 15,
+    "paper_ids": [
+      15
+    ],
+    "title": "Agentic AI: A Comprehensive Survey of Architectures, Applications, and Future Directions",
+    "url": "https://arxiv.org/abs/2510.25445",
+    "urls": [
+      "https://arxiv.org/abs/2510.25445"
+    ],
+    "categories": [
+      "Fundamentals"
+    ]
+  },
+  {
+    "paper_id": 16,
+    "paper_ids": [
+      16
+    ],
+    "title": "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications",
+    "url": "https://arxiv.org/abs/2402.07927",
+    "urls": [
+      "https://arxiv.org/abs/2402.07927"
+    ],
+    "categories": [
+      "Prompt Engineering/Context Engineering"
+    ]
+  },
+  {
+    "paper_id": 17,
+    "paper_ids": [
+      17,
+      37
+    ],
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "url": "https://arxiv.org/abs/2210.03629",
+    "urls": [
+      "https://arxiv.org/abs/2210.03629"
+    ],
+    "categories": [
+      "Prompt Engineering/Context Engineering",
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 18,
+    "paper_ids": [
+      18
+    ],
+    "title": "What Should We Engineer in Prompts? Training Humans in Requirement-Driven LLM Use",
+    "url": "https://doi.org/10.1145/3731756",
+    "urls": [
+      "https://doi.org/10.1145/3731756"
+    ],
+    "categories": [
+      "Prompt Engineering/Context Engineering"
+    ]
+  },
+  {
+    "paper_id": 19,
+    "paper_ids": [
+      19
+    ],
+    "title": "On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models",
+    "url": "https://arxiv.org/abs/2405.13966",
+    "urls": [
+      "https://arxiv.org/abs/2405.13966"
+    ],
+    "categories": [
+      "Prompt Engineering/Context Engineering"
+    ]
+  },
+  {
+    "paper_id": 20,
+    "paper_ids": [
+      20
+    ],
+    "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+    "url": "https://doi.org/10.1038/s41562-024-02024-1",
+    "urls": [
+      "https://doi.org/10.1038/s41562-024-02024-1"
+    ],
+    "categories": [
+      "(Design for) Human-AI Interaction"
+    ]
+  },
+  {
+    "paper_id": 21,
+    "paper_ids": [
+      21
+    ],
+    "title": "Guidelines for Human-AI Interaction",
+    "url": "https://dl.acm.org/doi/10.1145/3290605.3300233",
+    "urls": [
+      "https://dl.acm.org/doi/10.1145/3290605.3300233"
+    ],
+    "categories": [
+      "(Design for) Human-AI Interaction"
+    ]
+  },
+  {
+    "paper_id": 22,
+    "paper_ids": [
+      22
+    ],
+    "title": "Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design",
+    "url": "https://dl.acm.org/doi/10.1145/3313831.3376301",
+    "urls": [
+      "https://dl.acm.org/doi/10.1145/3313831.3376301"
+    ],
+    "categories": [
+      "(Design for) Human-AI Interaction"
+    ]
+  },
+  {
+    "paper_id": 23,
+    "paper_ids": [
+      23
+    ],
+    "title": "A model for types and levels of human interaction with automation",
+    "url": "https://ieeexplore.ieee.org/document/844354",
+    "urls": [
+      "https://ieeexplore.ieee.org/document/844354"
+    ],
+    "categories": [
+      "(Design for) Human-AI Interaction"
+    ]
+  },
+  {
+    "paper_id": 24,
+    "paper_ids": [
+      24
+    ],
+    "title": "The Metacognitive Demands and Opportunities of Generative AI",
+    "url": "https://dl.acm.org/doi/10.1145/3613904.3642902",
+    "urls": [
+      "https://dl.acm.org/doi/10.1145/3613904.3642902"
+    ],
+    "categories": [
+      "(Design for) Human-AI Interaction"
+    ]
+  },
+  {
+    "paper_id": 25,
+    "paper_ids": [
+      25
+    ],
+    "title": "Towards Mutual Theory of Mind in Human-AI Interaction: How Language Reflects What Students Perceive About a Virtual Teaching Assistant",
+    "url": "https://dl.acm.org/doi/10.1145/3411764.3445645",
+    "urls": [
+      "https://dl.acm.org/doi/10.1145/3411764.3445645"
+    ],
+    "categories": [
+      "(Design for) Human-AI Interaction"
+    ]
+  },
+  {
+    "paper_id": 26,
+    "paper_ids": [
+      26
+    ],
+    "title": "Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0007681318300387",
+    "urls": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0007681318300387"
+    ],
+    "categories": [
+      "(Design for) Human-AI Interaction"
+    ]
+  },
+  {
+    "paper_id": 27,
+    "paper_ids": [
+      27
+    ],
+    "title": "On the Theoretical Limitations of Embedding-Based Retrieval",
+    "url": "https://arxiv.org/abs/2508.21038",
+    "urls": [
+      "https://arxiv.org/abs/2508.21038"
+    ],
+    "categories": [
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  {
+    "paper_id": 28,
+    "paper_ids": [
+      28,
+      39
+    ],
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+    "url": "https://arxiv.org/pdf/2212.10496",
+    "urls": [
+      "https://arxiv.org/pdf/2212.10496",
+      "https://arxiv.org/abs/2212.10496"
+    ],
+    "categories": [
+      "Retrieval-Augmented Generation",
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 29,
+    "paper_ids": [
+      29
+    ],
+    "title": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+    "url": "https://openreview.net/forum?id=Jjr2Odj8DJ",
+    "urls": [
+      "https://openreview.net/forum?id=Jjr2Odj8DJ"
+    ],
+    "categories": [
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  {
+    "paper_id": 30,
+    "paper_ids": [
+      30
+    ],
+    "title": "Language Models Do Not Embed Numbers Continuously",
+    "url": "https://arxiv.org/abs/2510.08009",
+    "urls": [
+      "https://arxiv.org/abs/2510.08009"
+    ],
+    "categories": [
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  {
+    "paper_id": 31,
+    "paper_ids": [
+      31
+    ],
+    "title": "R-WoM: Retrieval-augmented World Model For Computer-use Agents",
+    "url": "https://arxiv.org/abs/2510.11892",
+    "urls": [
+      "https://arxiv.org/abs/2510.11892"
+    ],
+    "categories": [
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  {
+    "paper_id": 32,
+    "paper_ids": [
+      32
+    ],
+    "title": "The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling: A Survey",
+    "url": "https://arxiv.org/abs/2404.11584",
+    "urls": [
+      "https://arxiv.org/abs/2404.11584"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 33,
+    "paper_ids": [
+      33
+    ],
+    "title": "A practical guide to building agents",
+    "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+    "urls": [
+      "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 34,
+    "paper_ids": [
+      34
+    ],
+    "title": "Building effective agents",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "urls": [
+      "https://www.anthropic.com/engineering/building-effective-agents"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 35,
+    "paper_ids": [
+      35
+    ],
+    "title": "Agent Design Patterns for Assistance Systems in various Domains – a Survey",
+    "url": "https://ieeexplore.ieee.org/document/8560391",
+    "urls": [
+      "https://ieeexplore.ieee.org/document/8560391"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 36,
+    "paper_ids": [
+      36
+    ],
+    "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+    "url": "https://arxiv.org/abs/2503.09572",
+    "urls": [
+      "https://arxiv.org/abs/2503.09572"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 38,
+    "paper_ids": [
+      38
+    ],
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2303.11366",
+    "urls": [
+      "https://arxiv.org/abs/2303.11366"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 40,
+    "paper_ids": [
+      40
+    ],
+    "title": "RAAS: LLM Agentic System Architecture Search with GRPO",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_RAAS_LLM_Agentic_System_Architecture_Search_with_GRPO_CVPR_2026_paper.pdf",
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_RAAS_LLM_Agentic_System_Architecture_Search_with_GRPO_CVPR_2026_paper.pdf"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 41,
+    "paper_ids": [
+      41
+    ],
+    "title": "ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models",
+    "url": "https://arxiv.org/abs/2305.18323",
+    "urls": [
+      "https://arxiv.org/abs/2305.18323"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 42,
+    "paper_ids": [
+      42
+    ],
+    "title": "Self-Compacting Language Model Agents",
+    "url": "https://arxiv.org/abs/2606.23525",
+    "urls": [
+      "https://arxiv.org/abs/2606.23525"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 43,
+    "paper_ids": [
+      43,
+      58
+    ],
+    "title": "Agent Harness for Large Language Model Agents: A Survey",
+    "url": "https://www.preprints.org/manuscript/202604.0428/v1",
+    "urls": [
+      "https://www.preprints.org/manuscript/202604.0428/v1",
+      "https://www.preprints.org/manuscript/202604.0428"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 44,
+    "paper_ids": [
+      44
+    ],
+    "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+    "url": "https://arxiv.org/abs/2603.28052",
+    "urls": [
+      "https://arxiv.org/abs/2603.28052"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 45,
+    "paper_ids": [
+      45
+    ],
+    "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+    "url": "https://dl.acm.org/doi/10.1145/3715754",
+    "urls": [
+      "https://dl.acm.org/doi/10.1145/3715754"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 46,
+    "paper_ids": [
+      46
+    ],
+    "title": "Automated Design of Agentic Systems",
+    "url": "https://arxiv.org/abs/2408.08435",
+    "urls": [
+      "https://arxiv.org/abs/2408.08435"
+    ],
+    "categories": [
+      "Self-improvement/Evolution"
+    ]
+  },
+  {
+    "paper_id": 47,
+    "paper_ids": [
+      47
+    ],
+    "title": "AgentBreeder: Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement",
+    "url": "https://arxiv.org/abs/2502.00757",
+    "urls": [
+      "https://arxiv.org/abs/2502.00757"
+    ],
+    "categories": [
+      "Self-improvement/Evolution"
+    ]
+  },
+  {
+    "paper_id": 48,
+    "paper_ids": [
+      48
+    ],
+    "title": "CliffSearch: Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery",
+    "url": "https://arxiv.org/abs/2604.01210",
+    "urls": [
+      "https://arxiv.org/abs/2604.01210"
+    ],
+    "categories": [
+      "Self-improvement/Evolution"
+    ]
+  },
+  {
+    "paper_id": 49,
+    "paper_ids": [
+      49
+    ],
+    "title": "AgentSquare: Automatic LLM Agent Search in Modular Design Space",
+    "url": "https://arxiv.org/abs/2410.06153",
+    "urls": [
+      "https://arxiv.org/abs/2410.06153"
+    ],
+    "categories": [
+      "Self-improvement/Evolution"
+    ]
+  },
+  {
+    "paper_id": 50,
+    "paper_ids": [
+      50
+    ],
+    "title": "ABSTRAL: Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization",
+    "url": "https://arxiv.org/abs/2603.22791",
+    "urls": [
+      "https://arxiv.org/abs/2603.22791"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 51,
+    "paper_ids": [
+      51
+    ],
+    "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+    "url": "https://www.arxiv.org/abs/2510.04618",
+    "urls": [
+      "https://www.arxiv.org/abs/2510.04618"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 52,
+    "paper_ids": [
+      52
+    ],
+    "title": "Creating General User Models from Computer Use",
+    "url": "https://dl.acm.org/doi/10.1145/3746059.3747722",
+    "urls": [
+      "https://dl.acm.org/doi/10.1145/3746059.3747722"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 53,
+    "paper_ids": [
+      53
+    ],
+    "title": "Experience-Driven Exploration for Efficient API-Free AI Agents",
+    "url": "https://arxiv.org/abs/2510.15259",
+    "urls": [
+      "https://arxiv.org/abs/2510.15259"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 54,
+    "paper_ids": [
+      54
+    ],
+    "title": "Lumine: An Open Recipe for Building Generalist Agents in 3D Open Worlds",
+    "url": "https://arxiv.org/abs/2511.08892",
+    "urls": [
+      "https://arxiv.org/abs/2511.08892"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 55,
+    "paper_ids": [
+      55
+    ],
+    "title": "Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots",
+    "url": "https://doi.org/10.1007/s44230-025-00121-6",
+    "urls": [
+      "https://doi.org/10.1007/s44230-025-00121-6"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 56,
+    "paper_ids": [
+      56
+    ],
+    "title": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
+    "url": "https://arxiv.org/abs/2509.25140",
+    "urls": [
+      "https://arxiv.org/abs/2509.25140"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 57,
+    "paper_ids": [
+      57
+    ],
+    "title": "HERMES: Towards Efficient and Verifiable Mathematical Reasoning in LLMs",
+    "url": "https://arxiv.org/abs/2511.18760",
+    "urls": [
+      "https://arxiv.org/abs/2511.18760"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 59,
+    "paper_ids": [
+      59
+    ],
+    "title": "Learning from Online Videos at Inference Time for Computer-Use Agents",
+    "url": "https://arxiv.org/abs/2511.04137",
+    "urls": [
+      "https://arxiv.org/abs/2511.04137"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 60,
+    "paper_ids": [
+      60
+    ],
+    "title": "Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents",
+    "url": "https://arxiv.org/abs/2502.04392",
+    "urls": [
+      "https://arxiv.org/abs/2502.04392"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 61,
+    "paper_ids": [
+      61
+    ],
+    "title": "Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2510.26585",
+    "urls": [
+      "https://arxiv.org/abs/2510.26585"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 62,
+    "paper_ids": [
+      62
+    ],
+    "title": "Why Do Multi-Agent LLM Systems Fail?",
+    "url": "https://arxiv.org/abs/2503.13657",
+    "urls": [
+      "https://arxiv.org/abs/2503.13657"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 63,
+    "paper_ids": [
+      63
+    ],
+    "title": "Towards a Science of Scaling Agent Systems",
+    "url": "https://arxiv.org/abs/2512.08296",
+    "urls": [
+      "https://arxiv.org/abs/2512.08296"
+    ],
+    "categories": [
+      "Building Agents"
+    ]
+  },
+  {
+    "paper_id": 64,
+    "paper_ids": [
+      64
+    ],
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework",
+    "url": "https://arxiv.org/abs/2308.08155",
+    "urls": [
+      "https://arxiv.org/abs/2308.08155"
+    ],
+    "categories": [
+      "AI Agent Frameworks"
+    ]
+  },
+  {
+    "paper_id": 65,
+    "paper_ids": [
+      65
+    ],
+    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "url": "https://arxiv.org/abs/2310.03714",
+    "urls": [
+      "https://arxiv.org/abs/2310.03714"
+    ],
+    "categories": [
+      "AI Agent Frameworks"
+    ]
+  },
+  {
+    "paper_id": 66,
+    "paper_ids": [
+      66
+    ],
+    "title": "OctoTools: An Agentic Framework with Extensible Tools for Complex Reasoning",
+    "url": "https://arxiv.org/abs/2502.11271",
+    "urls": [
+      "https://arxiv.org/abs/2502.11271"
+    ],
+    "categories": [
+      "AI Agent Frameworks"
+    ]
+  },
+  {
+    "paper_id": 67,
+    "paper_ids": [
+      67
+    ],
+    "title": "Intent-Driven Network Management with Multi-Agent LLMs: The Confucius Framework",
+    "url": "https://dl.acm.org/doi/10.1145/3718958.3750537",
+    "urls": [
+      "https://dl.acm.org/doi/10.1145/3718958.3750537"
+    ],
+    "categories": [
+      "AI Agent Frameworks"
+    ]
+  },
+  {
+    "paper_id": 68,
+    "paper_ids": [
+      68
+    ],
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "url": "https://arxiv.org/abs/2304.03442",
+    "urls": [
+      "https://arxiv.org/abs/2304.03442"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 69,
+    "paper_ids": [
+      69
+    ],
+    "title": "Are LLM Agents Behaviorally Coherent? Latent Profiles for Social Simulation",
+    "url": "https://arxiv.org/abs/2509.03736v1",
+    "urls": [
+      "https://arxiv.org/abs/2509.03736v1"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 70,
+    "paper_ids": [
+      70
+    ],
+    "title": "LLM Social Simulations Are a Promising Research Method",
+    "url": "https://arxiv.org/abs/2504.02234",
+    "urls": [
+      "https://arxiv.org/abs/2504.02234"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 71,
+    "paper_ids": [
+      71
+    ],
+    "title": "LLM Agents can Autonomously Hack Websites",
+    "url": "https://arxiv.org/abs/2402.06664",
+    "urls": [
+      "https://arxiv.org/abs/2402.06664"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 72,
+    "paper_ids": [
+      72
+    ],
+    "title": "AgentSociety 2: An Integrated Research Environment for Executable Social Science",
+    "url": "https://arxiv.org/abs/2607.11895",
+    "urls": [
+      "https://arxiv.org/abs/2607.11895"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 73,
+    "paper_ids": [
+      73
+    ],
+    "title": "ChatDev: Communicative Agents for Software Development",
+    "url": "https://aclanthology.org/2024.acl-long.810.pdf",
+    "urls": [
+      "https://aclanthology.org/2024.acl-long.810.pdf"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 74,
+    "paper_ids": [
+      74
+    ],
+    "title": "Multi-Agent Collaboration via Evolving Orchestration",
+    "url": "https://arxiv.org/abs/2505.19591",
+    "urls": [
+      "https://arxiv.org/abs/2505.19591"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 75,
+    "paper_ids": [
+      75
+    ],
+    "title": "Simulating Eating Disorder Patients with LLMs: Evaluating Psychological Persona Stability in Multi-Turn Conversations",
+    "url": "https://arxiv.org/abs/2606.26109",
+    "urls": [
+      "https://arxiv.org/abs/2606.26109"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 76,
+    "paper_ids": [
+      76
+    ],
+    "title": "Simulating Teams with LLM Agents: Interactive 2D Environments for Studying Human-AI Dynamics",
+    "url": "https://arxiv.org/abs/2510.08242",
+    "urls": [
+      "https://arxiv.org/abs/2510.08242"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 77,
+    "paper_ids": [
+      77
+    ],
+    "title": "Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents",
+    "url": "https://arxiv.org/abs/2405.02957",
+    "urls": [
+      "https://arxiv.org/abs/2405.02957"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 78,
+    "paper_ids": [
+      78
+    ],
+    "title": "Whose Personae? Synthetic Persona Experiments in LLM Research and Pathways to Transparency",
+    "url": "https://openreview.net/forum?id=CoXlnmE1eb",
+    "urls": [
+      "https://openreview.net/forum?id=CoXlnmE1eb"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 79,
+    "paper_ids": [
+      79
+    ],
+    "title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+    "url": "https://arxiv.org/abs/2506.12078",
+    "urls": [
+      "https://arxiv.org/abs/2506.12078"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 80,
+    "paper_ids": [
+      80
+    ],
+    "title": "MatrAIx: Simulating the World with 8.3 Billion Persona Agents",
+    "url": "https://arxiv.org/abs/2608.04205",
+    "urls": [
+      "https://arxiv.org/abs/2608.04205"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 81,
+    "paper_ids": [
+      81
+    ],
+    "title": "Deliberate Lab: A Platform for Real-Time Human-AI Social Experiments",
+    "url": "https://arxiv.org/abs/2510.13011",
+    "urls": [
+      "https://arxiv.org/abs/2510.13011"
+    ],
+    "categories": [
+      "Applications: Simulations"
+    ]
+  },
+  {
+    "paper_id": 82,
+    "paper_ids": [
+      82
+    ],
+    "title": "The Anatomy of a Personal Health Agent",
+    "url": "https://arxiv.org/abs/2508.20148",
+    "urls": [
+      "https://arxiv.org/abs/2508.20148"
+    ],
+    "categories": [
+      "Applications: Healthcare"
+    ]
+  },
+  {
+    "paper_id": 83,
+    "paper_ids": [
+      83
+    ],
+    "title": "Towards autonomous medical artificial intelligence agents",
+    "url": "https://www.nature.com/articles/s41586-026-10675-5",
+    "urls": [
+      "https://www.nature.com/articles/s41586-026-10675-5"
+    ],
+    "categories": [
+      "Applications: Healthcare"
+    ]
+  },
+  {
+    "paper_id": 84,
+    "paper_ids": [
+      84
+    ],
+    "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+    "url": "https://arxiv.org/abs/2504.08066",
+    "urls": [
+      "https://arxiv.org/abs/2504.08066"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 85,
+    "paper_ids": [
+      85
+    ],
+    "title": "DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively",
+    "url": "https://arxiv.org/abs/2509.26603",
+    "urls": [
+      "https://arxiv.org/abs/2509.26603"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 86,
+    "paper_ids": [
+      86
+    ],
+    "title": "RhinoInsight: Improving Deep Research throughControl Mechanisms for Model Behavior and Context",
+    "url": "https://arxiv.org/abs/2511.18743",
+    "urls": [
+      "https://arxiv.org/abs/2511.18743"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 87,
+    "paper_ids": [
+      87
+    ],
+    "title": "What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity",
+    "url": "https://arxiv.org/abs/2511.15593",
+    "urls": [
+      "https://arxiv.org/abs/2511.15593"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 88,
+    "paper_ids": [
+      88
+    ],
+    "title": "Towards Execution-Grounded Automated AI Research",
+    "url": "https://arxiv.org/abs/2601.14525",
+    "urls": [
+      "https://arxiv.org/abs/2601.14525"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 89,
+    "paper_ids": [
+      89
+    ],
+    "title": "SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery",
+    "url": "https://arxiv.org/abs/2607.02807",
+    "urls": [
+      "https://arxiv.org/abs/2607.02807"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 90,
+    "paper_ids": [
+      90
+    ],
+    "title": "Recursive self-improvement of AI research agents",
+    "url": "https://arxiv.org/abs/2609.26457",
+    "urls": [
+      "https://arxiv.org/abs/2609.26457"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 91,
+    "paper_ids": [
+      91
+    ],
+    "title": "ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog",
+    "url": "https://arxiv.org/abs/2607.04438",
+    "urls": [
+      "https://arxiv.org/abs/2607.04438"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 92,
+    "paper_ids": [
+      92
+    ],
+    "title": "Reimagining research papers as interactive and reliable AI agents",
+    "url": "https://www.nature.com/articles/s41586-026-11044-y",
+    "urls": [
+      "https://www.nature.com/articles/s41586-026-11044-y"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 92,
+    "paper_ids": [
+      92
+    ],
+    "title": "Can AI agents conduct open-ended AI research? Early evidence from two case studies",
+    "url": "https://arxiv.org/abs/2607.27191",
+    "urls": [
+      "https://arxiv.org/abs/2607.27191"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 93,
+    "paper_ids": [
+      93
+    ],
+    "title": "ScienceFlow: A long-horizon agent for ML research, scientific discovery and beyond",
+    "url": "https://arxiv.org/abs/2608.14354",
+    "urls": [
+      "https://arxiv.org/abs/2608.14354"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 94,
+    "paper_ids": [
+      94
+    ],
+    "title": "What Happens During Autonomous Deep Research After the User Steps Away?",
+    "url": "https://arxiv.org/abs/2609.33509",
+    "urls": [
+      "https://arxiv.org/abs/2609.33509"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 95,
+    "paper_ids": [
+      95
+    ],
+    "title": "SlideGen: Collaborative Multimodal Agents for Scientific Slide Generation",
+    "url": "https://arxiv.org/abs/2512.04529",
+    "urls": [
+      "https://arxiv.org/abs/2512.04529"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 96,
+    "paper_ids": [
+      96
+    ],
+    "title": "Clarus: Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration",
+    "url": "https://arxiv.org/abs/2606.30246",
+    "urls": [
+      "https://arxiv.org/abs/2606.30246"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 97,
+    "paper_ids": [
+      97
+    ],
+    "title": "PaperBanana: Automating Academic Illustration for AI Scientists",
+    "url": "https://arxiv.org/abs/2601.23265",
+    "urls": [
+      "https://arxiv.org/abs/2601.23265"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 98,
+    "paper_ids": [
+      98
+    ],
+    "title": "Democratizing AI scientists using ToolUniverse",
+    "url": "https://arxiv.org/abs/2509.23426",
+    "urls": [
+      "https://arxiv.org/abs/2509.23426"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 99,
+    "paper_ids": [
+      99
+    ],
+    "title": "OmniScientist: An Omni-Modal Omni-Discipline AI Scientist",
+    "url": "https://arxiv.org/abs/2608.13558",
+    "urls": [
+      "https://arxiv.org/abs/2608.13558"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 100,
+    "paper_ids": [
+      100
+    ],
+    "title": "SciToolAgent: A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration",
+    "url": "https://arxiv.org/abs/2507.20280",
+    "urls": [
+      "https://arxiv.org/abs/2507.20280"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 101,
+    "paper_ids": [
+      101
+    ],
+    "title": "A Survey of Vibe Coding with Large Language Models",
+    "url": "https://arxiv.org/abs/2510.12399",
+    "urls": [
+      "https://arxiv.org/abs/2510.12399"
+    ],
+    "categories": [
+      "Applications: Software Development"
+    ]
+  },
+  {
+    "paper_id": 102,
+    "paper_ids": [
+      102
+    ],
+    "title": "Answering Developer Questions with Annotated Agent-Discovered Program Traces",
+    "url": "https://dl.acm.org/doi/10.1145/3746059.3747652",
+    "urls": [
+      "https://dl.acm.org/doi/10.1145/3746059.3747652"
+    ],
+    "categories": [
+      "Applications: Software Development"
+    ]
+  },
+  {
+    "paper_id": 103,
+    "paper_ids": [
+      103
+    ],
+    "title": "A Survey of Data Agents: Emerging Paradigm or Overstated Hype?",
+    "url": "https://arxiv.org/abs/2510.23587",
+    "urls": [
+      "https://arxiv.org/abs/2510.23587"
+    ],
+    "categories": [
+      "Applications: Data Science"
+    ]
+  },
+  {
+    "paper_id": 104,
+    "paper_ids": [
+      104
+    ],
+    "title": "Exploring the role of large language models in the scientiﬁc method: from hypothesis to discovery",
+    "url": "https://doi.org/10.1038/s44387-025-00019-5",
+    "urls": [
+      "https://doi.org/10.1038/s44387-025-00019-5"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 105,
+    "paper_ids": [
+      105
+    ],
+    "title": "SCP: Accelerating Discovery with a Global Web of Autonomous Scientific Agents",
+    "url": "https://arxiv.org/abs/2512.24189",
+    "urls": [
+      "https://arxiv.org/abs/2512.24189"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 106,
+    "paper_ids": [
+      106
+    ],
+    "title": "LLM Agents as Social Scientists: A Human–AI Collaborative Platform for Social Science Automation",
+    "url": "https://arxiv.org/abs/2604.01520",
+    "urls": [
+      "https://arxiv.org/abs/2604.01520"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 107,
+    "paper_ids": [
+      107
+    ],
+    "title": "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation",
+    "url": "https://arxiv.org/abs/2610.04074",
+    "urls": [
+      "https://arxiv.org/abs/2610.04074"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 108,
+    "paper_ids": [
+      108
+    ],
+    "title": "PARNESS: A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cross-Run Knowledge Accumulation",
+    "url": "https://arxiv.org/abs/2605.05258",
+    "urls": [
+      "https://arxiv.org/abs/2605.05258"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 109,
+    "paper_ids": [
+      109
+    ],
+    "title": "AgenticData: An Agentic Data Analytics System for Heterogeneous Data",
+    "url": "https://arxiv.org/abs/2508.05002",
+    "urls": [
+      "https://arxiv.org/abs/2508.05002"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 110,
+    "paper_ids": [
+      110
+    ],
+    "title": "Apodex 1.1: Scaling Agentic Intelligence for Complex Work",
+    "url": "https://arxiv.org/abs/2608.23283",
+    "urls": [
+      "https://arxiv.org/abs/2608.23283"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 111,
+    "paper_ids": [
+      111
+    ],
+    "title": "Bilevel Autoresearch: Meta-Autoresearching Itself",
+    "url": "https://arxiv.org/abs/2603.23420",
+    "urls": [
+      "https://arxiv.org/abs/2603.23420"
+    ],
+    "categories": [
+      "Applications: Analytics"
+    ]
+  },
+  {
+    "paper_id": 112,
+    "paper_ids": [
+      112
+    ],
+    "title": "Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts",
+    "url": "https://arxiv.org/pdf/2601.03315",
+    "urls": [
+      "https://arxiv.org/pdf/2601.03315"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 113,
+    "paper_ids": [
+      113
+    ],
+    "title": "EduAgentQG: A Multi-Agent Workflow Framework for Personalized Question Generation",
+    "url": "https://arxiv.org/abs/2511.11635",
+    "urls": [
+      "https://arxiv.org/abs/2511.11635"
+    ],
+    "categories": [
+      "Applications: Education"
+    ]
+  },
+  {
+    "paper_id": 114,
+    "paper_ids": [
+      114
+    ],
+    "title": "Can AI Prompt Humans? Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awareness",
+    "url": "https://arxiv.org/abs/2409.08486",
+    "urls": [
+      "https://arxiv.org/abs/2409.08486"
+    ],
+    "categories": [
+      "Applications: Games"
+    ]
+  },
+  {
+    "paper_id": 115,
+    "paper_ids": [
+      115
+    ],
+    "title": "LARP: Language-Agent Role Play for Open-World Games",
+    "url": "https://arxiv.org/abs/2312.17653",
+    "urls": [
+      "https://arxiv.org/abs/2312.17653"
+    ],
+    "categories": [
+      "Applications: Games"
+    ]
+  },
+  {
+    "paper_id": 116,
+    "paper_ids": [
+      116
+    ],
+    "title": "Can Large Language Models Serve as Data Analysts? A Multi-Agent Assisted Approach for Qualitative Data Analysis",
+    "url": "https://arxiv.org/abs/2402.01386",
+    "urls": [
+      "https://arxiv.org/abs/2402.01386"
+    ],
+    "categories": [
+      "Applications: Data Science"
+    ]
+  },
+  {
+    "paper_id": 117,
+    "paper_ids": [
+      117
+    ],
+    "title": "RedAgent: An Autonomous Agent for Context-aware Red Teaming of LLM Jailbreaks",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11397286",
+    "urls": [
+      "https://ieeexplore.ieee.org/abstract/document/11397286"
+    ],
+    "categories": [
+      "Applications: Security"
+    ]
+  },
+  {
+    "paper_id": 118,
+    "paper_ids": [
+      118
+    ],
+    "title": "Agents of Chaos",
+    "url": "https://arxiv.org/abs/2602.20021",
+    "urls": [
+      "https://arxiv.org/abs/2602.20021"
+    ],
+    "categories": [
+      "Applications: Security"
+    ]
+  },
+  {
+    "paper_id": 119,
+    "paper_ids": [
+      119
+    ],
+    "title": "A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics",
+    "url": "https://arxiv.org/abs/2512.23372",
+    "urls": [
+      "https://arxiv.org/abs/2512.23372"
+    ],
+    "categories": [
+      "Applications: Analytics"
+    ]
+  },
+  {
+    "paper_id": 120,
+    "paper_ids": [
+      120
+    ],
+    "title": "Context Engineering for AI Agents in Open-Source Software",
+    "url": "https://arxiv.org/abs/2510.21413",
+    "urls": [
+      "https://arxiv.org/abs/2510.21413"
+    ],
+    "categories": [
+      "Applications: Software Development"
+    ]
+  },
+  {
+    "paper_id": 121,
+    "paper_ids": [
+      121
+    ],
+    "title": "Cradle: Empowering Foundation Agents towards General Computer Control",
+    "url": "https://openreview.net/forum?id=6CAgbrjHTc",
+    "urls": [
+      "https://openreview.net/forum?id=6CAgbrjHTc"
+    ],
+    "categories": [
+      "Applications: Computer Use"
+    ]
+  },
+  {
+    "paper_id": 122,
+    "paper_ids": [
+      122
+    ],
+    "title": "Confucius Code Agent: An Open-sourced AI Software Engineer at Industrial Scale",
+    "url": "https://arxiv.org/abs/2512.10398",
+    "urls": [
+      "https://arxiv.org/abs/2512.10398"
+    ],
+    "categories": [
+      "Applications: Software Development"
+    ]
+  },
+  {
+    "paper_id": 123,
+    "paper_ids": [
+      123
+    ],
+    "title": "Data Interpreter: An LLM Agent For Data Science",
+    "url": "https://arxiv.org/abs/2402.18679",
+    "urls": [
+      "https://arxiv.org/abs/2402.18679"
+    ],
+    "categories": [
+      "Applications: Data Science"
+    ]
+  },
+  {
+    "paper_id": 124,
+    "paper_ids": [
+      124
+    ],
+    "title": "Autodata: An agentic data scientist to create high quality synthetic data",
+    "url": "https://arxiv.org/abs/2606.25996",
+    "urls": [
+      "https://arxiv.org/abs/2606.25996"
+    ],
+    "categories": [
+      "Applications: Synthetic Data"
+    ]
+  },
+  {
+    "paper_id": 125,
+    "paper_ids": [
+      125
+    ],
+    "title": "ChoiceMates: Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions",
+    "url": "https://arxiv.org/abs/2310.01331",
+    "urls": [
+      "https://arxiv.org/abs/2310.01331"
+    ],
+    "categories": [
+      "Applications: Decision-Making"
+    ]
+  },
+  {
+    "paper_id": 126,
+    "paper_ids": [
+      126
+    ],
+    "title": "Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques",
+    "url": "https://aclanthology.org/2024.arabicnlp-1.2/",
+    "urls": [
+      "https://aclanthology.org/2024.arabicnlp-1.2/"
+    ],
+    "categories": [
+      "Applications: Healthcare"
+    ]
+  },
+  {
+    "paper_id": 127,
+    "paper_ids": [
+      127
+    ],
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "url": "https://arxiv.org/abs/2305.16291",
+    "urls": [
+      "https://arxiv.org/abs/2305.16291"
+    ],
+    "categories": [
+      "Applications: Embodied Agents"
+    ]
+  },
+  {
+    "paper_id": 128,
+    "paper_ids": [
+      128
+    ],
+    "title": "The potential existential threat of large language models to online survey research",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.2518075122",
+    "urls": [
+      "https://www.pnas.org/doi/10.1073/pnas.2518075122"
+    ],
+    "categories": [
+      "Applications: Survey Research"
+    ]
+  },
+  {
+    "paper_id": 129,
+    "paper_ids": [
+      129
+    ],
+    "title": "Surfer 2: The Next Generation of Cross-Platform Computer Use Agents",
+    "url": "https://arxiv.org/abs/2510.19949",
+    "urls": [
+      "https://arxiv.org/abs/2510.19949"
+    ],
+    "categories": [
+      "Applications: Computer Use"
+    ]
+  },
+  {
+    "paper_id": 130,
+    "paper_ids": [
+      130
+    ],
+    "title": "From Generation to Attribution: Music AI Agent Architectures for the Post-Streaming Era",
+    "url": "https://arxiv.org/abs/2510.20276",
+    "urls": [
+      "https://arxiv.org/abs/2510.20276"
+    ],
+    "categories": [
+      "Applications: Music"
+    ]
+  },
+  {
+    "paper_id": 131,
+    "paper_ids": [
+      131
+    ],
+    "title": "ShadAR: Real-time Prompting On-demand Visual Augmentation in Augmented Reality",
+    "url": "https://arxiv.org/abs/2610.19998",
+    "urls": [
+      "https://arxiv.org/abs/2610.19998"
+    ],
+    "categories": [
+      "Applications: Augmented Reality"
+    ]
+  },
+  {
+    "paper_id": 132,
+    "paper_ids": [
+      132
+    ],
+    "title": "ReviewerToo: Should AI Join The Program Committee? A Look At The Future of Peer Review",
+    "url": "https://arxiv.org/abs/2510.08867",
+    "urls": [
+      "https://arxiv.org/abs/2510.08867"
+    ],
+    "categories": [
+      "Applications: Science"
+    ]
+  },
+  {
+    "paper_id": 133,
+    "paper_ids": [
+      133
+    ],
+    "title": "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment",
+    "url": "https://arxiv.org/abs/2303.16634",
+    "urls": [
+      "https://arxiv.org/abs/2303.16634"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 134,
+    "paper_ids": [
+      134
+    ],
+    "title": "Humanity's Last Exam",
+    "url": "https://arxiv.org/abs/2501.14249",
+    "urls": [
+      "https://arxiv.org/abs/2501.14249"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 135,
+    "paper_ids": [
+      135
+    ],
+    "title": "Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents",
+    "url": "https://arxiv.org/abs/2502.15840",
+    "urls": [
+      "https://arxiv.org/abs/2502.15840"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 136,
+    "paper_ids": [
+      136
+    ],
+    "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
+    "url": "https://arxiv.org/abs/2510.11977",
+    "urls": [
+      "https://arxiv.org/abs/2510.11977"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 137,
+    "paper_ids": [
+      137
+    ],
+    "title": "Self-Preference Bias in LLM-As-A-Judge",
+    "url": "https://arxiv.org/abs/2410.21819",
+    "urls": [
+      "https://arxiv.org/abs/2410.21819"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 138,
+    "paper_ids": [
+      138
+    ],
+    "title": "Agent-as-a-Judge: Evaluating Agents with Agents",
+    "url": "https://openreview.net/forum?id=DeVm3YUnpj",
+    "urls": [
+      "https://openreview.net/forum?id=DeVm3YUnpj"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 139,
+    "paper_ids": [
+      139
+    ],
+    "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+    "url": "https://arxiv.org/abs/2212.09251",
+    "urls": [
+      "https://arxiv.org/abs/2212.09251"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 140,
+    "paper_ids": [
+      140
+    ],
+    "title": "τ2-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+    "url": "https://arxiv.org/pdf/2506.07982",
+    "urls": [
+      "https://arxiv.org/pdf/2506.07982"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 141,
+    "paper_ids": [
+      141
+    ],
+    "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+    "url": "https://arxiv.org/abs/2602.12670",
+    "urls": [
+      "https://arxiv.org/abs/2602.12670"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 142,
+    "paper_ids": [
+      142
+    ],
+    "title": "AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite",
+    "url": "https://arxiv.org/abs/2510.21652",
+    "urls": [
+      "https://arxiv.org/abs/2510.21652"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 143,
+    "paper_ids": [
+      143
+    ],
+    "title": "Agents' Last Exam",
+    "url": "https://arxiv.org/abs/2606.05405",
+    "urls": [
+      "https://arxiv.org/abs/2606.05405"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 144,
+    "paper_ids": [
+      144
+    ],
+    "title": "Stop Comparing LLM Agents Without Disclosing the Harness",
+    "url": "https://arxiv.org/abs/2605.23950",
+    "urls": [
+      "https://arxiv.org/abs/2605.23950"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 145,
+    "paper_ids": [
+      145
+    ],
+    "title": "Harness-Bench: Measuring Harness Effects across Models in Realistic Agent Workflows",
+    "url": "https://arxiv.org/abs/2605.27922",
+    "urls": [
+      "https://arxiv.org/abs/2605.27922"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 146,
+    "paper_ids": [
+      146
+    ],
+    "title": "EU-Agent-Bench: Measuring Illegal Behavior of LLM Agents Under EU Law",
+    "url": "https://arxiv.org/abs/2510.21524",
+    "urls": [
+      "https://arxiv.org/abs/2510.21524"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 147,
+    "paper_ids": [
+      147
+    ],
+    "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+    "url": "https://arxiv.org/abs/2601.11868",
+    "urls": [
+      "https://arxiv.org/abs/2601.11868"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 148,
+    "paper_ids": [
+      148
+    ],
+    "title": "Magentic Marketplace: An Open-Source Environment for Studying Agentic Markets",
+    "url": "https://arxiv.org/abs/2510.25779",
+    "urls": [
+      "https://arxiv.org/abs/2510.25779"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 149,
+    "paper_ids": [
+      149
+    ],
+    "title": "Test-Driven AI Agent Definition (TDAD): Compiling Tool-Using Agents from Behavioral Specifications",
+    "url": "https://arxiv.org/abs/2603.08806",
+    "urls": [
+      "https://arxiv.org/abs/2603.08806"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 150,
+    "paper_ids": [
+      150
+    ],
+    "title": "SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale",
+    "url": "https://arxiv.org/abs/2602.23866",
+    "urls": [
+      "https://arxiv.org/abs/2602.23866"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 151,
+    "paper_ids": [
+      151
+    ],
+    "title": "CreativityBench: Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing",
+    "url": "https://arxiv.org/abs/2605.02910",
+    "urls": [
+      "https://arxiv.org/abs/2605.02910"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 152,
+    "paper_ids": [
+      152
+    ],
+    "title": "RescueBench: Can Embodied Agents Save Lives in the Wild?",
+    "url": "https://arxiv.org/abs/2606.01848",
+    "urls": [
+      "https://arxiv.org/abs/2606.01848"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 153,
+    "paper_ids": [
+      153
+    ],
+    "title": "Agents Are Systems, Not Models: Rethinking Agentic Evaluation",
+    "url": "https://arxiv.org/abs/2610.01618",
+    "urls": [
+      "https://arxiv.org/abs/2610.01618"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 154,
+    "paper_ids": [
+      154
+    ],
+    "title": "Task Contamination: Language Models May Not Be Few-Shot Anymore",
+    "url": "https://arxiv.org/abs/2312.16337",
+    "urls": [
+      "https://arxiv.org/abs/2312.16337"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 155,
+    "paper_ids": [
+      155
+    ],
+    "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+    "url": "https://arxiv.org/abs/2307.13854",
+    "urls": [
+      "https://arxiv.org/abs/2307.13854"
+    ],
+    "categories": [
+      "Evaluating Agents"
+    ]
+  },
+  {
+    "paper_id": 156,
+    "paper_ids": [
+      156
+    ],
+    "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+    "url": "https://arxiv.org/abs/2401.05566",
+    "urls": [
+      "https://arxiv.org/abs/2401.05566"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 157,
+    "paper_ids": [
+      157
+    ],
+    "title": "Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2410.07283",
+    "urls": [
+      "https://arxiv.org/abs/2410.07283"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 158,
+    "paper_ids": [
+      158
+    ],
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html",
+    "urls": [
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 159,
+    "paper_ids": [
+      159
+    ],
+    "title": "Evaluating LLM Safety Across Child Development Stages: A Simulated Agent Approach",
+    "url": "https://arxiv.org/abs/2510.05484",
+    "urls": [
+      "https://arxiv.org/abs/2510.05484"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 160,
+    "paper_ids": [
+      160
+    ],
+    "title": "Can Large Language Models Develop Gambling Addiction?",
+    "url": "https://arxiv.org/abs/2509.22818",
+    "urls": [
+      "https://arxiv.org/abs/2509.22818"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 161,
+    "paper_ids": [
+      161
+    ],
+    "title": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
+    "url": "https://arxiv.org/abs/2507.11473",
+    "urls": [
+      "https://arxiv.org/abs/2507.11473"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 162,
+    "paper_ids": [
+      162
+    ],
+    "title": "Agent2Agent Threats in Safety-Critical LLM Assistants: A Human-Centric Taxonomy",
+    "url": "https://arxiv.org/abs/2602.05877",
+    "urls": [
+      "https://arxiv.org/abs/2602.05877"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 163,
+    "paper_ids": [
+      163
+    ],
+    "title": "AI Agent Traps",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6372438",
+    "urls": [
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6372438"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 164,
+    "paper_ids": [
+      164
+    ],
+    "title": "MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents",
+    "url": "https://openreview.net/forum?id=gt1MmGaKdZ",
+    "urls": [
+      "https://openreview.net/forum?id=gt1MmGaKdZ"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 165,
+    "paper_ids": [
+      165
+    ],
+    "title": "Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs",
+    "url": "https://arxiv.org/abs/2603.24511",
+    "urls": [
+      "https://arxiv.org/abs/2603.24511"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 166,
+    "paper_ids": [
+      166
+    ],
+    "title": "The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies",
+    "url": "https://arxiv.org/abs/2407.19354",
+    "urls": [
+      "https://arxiv.org/abs/2407.19354"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 167,
+    "paper_ids": [
+      167
+    ],
+    "title": "AI Agents Enable Adaptive Computer Worms",
+    "url": "https://arxiv.org/abs/2606.03811",
+    "urls": [
+      "https://arxiv.org/abs/2606.03811"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 168,
+    "paper_ids": [
+      168
+    ],
+    "title": "Ctrl-Z: Controlling AI Agents via Resampling",
+    "url": "https://arxiv.org/abs/2504.10374",
+    "urls": [
+      "https://arxiv.org/abs/2504.10374"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 169,
+    "paper_ids": [
+      169
+    ],
+    "title": "MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval",
+    "url": "https://arxiv.org/abs/2512.16962",
+    "urls": [
+      "https://arxiv.org/abs/2512.16962"
+    ],
+    "categories": [
+      "Challenges: Safety and Security"
+    ]
+  },
+  {
+    "paper_id": 170,
+    "paper_ids": [
+      170
+    ],
+    "title": "Towards Understanding Sycophancy in Language Models",
+    "url": "https://arxiv.org/abs/2310.13548",
+    "urls": [
+      "https://arxiv.org/abs/2310.13548"
+    ],
+    "categories": [
+      "Challenges: Other"
+    ]
+  },
+  {
+    "paper_id": 171,
+    "paper_ids": [
+      171
+    ],
+    "title": "Ethical Coordination of LLM Multi-Agent Systems",
+    "url": "https://www.mdpi.com/2079-9292/15/11/2278",
+    "urls": [
+      "https://www.mdpi.com/2079-9292/15/11/2278"
+    ],
+    "categories": [
+      "Challenges: Other"
+    ]
+  },
+  {
+    "paper_id": 172,
+    "paper_ids": [
+      172
+    ],
+    "title": "AI bots are flooding researchers with requests for money and time",
+    "url": "https://www.nature.com/articles/d41586-026-03005-2",
+    "urls": [
+      "https://www.nature.com/articles/d41586-026-03005-2"
+    ],
+    "categories": [
+      "Challenges: Other"
+    ]
+  },
+  {
+    "paper_id": 173,
+    "paper_ids": [
+      173
+    ],
+    "title": "Tool Receipts, Not Zero-Knowledge Proofs: Practical Hallucination Detection for AI Agents",
+    "url": "https://arxiv.org/abs/2603.10060",
+    "urls": [
+      "https://arxiv.org/abs/2603.10060"
+    ],
+    "categories": [
+      "Challenges: Other"
+    ]
+  },
+  {
+    "paper_id": 174,
+    "paper_ids": [
+      174
+    ],
+    "title": "WOLF: Werewolf-based Observations for LLM Deception and Falsehoods",
+    "url": "https://openreview.net/forum?id=ERw9r7wPzl",
+    "urls": [
+      "https://openreview.net/forum?id=ERw9r7wPzl"
+    ],
+    "categories": [
+      "Challenges: Other"
+    ]
+  },
+  {
+    "paper_id": 175,
+    "paper_ids": [
+      175
+    ],
+    "title": "Emergence of human-like polarization among large language model agents",
+    "url": "https://arxiv.org/abs/2501.05171",
+    "urls": [
+      "https://arxiv.org/abs/2501.05171"
+    ],
+    "categories": [
+      "Emergent Abilities and World Models"
+    ]
+  },
+  {
+    "paper_id": 176,
+    "paper_ids": [
+      176
+    ],
+    "title": "Emergent Abilities of Large Language Models",
+    "url": "https://arxiv.org/abs/2206.07682",
+    "urls": [
+      "https://arxiv.org/abs/2206.07682"
+    ],
+    "categories": [
+      "Emergent Abilities and World Models"
+    ]
+  },
+  {
+    "paper_id": 177,
+    "paper_ids": [
+      177
+    ],
+    "title": "Molt Dynamics: Emergent Social Phenomena in Autonomous AI Agent Populations",
+    "url": "https://arxiv.org/abs/2603.03555",
+    "urls": [
+      "https://arxiv.org/abs/2603.03555"
+    ],
+    "categories": [
+      "Emergent Abilities and World Models"
+    ]
+  },
+  {
+    "paper_id": 178,
+    "paper_ids": [
+      178
+    ],
+    "title": "Are Emergent Abilities in Large Language Models just In-Context Learning?",
+    "url": "https://aclanthology.org/2024.acl-long.279/",
+    "urls": [
+      "https://aclanthology.org/2024.acl-long.279/"
+    ],
+    "categories": [
+      "Emergent Abilities and World Models"
+    ]
+  },
+  {
+    "paper_id": 179,
+    "paper_ids": [
+      179
+    ],
+    "title": "Latent Collaboration in Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2511.20639",
+    "urls": [
+      "https://arxiv.org/abs/2511.20639"
+    ],
+    "categories": [
+      "Emergent Abilities and World Models"
+    ]
+  },
+  {
+    "paper_id": 180,
+    "paper_ids": [
+      180
+    ],
+    "title": "Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond",
+    "url": "https://arxiv.org/abs/2604.22748",
+    "urls": [
+      "https://arxiv.org/abs/2604.22748"
+    ],
+    "categories": [
+      "Emergent Abilities and World Models"
+    ]
+  },
+  {
+    "paper_id": 181,
+    "paper_ids": [
+      181
+    ],
+    "title": "The Ethics of Advanced AI Assistants",
+    "url": "https://arxiv.org/abs/2404.16244",
+    "urls": [
+      "https://arxiv.org/abs/2404.16244"
+    ],
+    "categories": [
+      "Ethics"
+    ]
+  },
+  {
+    "paper_id": 182,
+    "paper_ids": [
+      182
+    ],
+    "title": "We need a new ethics for a world of AI agents",
+    "url": "https://www.nature.com/articles/d41586-025-02454-5",
+    "urls": [
+      "https://www.nature.com/articles/d41586-025-02454-5"
+    ],
+    "categories": [
+      "Ethics"
+    ]
+  }
+]

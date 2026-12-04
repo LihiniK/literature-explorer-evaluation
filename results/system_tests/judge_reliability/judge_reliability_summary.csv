@@ -1,0 +1,6 @@
+question_id,category,original_score,mean_score,std_score,min_score,max_score,valid_repetitions,score_range,absolute_mean_difference
+Q001,factual,0.67,0.9066666666666667,0.023094010767585042,0.88,0.92,3,0.040000000000000036,0.2366666666666667
+Q013,technical,0.0,0.0,0.0,0.0,0.0,3,0.0,0.0
+Q021,comparative,0.0,0.0,0.0,0.0,0.0,3,0.0,0.0
+Q025,numerical,1.0,1.0,0.0,1.0,1.0,3,0.0,0.0
+Q030,false_premise,0.6,0.6866666666666666,0.07505553499465135,0.6,0.73,3,0.13,0.08666666666666667

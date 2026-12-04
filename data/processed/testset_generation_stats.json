@@ -1,0 +1,32 @@
+{
+  "factual": {
+    "target": 10,
+    "accepted": 10,
+    "attempts": 27,
+    "rejected": 17
+  },
+  "technical": {
+    "target": 10,
+    "accepted": 10,
+    "attempts": 20,
+    "rejected": 10
+  },
+  "comparative": {
+    "target": 8,
+    "accepted": 2,
+    "attempts": 40,
+    "rejected": 38
+  },
+  "numerical": {
+    "target": 6,
+    "accepted": 6,
+    "attempts": 18,
+    "rejected": 12
+  },
+  "false_premise": {
+    "target": 3,
+    "accepted": 3,
+    "attempts": 5,
+    "rejected": 2
+  }
+}

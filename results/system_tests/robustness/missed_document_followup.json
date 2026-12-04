@@ -1,0 +1,178 @@
+[
+  {
+    "filename": "001 - Attention Is All You Need.pdf",
+    "original_query": "What is the main contribution of the paper 'Attention Is All You Need'?",
+    "followup_query": "Attention Is All You Need",
+    "success": true,
+    "recovered_at_5": 1,
+    "retrieved_sources": [
+      "001 - Attention Is All You Need.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf"
+    ],
+    "request_id": "a5ceebf5-dcd9-4f71-b362-c469545d324c",
+    "latency_seconds": 0.31185899997944944
+  },
+  {
+    "filename": "010 - Measuring AI agent autonomy in practice.pdf",
+    "original_query": "What is the main contribution of the paper 'Measuring AI agent autonomy in practice'?",
+    "followup_query": "Measuring AI agent autonomy in practice",
+    "success": true,
+    "recovered_at_5": 1,
+    "retrieved_sources": [
+      "119 - Agents of Chaos.pdf",
+      "010 - Measuring AI agent autonomy in practice.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "119 - Agents of Chaos.pdf"
+    ],
+    "request_id": "1e835e72-8fff-4068-bd9d-9c82b9281956",
+    "latency_seconds": 0.31383530001039617
+  },
+  {
+    "filename": "012 - A warning about ‘model welfare’.pdf",
+    "original_query": "What is the main contribution of the paper 'A warning about ‘model welfare’'?",
+    "followup_query": "A warning about ‘model welfare’",
+    "success": true,
+    "recovered_at_5": 0,
+    "retrieved_sources": [
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf"
+    ],
+    "request_id": "da6cb421-147b-42c4-b9ee-077132d88810",
+    "latency_seconds": 0.3511004999745637
+  },
+  {
+    "filename": "018 - What Should We Engineer in Prompts.pdf",
+    "original_query": "What is the main contribution of the paper 'What Should We Engineer in Prompts'?",
+    "followup_query": "What Should We Engineer in Prompts",
+    "success": true,
+    "recovered_at_5": 1,
+    "retrieved_sources": [
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "018 - What Should We Engineer in Prompts.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf"
+    ],
+    "request_id": "5425fbcd-f1e3-48fd-a555-1da1badf996f",
+    "latency_seconds": 0.2578897000057623
+  },
+  {
+    "filename": "026 - Artificial intelligence and the future of work_ Human-AI symbiosis in organizational decision making.pdf",
+    "original_query": "What is the main contribution of the paper 'Artificial intelligence and the future of work_ Human-AI symbiosis in organizational decision making'?",
+    "followup_query": "Artificial intelligence and the future of work_ Human-AI symbiosis in organizational decision making",
+    "success": true,
+    "recovered_at_5": 0,
+    "retrieved_sources": [
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+      "026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf"
+    ],
+    "request_id": "ca1a41e8-e900-47af-9455-fc9e8a80b2d2",
+    "latency_seconds": 0.3394470000057481
+  },
+  {
+    "filename": "072 - AgentSociety 2 An Integrated Research Environment for Executable Social Science.pdf",
+    "original_query": "What is the main contribution of the paper 'AgentSociety 2 An Integrated Research Environment for Executable Social Science'?",
+    "followup_query": "AgentSociety 2 An Integrated Research Environment for Executable Social Science",
+    "success": true,
+    "recovered_at_5": 0,
+    "retrieved_sources": [
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf",
+      "107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf"
+    ],
+    "request_id": "18770ea4-b65b-4fb7-b38b-23cc07bc417f",
+    "latency_seconds": 0.3072299000050407
+  },
+  {
+    "filename": "082 - The Anatomy of a Personal Health Agent.pdf",
+    "original_query": "What is the main contribution of the paper 'The Anatomy of a Personal Health Agent'?",
+    "followup_query": "The Anatomy of a Personal Health Agent",
+    "success": true,
+    "recovered_at_5": 0,
+    "retrieved_sources": [
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf"
+    ],
+    "request_id": "fc379e75-cdfe-45c7-a469-2a5ee4b531a7",
+    "latency_seconds": 0.31326190000982024
+  },
+  {
+    "filename": "106 - SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents.pdf",
+    "original_query": "What is the main contribution of the paper 'SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents'?",
+    "followup_query": "SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents",
+    "success": true,
+    "recovered_at_5": 0,
+    "retrieved_sources": [
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf",
+      "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+      "113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+      "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf"
+    ],
+    "request_id": "4795cd87-60f8-477b-9f27-794d45cc4bb2",
+    "latency_seconds": 0.3340347000048496
+  },
+  {
+    "filename": "114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf",
+    "original_query": "What is the main contribution of the paper 'EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation'?",
+    "followup_query": "EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation",
+    "success": true,
+    "recovered_at_5": 0,
+    "retrieved_sources": [
+      "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+      "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+      "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf"
+    ],
+    "request_id": "8f859f61-6fad-40f0-8e7c-aa81d39e5446",
+    "latency_seconds": 0.28492849998292513
+  },
+  {
+    "filename": "122 - Cradle.pdf",
+    "original_query": "What is the main contribution of the paper 'Cradle'?",
+    "followup_query": "Cradle",
+    "success": true,
+    "recovered_at_5": 0,
+    "retrieved_sources": [
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf"
+    ],
+    "request_id": "5e205378-5f66-4d85-987d-04b95060a48b",
+    "latency_seconds": 0.33713739999802783
+  },
+  {
+    "filename": "139 - Agent-as-a-Judge_ Evaluating Agents with Agents.pdf",
+    "original_query": "What is the main contribution of the paper 'Agent-as-a-Judge_ Evaluating Agents with Agents'?",
+    "followup_query": "Agent-as-a-Judge_ Evaluating Agents with Agents",
+    "success": true,
+    "recovered_at_5": 0,
+    "retrieved_sources": [
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf"
+    ],
+    "request_id": "16d37e7d-72e2-4fdd-8801-9fbdd3ba339e",
+    "latency_seconds": 0.30562029997236095
+  }
+]

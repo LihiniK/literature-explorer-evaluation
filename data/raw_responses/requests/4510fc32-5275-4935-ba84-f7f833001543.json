@@ -1,0 +1,92 @@
+{
+  "request_id": "4510fc32-5275-4935-ba84-f7f833001543",
+  "timestamp_utc": "2026-12-04T12:24:04.292381+00:00",
+  "endpoint": "/v1/chat/completions",
+  "question": "According to the operational profile in the ResearchStudio-Reel paper, what is the average total number of input tokens used to produce a full four-artifact bundle from a single PDF?",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "According to the operational profile in the ResearchStudio-Reel paper, what is the average total number of input tokens used to produce a full four-artifact bundle from a single PDF?"
+      }
+    ]
+  },
+  "status_code": 200,
+  "success": true,
+  "cached": false,
+  "latency_seconds": 0.8509411000122782,
+  "total_elapsed_seconds": 0.8557186000107322,
+  "retry_wait_seconds": 0.0,
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "status_code": 200,
+      "latency_seconds": 0.8509411000122782,
+      "success": true,
+      "error": null,
+      "response_body": "{\"id\": \"chatcmpl-7462c35d-247f-4564-b488-206a8115f87c\", \"object\": \"chat.completion\", \"created\": 1796387045, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"The average total number of input tokens used to produce a full four-artifact bundle from a single PDF is approximately 2.6 million. This is detailed in the caption of the operational profile section, which states that a full four-artifact bundle from one PDF takes \\u223c89 minutes and \\u223c2.6M input / \\u223c276K output tokens per paper.\"}}], \"usage\": {\"prompt_tokens\": 1738, \"completion_tokens\": 76, \"total_tokens\": 1814}, \"contexts\": [{\"text\": \"24 198 8% 1,910 7 2% assemble 2.7 16 26 <1% 1,359 4 1% QA gate 6.2 52 77 3% 6,049 21 8% subtotal 12.1 92 301 12% 9,318 32 12%   Full pipeline 89.2 675 2,568 100% 108,546 276 100%   focus on a single artifact, whereas ResearchStudio-Reel emits all three dissemination artifacts, exposes the shared intermediate artifacts bundle, includes a native-editable source file in each artifact package, and stitches the three into one navigable surface. The poster scores in Table 1 rate rendered quality for a single artifact, whereas this audit documents the breadth of the delivery contract; it does not measure post-generation editing effort or the usability benefit of the aligned viewer.   Operational profile. We instrument every stage of the full pipeline with timestamped API traces; Table 4 reports per-stage wall-clock time and token usage, averaged over five sampled papers. The one-time Paper2Assets extraction is shared across every downstream skill. In these runs, Paper2Poster and Paper2Video have the largest generator subtotals: the measured-fill loop is Paper2Poster\\u2019s longest stage, while Paper2Video spends most of its recorded time across deck construction, rendering and muxing, and QA.\", \"score\": 0.5395336009623943, \"source\": \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"page\": 15}, {\"text\": \"Each skill runs as an isolated subprocess, so its one-time context load (reading the paper and its figures) is folded into its first stage. A full four-artifact bundle from one PDF takes \\u223c89 minutes and \\u223c2.6M input / \\u223c276K output tokens per paper.   Skill Stage Time (min) Turns Input Tokens (K) Share Cache (K) Output Tokens (K) Share   Paper2Assets extract & figures 8.6 112 461 18% 12,068 33 12%   Paper2Poster   compose 5.1 43 191 7% 7,989 12 4% fill loop 14.8 100 310 12% 25,185 48 18% render 1.9 19 18 <1% 5,527 6 2% narration audio 1.5 3 5 <1% 916 1 <1% subtotal 23.3 166 523 20% 39,616 67 24%   Paper2Video   script & cue spec 4.7 49 281 11% 5,385 20 7% deck (ppt-master) 5.7 38 90 4% 6,665 16 6% visual cues 1.3 16 21 <1% 2,925 6 2% narration\", \"score\": 0.5330200680091428, \"source\": \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"page\": 15}, {\"text\": \"in each artifact package, and stitches the three into one navigable surface. The poster scores in Table 1 rate rendered quality for a single artifact, whereas this audit documents the breadth of the delivery contract; it does not measure post-generation editing effort or the usability benefit of the aligned viewer.   Operational profile. We instrument every stage of the full pipeline with timestamped API traces; Table 4 reports per-stage wall-clock time and token usage, averaged over five sampled papers. The one-time Paper2Assets extraction is shared across every downstream skill. In these runs, Paper2Poster and Paper2Video have the largest generator subtotals: the measured-fill loop is Paper2Poster\\u2019s longest stage, while Paper2Video spends most of its recorded time across deck construction, rendering and muxing, and QA. Paper2Blog is driven by its bilingual revision gate, and Paper2Reel has the smallest generator subtotal. Producing all four artifacts from one PDF takes about an hour and a half of summed stage runtime per paper, with token totals detailed in the caption; running the three generators in parallel can reduce elapsed wall-clock time. The Cache column reports cached-context re-reads separately from distinct input and output tokens.\", \"score\": 0.5257080524482993, \"source\": \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"page\": 15}, {\"text\": \"paper.txt   figures/ logos/   Interactive Artifacts   Figure 2: The ResearchStudio-Reel pipeline. One PDF in, three editor-ready artifacts out, with one shared extraction stage in the middle. A single Paper2Assets pass produces the bundle that Paper2Poster, Paper2Video, and Paper2Blog each consume verbatim, and Paper2Reel binds the three into one navigable surface. Sharing the same section identifiers, figure handles, and claim anchors keeps the artifacts mutually cross-referenced rather than disjoint.   2 Skills   This section instantiates the pattern. Five skills compose the system: Paper2Assets is the shared upstream extraction layer the three generators consume; Paper2Poster, Paper2Video, and Paper2Blog are the three artifact generators; and Paper2Reel is the interactive convergence layer that turns the three deliverables into a single navigable presentation surface. The generator subsections describe each artifact package and its quality gate.\", \"score\": 0.5090557166855132, \"source\": \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"page\": 3}, {\"text\": \"In these runs, Paper2Poster and Paper2Video have the largest generator subtotals: the measured-fill loop is Paper2Poster\\u2019s longest stage, while Paper2Video spends most of its recorded time across deck construction, rendering and muxing, and QA. Paper2Blog is driven by its bilingual revision gate, and Paper2Reel has the smallest generator subtotal. Producing all four artifacts from one PDF takes about an hour and a half of summed stage runtime per paper, with token totals detailed in the caption; running the three generators in parallel can reduce elapsed wall-clock time. The Cache column reports cached-context re-reads separately from distinct input and output tokens. When the paper\\u2019s LaTeX source is available, the pipeline can instead read the original figure files and captions, potentially reducing extraction time; the PDF path remains the default otherwise.   4 Applications   Three application contexts drove the design of ResearchStudio-Reel and are the ones we expect it to serve first: the accepted-paper author working the camera-ready last mile, the lab or research organization wiring dissemination into its publication-intake pipeline, and the graduate course or reading group turning a paper list into weekly briefing packs. These three are not arbitrary: they deliberately span the dissemination spectrum, from a one-off, single-paper polish for the individual author, to a continuous per-submission feed for the organization, to a periodic many-paper batch for the classroom, so together they exercise the same pipeline at very different cadences and scales.\", \"score\": 0.4987224878289142, \"source\": \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"page\": 15}], \"sources\": [\"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\", \"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf\"]}"
+    }
+  ],
+  "error": null,
+  "response": {
+    "id": "chatcmpl-7462c35d-247f-4564-b488-206a8115f87c",
+    "object": "chat.completion",
+    "created": 1796387045,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The average total number of input tokens used to produce a full four-artifact bundle from a single PDF is approximately 2.6 million. This is detailed in the caption of the operational profile section, which states that a full four-artifact bundle from one PDF takes ∼89 minutes and ∼2.6M input / ∼276K output tokens per paper."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1738,
+      "completion_tokens": 76,
+      "total_tokens": 1814
+    },
+    "contexts": [
+      {
+        "text": "24 198 8% 1,910 7 2% assemble 2.7 16 26 <1% 1,359 4 1% QA gate 6.2 52 77 3% 6,049 21 8% subtotal 12.1 92 301 12% 9,318 32 12%   Full pipeline 89.2 675 2,568 100% 108,546 276 100%   focus on a single artifact, whereas ResearchStudio-Reel emits all three dissemination artifacts, exposes the shared intermediate artifacts bundle, includes a native-editable source file in each artifact package, and stitches the three into one navigable surface. The poster scores in Table 1 rate rendered quality for a single artifact, whereas this audit documents the breadth of the delivery contract; it does not measure post-generation editing effort or the usability benefit of the aligned viewer.   Operational profile. We instrument every stage of the full pipeline with timestamped API traces; Table 4 reports per-stage wall-clock time and token usage, averaged over five sampled papers. The one-time Paper2Assets extraction is shared across every downstream skill. In these runs, Paper2Poster and Paper2Video have the largest generator subtotals: the measured-fill loop is Paper2Poster’s longest stage, while Paper2Video spends most of its recorded time across deck construction, rendering and muxing, and QA.",
+        "score": 0.5395336009623943,
+        "source": "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+        "page": 15
+      },
+      {
+        "text": "Each skill runs as an isolated subprocess, so its one-time context load (reading the paper and its figures) is folded into its first stage. A full four-artifact bundle from one PDF takes ∼89 minutes and ∼2.6M input / ∼276K output tokens per paper.   Skill Stage Time (min) Turns Input Tokens (K) Share Cache (K) Output Tokens (K) Share   Paper2Assets extract & figures 8.6 112 461 18% 12,068 33 12%   Paper2Poster   compose 5.1 43 191 7% 7,989 12 4% fill loop 14.8 100 310 12% 25,185 48 18% render 1.9 19 18 <1% 5,527 6 2% narration audio 1.5 3 5 <1% 916 1 <1% subtotal 23.3 166 523 20% 39,616 67 24%   Paper2Video   script & cue spec 4.7 49 281 11% 5,385 20 7% deck (ppt-master) 5.7 38 90 4% 6,665 16 6% visual cues 1.3 16 21 <1% 2,925 6 2% narration",
+        "score": 0.5330200680091428,
+        "source": "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+        "page": 15
+      },
+      {
+        "text": "in each artifact package, and stitches the three into one navigable surface. The poster scores in Table 1 rate rendered quality for a single artifact, whereas this audit documents the breadth of the delivery contract; it does not measure post-generation editing effort or the usability benefit of the aligned viewer.   Operational profile. We instrument every stage of the full pipeline with timestamped API traces; Table 4 reports per-stage wall-clock time and token usage, averaged over five sampled papers. The one-time Paper2Assets extraction is shared across every downstream skill. In these runs, Paper2Poster and Paper2Video have the largest generator subtotals: the measured-fill loop is Paper2Poster’s longest stage, while Paper2Video spends most of its recorded time across deck construction, rendering and muxing, and QA. Paper2Blog is driven by its bilingual revision gate, and Paper2Reel has the smallest generator subtotal. Producing all four artifacts from one PDF takes about an hour and a half of summed stage runtime per paper, with token totals detailed in the caption; running the three generators in parallel can reduce elapsed wall-clock time. The Cache column reports cached-context re-reads separately from distinct input and output tokens.",
+        "score": 0.5257080524482993,
+        "source": "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+        "page": 15
+      },
+      {
+        "text": "paper.txt   figures/ logos/   Interactive Artifacts   Figure 2: The ResearchStudio-Reel pipeline. One PDF in, three editor-ready artifacts out, with one shared extraction stage in the middle. A single Paper2Assets pass produces the bundle that Paper2Poster, Paper2Video, and Paper2Blog each consume verbatim, and Paper2Reel binds the three into one navigable surface. Sharing the same section identifiers, figure handles, and claim anchors keeps the artifacts mutually cross-referenced rather than disjoint.   2 Skills   This section instantiates the pattern. Five skills compose the system: Paper2Assets is the shared upstream extraction layer the three generators consume; Paper2Poster, Paper2Video, and Paper2Blog are the three artifact generators; and Paper2Reel is the interactive convergence layer that turns the three deliverables into a single navigable presentation surface. The generator subsections describe each artifact package and its quality gate.",
+        "score": 0.5090557166855132,
+        "source": "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+        "page": 3
+      },
+      {
+        "text": "In these runs, Paper2Poster and Paper2Video have the largest generator subtotals: the measured-fill loop is Paper2Poster’s longest stage, while Paper2Video spends most of its recorded time across deck construction, rendering and muxing, and QA. Paper2Blog is driven by its bilingual revision gate, and Paper2Reel has the smallest generator subtotal. Producing all four artifacts from one PDF takes about an hour and a half of summed stage runtime per paper, with token totals detailed in the caption; running the three generators in parallel can reduce elapsed wall-clock time. The Cache column reports cached-context re-reads separately from distinct input and output tokens. When the paper’s LaTeX source is available, the pipeline can instead read the original figure files and captions, potentially reducing extraction time; the PDF path remains the default otherwise.   4 Applications   Three application contexts drove the design of ResearchStudio-Reel and are the ones we expect it to serve first: the accepted-paper author working the camera-ready last mile, the lab or research organization wiring dissemination into its publication-intake pipeline, and the graduate course or reading group turning a paper list into weekly briefing packs. These three are not arbitrary: they deliberately span the dissemination spectrum, from a one-off, single-paper polish for the individual author, to a continuous per-submission feed for the organization, to a periodic many-paper batch for the classroom, so together they exercise the same pipeline at very different cadences and scales.",
+        "score": 0.4987224878289142,
+        "source": "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+        "page": 15
+      }
+    ],
+    "sources": [
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf"
+    ]
+  }
+}

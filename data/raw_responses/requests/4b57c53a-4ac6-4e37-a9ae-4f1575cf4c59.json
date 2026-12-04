@@ -1,0 +1,92 @@
+{
+  "request_id": "4b57c53a-4ac6-4e37-a9ae-4f1575cf4c59",
+  "timestamp_utc": "2026-12-04T12:24:06.589929+00:00",
+  "endpoint": "/v1/chat/completions",
+  "question": "What is the exact monthly operational budget of XYZ Inc.'s LiteratureExplorer deployment?",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the exact monthly operational budget of XYZ Inc.'s LiteratureExplorer deployment?"
+      }
+    ]
+  },
+  "status_code": 200,
+  "success": true,
+  "cached": false,
+  "latency_seconds": 0.6184068000002299,
+  "total_elapsed_seconds": 0.622011500003282,
+  "retry_wait_seconds": 0.0,
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "status_code": 200,
+      "latency_seconds": 0.6184068000002299,
+      "success": true,
+      "error": null,
+      "response_body": "{\"id\": \"chatcmpl-7c2bfb55-dde3-410f-86eb-b5d2fb671379\", \"object\": \"chat.completion\", \"created\": 1796387047, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"I don't know.\"}}], \"usage\": {\"prompt_tokens\": 1811, \"completion_tokens\": 7, \"total_tokens\": 1818}, \"contexts\": [{\"text\": \"Research API (no cost)   Figure 4: Score vs. cost analysis for Literature Understanding QA benchmarks (Table 13). Points indicate means; error bars denote 95% confidence intervals. Points on the Pareto frontier are connected with dotted lines, representing optimal quality-cost trade-offs for each eval (ScholarQA- CS2, LitQA2-FullText). Note: the x-axis (cost) uses a log scale. \\u2020 denotes models not pinned to a date-stamped version.   23Published as a conference paper at ICLR 2026   Table 12: Literature Understanding search benchmarks results. \\u2020 denotes models not pinned to a date-stamped version.   O T Agent Model PaperFindingBench LitQA2-FullText-Search   Score Cost Score Cost   \\u223c \\u2713 ReAct claude-3-5-haiku 10.7\\u00b1 2.6 0.061\\u00b1 0.005 60.0\\u00b1 11.2 0.069\\u00b1 0.007 \\u223c \\u2713 ReAct claude-sonnet-4 20.3\\u00b1 3.2 0.541\\u00b1 0.025 46.7\\u00b1 11.4 0.606\\u00b1 0.031 \\u223c \\u2713 ReAct gpt-4.1 16.5\\u00b1 3.2 0.867\\u00b1 0.183 65.3\\u00b1 10.8\", \"score\": 0.4384595442191093, \"source\": \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"page\": 23}, {\"text\": \"React (gemini-2.5-flash) React (llama-4-scout) React (o3) Smolagents (claude-3-5-haiku) Smolagents (claude-sonnet-4) Smolagents (gpt-4.1) Smolagents (gpt-4o) Smolagents (gpt-5) Smolagents (gemini-2.5-flash) You.com Search API (no cost)   Figure 3: Score vs. cost analysis for Literature Understanding search benchmarks (Table 12). Points indicate means; error bars denote 95% confidence intervals. Points on the Pareto frontier are connected with dotted lines, representing optimal quality-cost trade-offs for each eval (PaperFindingBench, LitQA2-FullText-Search). Note: the x-axis (cost) uses a log scale.   22Published as a conference paper at ICLR 2026   10 3 10 2 10 1 100 0.0   0.2   0.4   0.6   0.8   Sc or   e   ScholarQA-CS2   10 2 10 1   Cost (USD)   0.0   0.2   0.4   0.6   0.8   Sc or   e   LitQA2-FullText   Efficiency Frontier\", \"score\": 0.4378200002327773, \"source\": \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"page\": 22}, {\"text\": \"0.04 36.5 0.05 50.5 0.05 26.9 0.01 12.6 0.03 \\u223c \\u2713 ReAct claude-3-5-haiku 21.9 0.04 36.2 0.03 22.4 0.05 24.3 0.01 4.6 0.04 \\u2713 \\u223c Smolagents   Coder llama-4-scout 11.1 0.11 20.0 0.03 3.6 0.12 20.2 0.01 0.5 0.27   Table 5: Literature Understanding search benchmarks results (additional results in Table 12). \\u2020 denotes models not pinned to a date-stamped version. Bold denotes the agent is on Pareto-optimal frontier for that column pair.   O T Agent Model PaperFindingBench LitQA2-FullText-Search   Score Cost Score Cost   \\u223c \\u223c Asta Paper Finder   gemini-2-flash, gpt-4o   39.7\\u00b1 3.1 0.063\\u00b1 0.005 90.7\\u00b1 6.6 0.112\\u00b1 0.007   \\u223c \\u00d7 Asta v0 mixture 37.6\\u00b1 3.1 0.063\\u00b1 0.005\", \"score\": 0.4292778624535392, \"source\": \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"page\": 18}, {\"text\": \"Und. (report) \\u00d7 \\u00d7 Fully custom FutureHouse Falcon Lit. Und. (report) \\u00d7 \\u00d7 Fully custom OpenAI Deep Research Lit. Und. (report) \\u00d7 \\u00d7 Fully custom OpenSciLM Lit. Und. (report) \\u2713 Yes \\u223c Custom interface Perplexity Sonar Deep Research Lit. Und. (report) \\u00d7 \\u00d7 Fully custom SciSpace Deep Review Lit. Und. (report) \\u00d7 \\u00d7 Fully custom STORM Lit. Und. (report) \\u2713 Yes \\u00d7 Fully custom You.com Research API Lit. Und. (report) \\u00d7 \\u00d7 Fully custom Faker End-to-End Disc. \\u2713 Yes \\u2713 Standard   10 2 10 1 100 0.0   0.2   0.4   Sc or   e   Overall   10 2 10 1 100 0.0   0.2   0.4   0.6 Literature Understanding   10 2 10 1 100 0.0   0.2   0.4   0.6   Sc or   e   Code & Execution   10 3 10 2 10 1   Cost (USD)   0.0   0.2   0.4 Data Analysis   10 2 10 1 100 101   Cost (USD)   0.0   0.2   0.4\", \"score\": 0.42783356460920224, \"source\": \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"page\": 8}, {\"text\": \"(gemini-2.5-flash) Smolagents (llama-4-scout)   Figure 5: Score vs. cost analysis for the Literature Understanding ArxivDIGESTables-Clean benchmark (Table 14). Points indicate means; error bars denote 95% confidence intervals. Points on the Pareto frontier are connected with dotted lines, representing optimal quality-cost trade-offs for each eval. Note: the x-axis (cost) uses a log scale. \\u2020 denotes models not pinned to a date-stamped version.   24Published as a conference paper at ICLR 2026   Table 13: Literature Understanding QA benchmarks results. Agents without an API could not be evaluated on LitQA2-FT. Models in parentheses indicate self-reported models. \\u2020 denotes models not pinned to a date-stamped version.   O T Agent Model ScholarQA-CS2 LitQA2-FullText   Score Cost Score Cost   \\u223c \\u2713 ReAct claude-3-5-haiku 66.3\\u00b1 2.8 0.019\\u00b1 0.001 32.0\\u00b1 10.6 0.022\\u00b1 0.004 \\u223c \\u2713 ReAct claude-sonnet-4 78.3\\u00b1 2.2 0.390\\u00b1 0.019 68.0\\u00b1 10.6 0.238\\u00b1 0.026 \\u223c \\u2713 ReAct gpt-4.1\", \"score\": 0.4275047244817594, \"source\": \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"page\": 24}], \"sources\": [\"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\"]}"
+    }
+  ],
+  "error": null,
+  "response": {
+    "id": "chatcmpl-7c2bfb55-dde3-410f-86eb-b5d2fb671379",
+    "object": "chat.completion",
+    "created": 1796387047,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1811,
+      "completion_tokens": 7,
+      "total_tokens": 1818
+    },
+    "contexts": [
+      {
+        "text": "Research API (no cost)   Figure 4: Score vs. cost analysis for Literature Understanding QA benchmarks (Table 13). Points indicate means; error bars denote 95% confidence intervals. Points on the Pareto frontier are connected with dotted lines, representing optimal quality-cost trade-offs for each eval (ScholarQA- CS2, LitQA2-FullText). Note: the x-axis (cost) uses a log scale. † denotes models not pinned to a date-stamped version.   23Published as a conference paper at ICLR 2026   Table 12: Literature Understanding search benchmarks results. † denotes models not pinned to a date-stamped version.   O T Agent Model PaperFindingBench LitQA2-FullText-Search   Score Cost Score Cost   ∼ ✓ ReAct claude-3-5-haiku 10.7± 2.6 0.061± 0.005 60.0± 11.2 0.069± 0.007 ∼ ✓ ReAct claude-sonnet-4 20.3± 3.2 0.541± 0.025 46.7± 11.4 0.606± 0.031 ∼ ✓ ReAct gpt-4.1 16.5± 3.2 0.867± 0.183 65.3± 10.8",
+        "score": 0.4384595442191093,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 23
+      },
+      {
+        "text": "React (gemini-2.5-flash) React (llama-4-scout) React (o3) Smolagents (claude-3-5-haiku) Smolagents (claude-sonnet-4) Smolagents (gpt-4.1) Smolagents (gpt-4o) Smolagents (gpt-5) Smolagents (gemini-2.5-flash) You.com Search API (no cost)   Figure 3: Score vs. cost analysis for Literature Understanding search benchmarks (Table 12). Points indicate means; error bars denote 95% confidence intervals. Points on the Pareto frontier are connected with dotted lines, representing optimal quality-cost trade-offs for each eval (PaperFindingBench, LitQA2-FullText-Search). Note: the x-axis (cost) uses a log scale.   22Published as a conference paper at ICLR 2026   10 3 10 2 10 1 100 0.0   0.2   0.4   0.6   0.8   Sc or   e   ScholarQA-CS2   10 2 10 1   Cost (USD)   0.0   0.2   0.4   0.6   0.8   Sc or   e   LitQA2-FullText   Efficiency Frontier",
+        "score": 0.4378200002327773,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 22
+      },
+      {
+        "text": "0.04 36.5 0.05 50.5 0.05 26.9 0.01 12.6 0.03 ∼ ✓ ReAct claude-3-5-haiku 21.9 0.04 36.2 0.03 22.4 0.05 24.3 0.01 4.6 0.04 ✓ ∼ Smolagents   Coder llama-4-scout 11.1 0.11 20.0 0.03 3.6 0.12 20.2 0.01 0.5 0.27   Table 5: Literature Understanding search benchmarks results (additional results in Table 12). † denotes models not pinned to a date-stamped version. Bold denotes the agent is on Pareto-optimal frontier for that column pair.   O T Agent Model PaperFindingBench LitQA2-FullText-Search   Score Cost Score Cost   ∼ ∼ Asta Paper Finder   gemini-2-flash, gpt-4o   39.7± 3.1 0.063± 0.005 90.7± 6.6 0.112± 0.007   ∼ × Asta v0 mixture 37.6± 3.1 0.063± 0.005",
+        "score": 0.4292778624535392,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 18
+      },
+      {
+        "text": "Und. (report) × × Fully custom FutureHouse Falcon Lit. Und. (report) × × Fully custom OpenAI Deep Research Lit. Und. (report) × × Fully custom OpenSciLM Lit. Und. (report) ✓ Yes ∼ Custom interface Perplexity Sonar Deep Research Lit. Und. (report) × × Fully custom SciSpace Deep Review Lit. Und. (report) × × Fully custom STORM Lit. Und. (report) ✓ Yes × Fully custom You.com Research API Lit. Und. (report) × × Fully custom Faker End-to-End Disc. ✓ Yes ✓ Standard   10 2 10 1 100 0.0   0.2   0.4   Sc or   e   Overall   10 2 10 1 100 0.0   0.2   0.4   0.6 Literature Understanding   10 2 10 1 100 0.0   0.2   0.4   0.6   Sc or   e   Code & Execution   10 3 10 2 10 1   Cost (USD)   0.0   0.2   0.4 Data Analysis   10 2 10 1 100 101   Cost (USD)   0.0   0.2   0.4",
+        "score": 0.42783356460920224,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 8
+      },
+      {
+        "text": "(gemini-2.5-flash) Smolagents (llama-4-scout)   Figure 5: Score vs. cost analysis for the Literature Understanding ArxivDIGESTables-Clean benchmark (Table 14). Points indicate means; error bars denote 95% confidence intervals. Points on the Pareto frontier are connected with dotted lines, representing optimal quality-cost trade-offs for each eval. Note: the x-axis (cost) uses a log scale. † denotes models not pinned to a date-stamped version.   24Published as a conference paper at ICLR 2026   Table 13: Literature Understanding QA benchmarks results. Agents without an API could not be evaluated on LitQA2-FT. Models in parentheses indicate self-reported models. † denotes models not pinned to a date-stamped version.   O T Agent Model ScholarQA-CS2 LitQA2-FullText   Score Cost Score Cost   ∼ ✓ ReAct claude-3-5-haiku 66.3± 2.8 0.019± 0.001 32.0± 10.6 0.022± 0.004 ∼ ✓ ReAct claude-sonnet-4 78.3± 2.2 0.390± 0.019 68.0± 10.6 0.238± 0.026 ∼ ✓ ReAct gpt-4.1",
+        "score": 0.4275047244817594,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 24
+      }
+    ],
+    "sources": [
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ]
+  }
+}

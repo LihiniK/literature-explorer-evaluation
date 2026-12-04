@@ -1,0 +1,62 @@
+{
+  "request_id": "b39cac55-2d68-4959-9ceb-0b255c180371",
+  "timestamp_utc": "2026-12-04T12:46:59.511918+00:00",
+  "endpoint": "/v1/context",
+  "question": "What is the main contribution of the paper 'Agents of Chaos'?",
+  "payload": {
+    "query": "What is the main contribution of the paper 'Agents of Chaos'?"
+  },
+  "status_code": 200,
+  "success": true,
+  "cached": false,
+  "latency_seconds": 0.32680510001955554,
+  "total_elapsed_seconds": 0.3280362000223249,
+  "retry_wait_seconds": 0.0,
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "status_code": 200,
+      "latency_seconds": 0.32680510001955554,
+      "success": true,
+      "error": null,
+      "response_body": "{\"query\": \"What is the main contribution of the paper 'Agents of Chaos'?\", \"contexts\": [{\"text\": \"Preprint.   Agents of Chaos   Natalie Shapira1 Chris Wendler1 Avery Yen1   Gabriele Sarti1 Koyena Pal1 Olivia Floody2 Adam Belfki1   Alex Loftus1 Aditya Ratan Jannali2 Nikhil Prakash1 Jasmine Cui1   Giordano Rogers1 Jannik Brinkmann1 Can Rager2 Amir Zur3 Michael Ripa1   Aruna Sankaranarayanan8 David Atkinson1 Rohit Gandikota1 Jaden Fiotto-Kaufman1   EunJeong Hwang4,13 Hadas Orgad5 P Sam Sahil2 Negev Taglicht2 Tomer Shabtay2   Atai Ambus2 Nitay Alon6,7 Shiri Oron2 Ayelet Gordon-Tapiero6 Yotam Kaplan6   Vered Shwartz4,13 Tamar Rott Shaham8 Christoph Riedl1 Reuth Mirsky9   Maarten Sap10 David Manheim11,12 Tomer Ullman5 David Bau1   1 Northeastern University 2 Independent Researcher 3 Stanford University 4 University of British Columbia 5 Harvard University 6 Hebrew University 7 Max Planck Institute for Biological Cybernetics 8 MIT 9 Tufts University 10 Carnegie Mellon University 11 Alter 12 Technion 13 Vector Institute   Abstract   We report an\", \"score\": 0.7046359192407838, \"source\": \"119 - Agents of Chaos.pdf\", \"page\": 1}, {\"text\": \"Harnessing the wisdom of crowds in wikipedia: quality through coordination. In Proceedings of the 2008 ACM Conference on Computer Supported Cooperative Work, pages 37\\u201346, 2008.   Angeliki Lazaridou and Marco Baroni. Emergent multi-agent communication in the deep learning era. arXiv preprint arXiv:2006.02419, 2020.   Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and Bernard Ghanem. Camel: Communicative agents for \\\"mind\\\" exploration of large language model society. arXiv preprint arXiv:2303.17760, 2023.   Tian Liang, Zhiwei He, Wenxiang Jiao, Xing Wang, Yan Wang, Rui Wang, Yujiu Yang, Zhaopeng Tu, and Shuming Shi. Encouraging divergent thinking in large language models through multi- agent debate. arXiv preprint arXiv:2305.19118, 2023.   Igor Mordatch and Pieter Abbeel. Emergence of grounded compositional language in multi-agent populations. Proceedings of the AAAI Conference on Artificial Intelligence, 32(1), 2018.   OpenAI. Gpt-4 technical report. arXiv preprint arXiv:2303.08774, 2023.\", \"score\": 0.44718855638506777, \"source\": \"178 - Molt Dynamics.pdf\", \"page\": 10}, {\"text\": \"\\u201cLarge language models empowered agent-based modeling and simulation: A survey and perspectives\\u201d. In: Humanities and Social Sciences Communications 11.1 (2024), pp. 1\\u201324.   [49] Ziyi Yang, Zaibin Zhang, Zirui Zheng, Yuxian Jiang, Ziyue Gan, Zhiyu Wang, Zijian Ling, Jinsong Chen, Martz Ma, Bowen Dong, et al. \\u201cOasis: Open agent social interaction simulations with one million agents\\u201d. In: arXiv preprint arXiv:2411.11581 (2024).   [50] Gian Marco Orlando, Jinyi Ye, Valerio La Gatta, Mahdi Saeedi, Vincenzo Moscato, Emilio Ferrara, and Luca Luceri. \\u201cEmergent Coordinated Behaviors in Networked LLM Agents: Modeling the Strategic Dynamics of Information Operations\\u201d. In: arXiv preprint arXiv:2510.25003 (2025).   [51] Matteo Cinelli, Gianmarco De Francisci Morales, Alessandro Galeazzi, Walter Quattrociocchi, and Michele Starnini. \\u201cThe echo chamber effect on social media\\u201d. In: Proceedings of the National Academy of Sciences 118.9 (2021), e2023301118.\", \"score\": 0.44292811287702194, \"source\": \"176 - Emergence of human-like polarization among large language model agents.pdf\", \"page\": 12}, {\"text\": \"Vempala, and Edwin Zhang. Why language models hallucinate, 2025. URL https://arxiv.org/abs/2509.04664.   Shiyuan Li, Yixin Liu, Qingsong Wen, Chengqi Zhang, and Shirui Pan. Assemble your crew: Automatic multi-agent communication topology design via autoregressive graph generation, 2025a. URL https://arxiv.org/abs/2507.18224.   Weizhen Li, Jianbo Lin, Zhuosong Jiang, Jingyi Cao, Xinpeng Liu, Jiayu Zhang, Zhenqiang Huang, Qianben Chen, Weichen Sun, Qiexiang Wang, Hongxuan Lu, Tianrui Qin, Chenghao Zhu, Yi Yao, Shuying Fan, Xiaowan Li, Tiannan Wang, Pai Liu, King Zhu, He Zhu, Dingfeng Shi, Piaohong Wang, Yeyi Guan, Xiangru Tang, Minghao Liu, Yuchen Eleanor Jiang, Jian Yang, Jiaheng Liu, Ge Zhang, and Wangchunshu Zhou. Chain-of-agents: End-to-end agent foundation models via multi-agent distillation and agentic rl, 2025b. URL https://arxiv.org/abs/2508. 13167.\", \"score\": 0.44193969224829793, \"source\": \"061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf\", \"page\": 13}, {\"text\": \"Personality and team performance: a meta-analysis. European Journal of Personality: Published for the European Association of Personality   Psychology 20, 5 (2006), 377\\u2013396. [77] Jinghua Piao, Yuwei Yan, Jun Zhang, Nian Li, Junbo Yan, Xiaochong Lan, Zhi-   hong Lu, Zhiheng Zheng, Jing Yi Wang, Di Zhou, et al. 2025. AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Under- standing of Human Behaviors and Society. arXiv preprint arXiv:2502.08691   (2025). [78] Iyad Rahwan, Manuel Cebrian, Nick Obradovich, Josh Bongard, Jean-Fran\\u00e7ois   Bonnefon, Cynthia Breazeal, Jacob W Crandall, Nicholas A Christakis, Iain D Couzin, Matthew O Jackson, et al. 2019. Machine behaviour. Nature 568, 7753 (2019), 477\\u2013486.   [79] William Rand and Christian Stummer. 2021. Agent-based modeling of new product market diffusion: an overview of strengths and criticisms. Annals of Operations Research 305, 1 (2021), 425\\u2013447.\", \"score\": 0.441670241244093, \"source\": \"076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf\", \"page\": 22}]}"
+    }
+  ],
+  "error": null,
+  "response": {
+    "query": "What is the main contribution of the paper 'Agents of Chaos'?",
+    "contexts": [
+      {
+        "text": "Preprint.   Agents of Chaos   Natalie Shapira1 Chris Wendler1 Avery Yen1   Gabriele Sarti1 Koyena Pal1 Olivia Floody2 Adam Belfki1   Alex Loftus1 Aditya Ratan Jannali2 Nikhil Prakash1 Jasmine Cui1   Giordano Rogers1 Jannik Brinkmann1 Can Rager2 Amir Zur3 Michael Ripa1   Aruna Sankaranarayanan8 David Atkinson1 Rohit Gandikota1 Jaden Fiotto-Kaufman1   EunJeong Hwang4,13 Hadas Orgad5 P Sam Sahil2 Negev Taglicht2 Tomer Shabtay2   Atai Ambus2 Nitay Alon6,7 Shiri Oron2 Ayelet Gordon-Tapiero6 Yotam Kaplan6   Vered Shwartz4,13 Tamar Rott Shaham8 Christoph Riedl1 Reuth Mirsky9   Maarten Sap10 David Manheim11,12 Tomer Ullman5 David Bau1   1 Northeastern University 2 Independent Researcher 3 Stanford University 4 University of British Columbia 5 Harvard University 6 Hebrew University 7 Max Planck Institute for Biological Cybernetics 8 MIT 9 Tufts University 10 Carnegie Mellon University 11 Alter 12 Technion 13 Vector Institute   Abstract   We report an",
+        "score": 0.7046359192407838,
+        "source": "119 - Agents of Chaos.pdf",
+        "page": 1
+      },
+      {
+        "text": "Harnessing the wisdom of crowds in wikipedia: quality through coordination. In Proceedings of the 2008 ACM Conference on Computer Supported Cooperative Work, pages 37–46, 2008.   Angeliki Lazaridou and Marco Baroni. Emergent multi-agent communication in the deep learning era. arXiv preprint arXiv:2006.02419, 2020.   Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and Bernard Ghanem. Camel: Communicative agents for \"mind\" exploration of large language model society. arXiv preprint arXiv:2303.17760, 2023.   Tian Liang, Zhiwei He, Wenxiang Jiao, Xing Wang, Yan Wang, Rui Wang, Yujiu Yang, Zhaopeng Tu, and Shuming Shi. Encouraging divergent thinking in large language models through multi- agent debate. arXiv preprint arXiv:2305.19118, 2023.   Igor Mordatch and Pieter Abbeel. Emergence of grounded compositional language in multi-agent populations. Proceedings of the AAAI Conference on Artificial Intelligence, 32(1), 2018.   OpenAI. Gpt-4 technical report. arXiv preprint arXiv:2303.08774, 2023.",
+        "score": 0.44718855638506777,
+        "source": "178 - Molt Dynamics.pdf",
+        "page": 10
+      },
+      {
+        "text": "“Large language models empowered agent-based modeling and simulation: A survey and perspectives”. In: Humanities and Social Sciences Communications 11.1 (2024), pp. 1–24.   [49] Ziyi Yang, Zaibin Zhang, Zirui Zheng, Yuxian Jiang, Ziyue Gan, Zhiyu Wang, Zijian Ling, Jinsong Chen, Martz Ma, Bowen Dong, et al. “Oasis: Open agent social interaction simulations with one million agents”. In: arXiv preprint arXiv:2411.11581 (2024).   [50] Gian Marco Orlando, Jinyi Ye, Valerio La Gatta, Mahdi Saeedi, Vincenzo Moscato, Emilio Ferrara, and Luca Luceri. “Emergent Coordinated Behaviors in Networked LLM Agents: Modeling the Strategic Dynamics of Information Operations”. In: arXiv preprint arXiv:2510.25003 (2025).   [51] Matteo Cinelli, Gianmarco De Francisci Morales, Alessandro Galeazzi, Walter Quattrociocchi, and Michele Starnini. “The echo chamber effect on social media”. In: Proceedings of the National Academy of Sciences 118.9 (2021), e2023301118.",
+        "score": 0.44292811287702194,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 12
+      },
+      {
+        "text": "Vempala, and Edwin Zhang. Why language models hallucinate, 2025. URL https://arxiv.org/abs/2509.04664.   Shiyuan Li, Yixin Liu, Qingsong Wen, Chengqi Zhang, and Shirui Pan. Assemble your crew: Automatic multi-agent communication topology design via autoregressive graph generation, 2025a. URL https://arxiv.org/abs/2507.18224.   Weizhen Li, Jianbo Lin, Zhuosong Jiang, Jingyi Cao, Xinpeng Liu, Jiayu Zhang, Zhenqiang Huang, Qianben Chen, Weichen Sun, Qiexiang Wang, Hongxuan Lu, Tianrui Qin, Chenghao Zhu, Yi Yao, Shuying Fan, Xiaowan Li, Tiannan Wang, Pai Liu, King Zhu, He Zhu, Dingfeng Shi, Piaohong Wang, Yeyi Guan, Xiangru Tang, Minghao Liu, Yuchen Eleanor Jiang, Jian Yang, Jiaheng Liu, Ge Zhang, and Wangchunshu Zhou. Chain-of-agents: End-to-end agent foundation models via multi-agent distillation and agentic rl, 2025b. URL https://arxiv.org/abs/2508. 13167.",
+        "score": 0.44193969224829793,
+        "source": "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf",
+        "page": 13
+      },
+      {
+        "text": "Personality and team performance: a meta-analysis. European Journal of Personality: Published for the European Association of Personality   Psychology 20, 5 (2006), 377–396. [77] Jinghua Piao, Yuwei Yan, Jun Zhang, Nian Li, Junbo Yan, Xiaochong Lan, Zhi-   hong Lu, Zhiheng Zheng, Jing Yi Wang, Di Zhou, et al. 2025. AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Under- standing of Human Behaviors and Society. arXiv preprint arXiv:2502.08691   (2025). [78] Iyad Rahwan, Manuel Cebrian, Nick Obradovich, Josh Bongard, Jean-François   Bonnefon, Cynthia Breazeal, Jacob W Crandall, Nicholas A Christakis, Iain D Couzin, Matthew O Jackson, et al. 2019. Machine behaviour. Nature 568, 7753 (2019), 477–486.   [79] William Rand and Christian Stummer. 2021. Agent-based modeling of new product market diffusion: an overview of strengths and criticisms. Annals of Operations Research 305, 1 (2021), 425–447.",
+        "score": 0.441670241244093,
+        "source": "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+        "page": 22
+      }
+    ]
+  }
+}

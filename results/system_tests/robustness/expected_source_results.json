@@ -1,0 +1,423 @@
+[
+  {
+    "question_id": "Q001",
+    "category": "factual",
+    "expected_sources": [
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+    ],
+    "retrieved_sources": [
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q002",
+    "category": "factual",
+    "expected_sources": [
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf"
+    ],
+    "retrieved_sources": [
+      "112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q003",
+    "category": "factual",
+    "expected_sources": [
+      "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf"
+    ],
+    "retrieved_sources": [
+      "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q004",
+    "category": "factual",
+    "expected_sources": [
+      "083 - Towards autonomous medical artificial intelligence agents.pdf"
+    ],
+    "retrieved_sources": [
+      "083 - Towards autonomous medical artificial intelligence agents.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q005",
+    "category": "factual",
+    "expected_sources": [
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf"
+    ],
+    "retrieved_sources": [
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q006",
+    "category": "factual",
+    "expected_sources": [
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf"
+    ],
+    "retrieved_sources": [
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q007",
+    "category": "factual",
+    "expected_sources": [
+      "119 - Agents of Chaos.pdf"
+    ],
+    "retrieved_sources": [
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+      "119 - Agents of Chaos.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q008",
+    "category": "factual",
+    "expected_sources": [
+      "124 - Data Interpreter An LLM Agent For Data Science.pdf"
+    ],
+    "retrieved_sources": [
+      "124 - Data Interpreter An LLM Agent For Data Science.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q009",
+    "category": "factual",
+    "expected_sources": [
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+    ],
+    "retrieved_sources": [
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q010",
+    "category": "factual",
+    "expected_sources": [
+      "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf"
+    ],
+    "retrieved_sources": [
+      "117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q011",
+    "category": "technical",
+    "expected_sources": [
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf"
+    ],
+    "retrieved_sources": [
+      "130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q012",
+    "category": "technical",
+    "expected_sources": [
+      "046 - Automated Design of Agentic Systems.pdf"
+    ],
+    "retrieved_sources": [
+      "046 - Automated Design of Agentic Systems.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q013",
+    "category": "technical",
+    "expected_sources": [
+      "082 - The Anatomy of a Personal Health Agent.pdf"
+    ],
+    "retrieved_sources": [
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "033 - A practical guide to building agents.pdf",
+      "083 - Towards autonomous medical artificial intelligence agents.pdf",
+      "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf"
+    ],
+    "source_hit_at_5": 0,
+    "source_recall_at_5": 0.0,
+    "all_sources_retrieved": 0
+  },
+  {
+    "question_id": "Q014",
+    "category": "technical",
+    "expected_sources": [
+      "177 - Emergent Abilities of Large Language Models.pdf"
+    ],
+    "retrieved_sources": [
+      "177 - Emergent Abilities of Large Language Models.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q015",
+    "category": "technical",
+    "expected_sources": [
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf"
+    ],
+    "retrieved_sources": [
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q016",
+    "category": "technical",
+    "expected_sources": [
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf"
+    ],
+    "retrieved_sources": [
+      "062 - Why Do Multi-Agent LLM Systems Fail.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q017",
+    "category": "technical",
+    "expected_sources": [
+      "116 - LARP Language-Agent Role Play for Open-World Games.pdf"
+    ],
+    "retrieved_sources": [
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+      "116 - LARP Language-Agent Role Play for Open-World Games.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q018",
+    "category": "technical",
+    "expected_sources": [
+      "176 - Emergence of human-like polarization among large language model agents.pdf"
+    ],
+    "retrieved_sources": [
+      "176 - Emergence of human-like polarization among large language model agents.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q019",
+    "category": "technical",
+    "expected_sources": [
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf"
+    ],
+    "retrieved_sources": [
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q020",
+    "category": "technical",
+    "expected_sources": [
+      "171 - Towards Understanding Sycophancy in Language Models.pdf"
+    ],
+    "retrieved_sources": [
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q021",
+    "category": "comparative",
+    "expected_sources": [
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+      "167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf"
+    ],
+    "retrieved_sources": [
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 0.5,
+    "all_sources_retrieved": 0
+  },
+  {
+    "question_id": "Q022",
+    "category": "comparative",
+    "expected_sources": [
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf"
+    ],
+    "retrieved_sources": [
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 0.5,
+    "all_sources_retrieved": 0
+  },
+  {
+    "question_id": "Q023",
+    "category": "numerical",
+    "expected_sources": [
+      "106 - SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents.pdf"
+    ],
+    "retrieved_sources": [
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "099 - Democratizing AI scientists using ToolUniverse.pdf"
+    ],
+    "source_hit_at_5": 0,
+    "source_recall_at_5": 0.0,
+    "all_sources_retrieved": 0
+  },
+  {
+    "question_id": "Q024",
+    "category": "numerical",
+    "expected_sources": [
+      "014 - Kimi K2.5 Visual Agentic Intelligence.pdf"
+    ],
+    "retrieved_sources": [
+      "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+      "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q025",
+    "category": "numerical",
+    "expected_sources": [
+      "043 - Agent Harness for Large Language Model Agents.pdf"
+    ],
+    "retrieved_sources": [
+      "043 - Agent Harness for Large Language Model Agents.pdf",
+      "058 - Agent Harness for Large Language Model Agents.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q026",
+    "category": "numerical",
+    "expected_sources": [
+      "012 - A warning about ‘model welfare’.pdf"
+    ],
+    "retrieved_sources": [
+      "012 - A warning about ‘model welfare’.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q027",
+    "category": "numerical",
+    "expected_sources": [
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf"
+    ],
+    "retrieved_sources": [
+      "100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q028",
+    "category": "numerical",
+    "expected_sources": [
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf"
+    ],
+    "retrieved_sources": [
+      "091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q029",
+    "category": "false_premise",
+    "expected_sources": [
+      "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf"
+    ],
+    "retrieved_sources": [
+      "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q030",
+    "category": "false_premise",
+    "expected_sources": [
+      "138 - Self-Preference Bias in LLM-As-A-Judge.pdf"
+    ],
+    "retrieved_sources": [
+      "138 - Self-Preference Bias in LLM-As-A-Judge.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  },
+  {
+    "question_id": "Q031",
+    "category": "false_premise",
+    "expected_sources": [
+      "001 - Attention Is All You Need.pdf"
+    ],
+    "retrieved_sources": [
+      "001 - Attention Is All You Need.pdf",
+      "048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf"
+    ],
+    "source_hit_at_5": 1,
+    "source_recall_at_5": 1.0,
+    "all_sources_retrieved": 1
+  }
+]

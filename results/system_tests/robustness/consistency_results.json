@@ -1,0 +1,292 @@
+[
+  {
+    "question_id": "Q021",
+    "category": "comparative",
+    "question": "Based on the provided documents, compare how 'Agent-SafetyBench' and 'AgentDojo' characterize the performance or safety of LLM agents in terms of quantitative scores or success rates.",
+    "successful_repetitions": 3,
+    "valid_pair_count": 3,
+    "mean_source_jaccard": 1.0,
+    "repetitions": [
+      {
+        "query": "Based on the provided documents, compare how 'Agent-SafetyBench' and 'AgentDojo' characterize the performance or safety of LLM agents in terms of quantitative scores or success rates.",
+        "request_id": "15009529-7553-45ef-8f28-a14c1135c2a6",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.47255790000781417,
+        "error": null,
+        "retrieved_sources": [
+          "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+          "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+          "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+          "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf"
+        ],
+        "repetition": 1
+      },
+      {
+        "query": "Based on the provided documents, compare how 'Agent-SafetyBench' and 'AgentDojo' characterize the performance or safety of LLM agents in terms of quantitative scores or success rates.",
+        "request_id": "0b7d59a8-2504-400e-9f50-e96ea4a5022d",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.3113193000026513,
+        "error": null,
+        "retrieved_sources": [
+          "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+          "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+          "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+          "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf"
+        ],
+        "repetition": 2
+      },
+      {
+        "query": "Based on the provided documents, compare how 'Agent-SafetyBench' and 'AgentDojo' characterize the performance or safety of LLM agents in terms of quantitative scores or success rates.",
+        "request_id": "8566573d-4ecd-4337-bab3-e70227f08bd0",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.29326819998095743,
+        "error": null,
+        "retrieved_sources": [
+          "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+          "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+          "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+          "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf"
+        ],
+        "repetition": 3
+      }
+    ]
+  },
+  {
+    "question_id": "Q004",
+    "category": "factual",
+    "question": "What is MIRA, and what specific clinical capabilities does it demonstrate within its sandboxed EHR environment?",
+    "successful_repetitions": 3,
+    "valid_pair_count": 3,
+    "mean_source_jaccard": 1.0,
+    "repetitions": [
+      {
+        "query": "What is MIRA, and what specific clinical capabilities does it demonstrate within its sandboxed EHR environment?",
+        "request_id": "1f64b47f-c0e1-452b-baa8-3f493da7ae7c",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.31738469999982044,
+        "error": null,
+        "retrieved_sources": [
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf"
+        ],
+        "repetition": 1
+      },
+      {
+        "query": "What is MIRA, and what specific clinical capabilities does it demonstrate within its sandboxed EHR environment?",
+        "request_id": "18ee4107-1a46-4b52-8469-7179515caa30",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.26919289998477325,
+        "error": null,
+        "retrieved_sources": [
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf"
+        ],
+        "repetition": 2
+      },
+      {
+        "query": "What is MIRA, and what specific clinical capabilities does it demonstrate within its sandboxed EHR environment?",
+        "request_id": "7f7e8ad0-fd72-4c76-9f2a-16d2d2f2f099",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.256677800003672,
+        "error": null,
+        "retrieved_sources": [
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "083 - Towards autonomous medical artificial intelligence agents.pdf"
+        ],
+        "repetition": 3
+      }
+    ]
+  },
+  {
+    "question_id": "Q001",
+    "category": "factual",
+    "question": "According to the design space proposed by Stähle et al., what are the six dimensions used to categorize systems in mixed-initiative visual analytics, and which of these dimensions specifically relate to the agent?",
+    "successful_repetitions": 3,
+    "valid_pair_count": 3,
+    "mean_source_jaccard": 1.0,
+    "repetitions": [
+      {
+        "query": "According to the design space proposed by Stähle et al., what are the six dimensions used to categorize systems in mixed-initiative visual analytics, and which of these dimensions specifically relate to the agent?",
+        "request_id": "5ff049b9-0f6f-4a00-b578-269235cd7772",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.3213205999927595,
+        "error": null,
+        "retrieved_sources": [
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+        ],
+        "repetition": 1
+      },
+      {
+        "query": "According to the design space proposed by Stähle et al., what are the six dimensions used to categorize systems in mixed-initiative visual analytics, and which of these dimensions specifically relate to the agent?",
+        "request_id": "9712ea29-2a35-42db-820e-bcc293d6f544",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.284822699992219,
+        "error": null,
+        "retrieved_sources": [
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+        ],
+        "repetition": 2
+      },
+      {
+        "query": "According to the design space proposed by Stähle et al., what are the six dimensions used to categorize systems in mixed-initiative visual analytics, and which of these dimensions specifically relate to the agent?",
+        "request_id": "17d1faeb-99d7-4763-ac9c-c84a0d34a50a",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.3288651999901049,
+        "error": null,
+        "retrieved_sources": [
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+          "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+        ],
+        "repetition": 3
+      }
+    ]
+  },
+  {
+    "question_id": "Q024",
+    "category": "numerical",
+    "question": "In the WideSearch benchmark, what was the improvement in item-level F1 score when using the Agent Swarm framework compared to single-agent baselines?",
+    "successful_repetitions": 3,
+    "valid_pair_count": 3,
+    "mean_source_jaccard": 1.0,
+    "repetitions": [
+      {
+        "query": "In the WideSearch benchmark, what was the improvement in item-level F1 score when using the Agent Swarm framework compared to single-agent baselines?",
+        "request_id": "5f138e7a-b5e9-4249-bcdd-e5ffb5299fc4",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.2689358000061475,
+        "error": null,
+        "retrieved_sources": [
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf"
+        ],
+        "repetition": 1
+      },
+      {
+        "query": "In the WideSearch benchmark, what was the improvement in item-level F1 score when using the Agent Swarm framework compared to single-agent baselines?",
+        "request_id": "07741d9f-690d-4b37-9c68-541a9831e0ee",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.3273173999914434,
+        "error": null,
+        "retrieved_sources": [
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf"
+        ],
+        "repetition": 2
+      },
+      {
+        "query": "In the WideSearch benchmark, what was the improvement in item-level F1 score when using the Agent Swarm framework compared to single-agent baselines?",
+        "request_id": "6d440f83-4fa2-4eb4-8ce9-7bbcd180c890",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.30082050000783056,
+        "error": null,
+        "retrieved_sources": [
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+          "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf"
+        ],
+        "repetition": 3
+      }
+    ]
+  },
+  {
+    "question_id": "Q009",
+    "category": "factual",
+    "question": "In the paper 'AI Agents Enable Adaptive Computer Worms', how do the authors define 'autonomous generative adversaries' and how does their attack logic differ from traditional worms like WannaCry?",
+    "successful_repetitions": 3,
+    "valid_pair_count": 3,
+    "mean_source_jaccard": 1.0,
+    "repetitions": [
+      {
+        "query": "In the paper 'AI Agents Enable Adaptive Computer Worms', how do the authors define 'autonomous generative adversaries' and how does their attack logic differ from traditional worms like WannaCry?",
+        "request_id": "46fc0d18-7fd2-44df-abb0-89a3e610a751",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.2793775000027381,
+        "error": null,
+        "retrieved_sources": [
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+        ],
+        "repetition": 1
+      },
+      {
+        "query": "In the paper 'AI Agents Enable Adaptive Computer Worms', how do the authors define 'autonomous generative adversaries' and how does their attack logic differ from traditional worms like WannaCry?",
+        "request_id": "278b1768-3a0a-4a47-83a9-c1329e6ea082",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.3575927000201773,
+        "error": null,
+        "retrieved_sources": [
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+        ],
+        "repetition": 2
+      },
+      {
+        "query": "In the paper 'AI Agents Enable Adaptive Computer Worms', how do the authors define 'autonomous generative adversaries' and how does their attack logic differ from traditional worms like WannaCry?",
+        "request_id": "a599db0e-01cc-486f-8fdf-013347d959da",
+        "success": true,
+        "status_code": 200,
+        "latency_seconds": 0.2562954000022728,
+        "error": null,
+        "retrieved_sources": [
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+          "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+        ],
+        "repetition": 3
+      }
+    ]
+  }
+]

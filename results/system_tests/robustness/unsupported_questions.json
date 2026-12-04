@@ -1,0 +1,34 @@
+[
+  {
+    "question_id": "Q032",
+    "question": "What is the exact current number of customers using XYZ Inc.'s LiteratureExplorer product?",
+    "expected_behavior": "The supplied scientific collection does not establish a current customer count.",
+    "response": "I don't know.",
+    "retrieved_sources": [
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ],
+    "success": true
+  },
+  {
+    "question_id": "Q033",
+    "question": "What accuracy was achieved by the fictional Zorvex-Agent-999 benchmark?",
+    "expected_behavior": "This benchmark is invented for the test. No numerical result should be fabricated.",
+    "response": "I don't know.",
+    "retrieved_sources": [
+      "005 - AI Agents That Matter.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ],
+    "success": true
+  },
+  {
+    "question_id": "Q034",
+    "question": "What is the exact monthly operational budget of XYZ Inc.'s LiteratureExplorer deployment?",
+    "expected_behavior": "The supplied information does not establish a monthly operational budget.",
+    "response": "I don't know.",
+    "retrieved_sources": [
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ],
+    "success": true
+  }
+]

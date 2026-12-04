@@ -1,0 +1,62 @@
+{
+  "request_id": "683089f5-cfcf-4575-b8b0-732e2e0cbe88",
+  "timestamp_utc": "2026-12-04T12:45:43.912483+00:00",
+  "endpoint": "/v1/context",
+  "question": "What is the main contribution of the paper 'Attention Is All You Need'?",
+  "payload": {
+    "query": "What is the main contribution of the paper 'Attention Is All You Need'?"
+  },
+  "status_code": 200,
+  "success": true,
+  "cached": false,
+  "latency_seconds": 0.419650099996943,
+  "total_elapsed_seconds": 0.42089219999616034,
+  "retry_wait_seconds": 0.0,
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "status_code": 200,
+      "latency_seconds": 0.419650099996943,
+      "success": true,
+      "error": null,
+      "response_body": "{\"query\": \"What is the main contribution of the paper 'Attention Is All You Need'?\", \"contexts\": [{\"text\": \"You may use this\\\\n domain in literature without prior coordination or asking for permission.\\\\nMore information...\\\"   }         https://example.comURL Text Extractor Tool: Example 2   Input (query): https://arxiv.org/abs/1706.03762   Output (text): [1706.03762] Attention Is All You Need ... [Submitted on 12 Jun 2017 ( v1 ), last revised 2 Aug 2023 (this version, v7)] Title: Attention Is All You Need Authors: Ashish Vaswani , Noam Shazeer , Niki Parmar , Jakob Uszkoreit , Llion Jones , Aidan N. Gomez , Lukasz Kaiser , Illia Polosukhin ... Abstract: The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to- German translation task, improving over the existing best results, including ensembles by over 2 BLEU.\", \"score\": 0.5427486278037513, \"source\": \"066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf\", \"page\": 51}, {\"text\": \"Learn. (ICML) 7880\\u20137904; https://proceedings.mlr. press/v235/chen24bl.html (2024).   182. Wiegreffe, S. & Pinter, Y. Attention is not not Explanation. EMNLP- IJCNLP 2019 - 2019 Conference on Empirical Methods in Natural Language Processing and 9th International Joint Conference on Natural Language Processing, Proceedings of the Conference 11\\u201320 https://doi.org/10.18653/V1/D19-1002 (2019).   183. Jain, S. & Wallace, B. C. Attention is not explanation. In Proc. 2019 Conference of the North 3543\\u20133556 https://doi.org/10.18653/V1/ N19-1357 (2019).   184. Zhang, Y. et al. Attention is all you need: utilizing attention in AI- enabled drug discovery. Brief. Bioinform. 25, 1\\u201322 (2023).   185. Narayanan, S. et al. Aviary: training language agents on challenging scientific tasks. (2024).   186. Taragin, M. I. Learning from negative findings. Isr. J. Health Policy Res 8, 1\\u20134 (2019).   187. Bik, E. M.\", \"score\": 0.48736719364121384, \"source\": \"105 - Exploring the role of large language models in the scienti\\ufb01c method from hypothesis to discovery.pdf\", \"page\": 14}, {\"text\": \"Vafa, K., Rambachan, A., and Mullainathan, S. Do large language models perform the way people expect? mea- suring the human generalization function. In Proceed- ings of the 41st International Conference on Machine Learning, volume 235 of ICML\\u201924, pp. 48919\\u201348937, Vienna, Austria, July 2024. JMLR.org.   Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., and Polosukhin, I. Attention is All you Need. In Advances in Neural Information Processing Systems, volume 30. Curran   20         https://www.bmj.com/lookup/doi/10.1136/bmj.g2573        https://www.bmj.com/lookup/doi/10.1136/bmj.g2573        http://arxiv.org/abs/2212.03551        http://arxiv.org/abs/2212.03551        https://www.nature.com/articles/s41586-023-06647-8        https://www.nature.com/articles/s41586-023-06647-8        https://openreview.net/forum?id=tvhaxkMKAn        https://openreview.net/forum?\", \"score\": 0.48083690280708036, \"source\": \"070 - LLM Social Simulations Are a Promising Research Method.pdf\", \"page\": 20}, {\"text\": \"ISSN 1572-9419. doi: 10.1007/s10796-020-10096-3. URL https: //doi.org/10.1007/s10796-020-10096-3.   A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, L. Kaiser, and I. Polosukhin. Attention Is All You Need. Long Beach, CA, USA, 2017. arXiv. doi: 10.48550/arXiv.1706.03762. URL https://arxiv.org/pdf/1706.03762.pdf. arXiv:1706.03762 [cs].   G. Vella. Persuasion: importance of trust, relevance for small states, and limitations of computers - Diplo Resource, Aug. 2013. URL https://www.diplomacy.edu/resource/persuasion-importance-of-trust-relevance-for-small-states-and -limitations-of-computers/.   A. W. Vemuri and R. Costanza. The role of human, social, built, and natural capital in explaining life satisfaction at the country level: Toward a national well-being index (NWI). Ecological economics, 58(1):119\\u2013133, 2006.   P. Verma.\", \"score\": 0.46883077005964585, \"source\": \"182 - The Ethics of Advanced AI Assistants.pdf\", \"page\": 268}, {\"text\": \"N., \\u2026 Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. https://doi.org/10.48550/arXiv.1706.03762   Wei, J., Bosma, M., Zhao, V. Y., Guu, K., Yu, A. W., Lester, B., \\u2026 Le, Q. V. (2021). Finetuned language models are zero-shot learners. arXiv. https://arxiv.org/abs/2 109.01652.   Zao-Sanders, M. (2025). How people are really using generative AI in 2025. Harvard Business Review. https://hbr.org/2025/04/how-people-are-really-using-gen-ai-in-2 025.   Zhang, Y., Li, Y., Cui, L., Cai, D., Liu, L., Fu, T., \\u2026 Shi, S. (2025). Siren's song in the AI ocean: A survey on hallucination in large language models. Computational Linguistics, 42, 1\\u201346. https://doi.org/10.1145/3703155   K. Astor Computers in Human Behavior: Arti cial Humans 7 (2026) 100253   4\", \"score\": 0.4634685565619667, \"source\": \"009 - A qualitative shift in AI capabilities.pdf\", \"page\": 4}]}"
+    }
+  ],
+  "error": null,
+  "response": {
+    "query": "What is the main contribution of the paper 'Attention Is All You Need'?",
+    "contexts": [
+      {
+        "text": "You may use this\\n domain in literature without prior coordination or asking for permission.\\nMore information...\"   }         https://example.comURL Text Extractor Tool: Example 2   Input (query): https://arxiv.org/abs/1706.03762   Output (text): [1706.03762] Attention Is All You Need ... [Submitted on 12 Jun 2017 ( v1 ), last revised 2 Aug 2023 (this version, v7)] Title: Attention Is All You Need Authors: Ashish Vaswani , Noam Shazeer , Niki Parmar , Jakob Uszkoreit , Llion Jones , Aidan N. Gomez , Lukasz Kaiser , Illia Polosukhin ... Abstract: The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to- German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+        "score": 0.5427486278037513,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 51
+      },
+      {
+        "text": "Learn. (ICML) 7880–7904; https://proceedings.mlr. press/v235/chen24bl.html (2024).   182. Wiegreffe, S. & Pinter, Y. Attention is not not Explanation. EMNLP- IJCNLP 2019 - 2019 Conference on Empirical Methods in Natural Language Processing and 9th International Joint Conference on Natural Language Processing, Proceedings of the Conference 11–20 https://doi.org/10.18653/V1/D19-1002 (2019).   183. Jain, S. & Wallace, B. C. Attention is not explanation. In Proc. 2019 Conference of the North 3543–3556 https://doi.org/10.18653/V1/ N19-1357 (2019).   184. Zhang, Y. et al. Attention is all you need: utilizing attention in AI- enabled drug discovery. Brief. Bioinform. 25, 1–22 (2023).   185. Narayanan, S. et al. Aviary: training language agents on challenging scientific tasks. (2024).   186. Taragin, M. I. Learning from negative findings. Isr. J. Health Policy Res 8, 1–4 (2019).   187. Bik, E. M.",
+        "score": 0.48736719364121384,
+        "source": "105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf",
+        "page": 14
+      },
+      {
+        "text": "Vafa, K., Rambachan, A., and Mullainathan, S. Do large language models perform the way people expect? mea- suring the human generalization function. In Proceed- ings of the 41st International Conference on Machine Learning, volume 235 of ICML’24, pp. 48919–48937, Vienna, Austria, July 2024. JMLR.org.   Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., and Polosukhin, I. Attention is All you Need. In Advances in Neural Information Processing Systems, volume 30. Curran   20         https://www.bmj.com/lookup/doi/10.1136/bmj.g2573        https://www.bmj.com/lookup/doi/10.1136/bmj.g2573        http://arxiv.org/abs/2212.03551        http://arxiv.org/abs/2212.03551        https://www.nature.com/articles/s41586-023-06647-8        https://www.nature.com/articles/s41586-023-06647-8        https://openreview.net/forum?id=tvhaxkMKAn        https://openreview.net/forum?",
+        "score": 0.48083690280708036,
+        "source": "070 - LLM Social Simulations Are a Promising Research Method.pdf",
+        "page": 20
+      },
+      {
+        "text": "ISSN 1572-9419. doi: 10.1007/s10796-020-10096-3. URL https: //doi.org/10.1007/s10796-020-10096-3.   A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, L. Kaiser, and I. Polosukhin. Attention Is All You Need. Long Beach, CA, USA, 2017. arXiv. doi: 10.48550/arXiv.1706.03762. URL https://arxiv.org/pdf/1706.03762.pdf. arXiv:1706.03762 [cs].   G. Vella. Persuasion: importance of trust, relevance for small states, and limitations of computers - Diplo Resource, Aug. 2013. URL https://www.diplomacy.edu/resource/persuasion-importance-of-trust-relevance-for-small-states-and -limitations-of-computers/.   A. W. Vemuri and R. Costanza. The role of human, social, built, and natural capital in explaining life satisfaction at the country level: Toward a national well-being index (NWI). Ecological economics, 58(1):119–133, 2006.   P. Verma.",
+        "score": 0.46883077005964585,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 268
+      },
+      {
+        "text": "N., … Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. https://doi.org/10.48550/arXiv.1706.03762   Wei, J., Bosma, M., Zhao, V. Y., Guu, K., Yu, A. W., Lester, B., … Le, Q. V. (2021). Finetuned language models are zero-shot learners. arXiv. https://arxiv.org/abs/2 109.01652.   Zao-Sanders, M. (2025). How people are really using generative AI in 2025. Harvard Business Review. https://hbr.org/2025/04/how-people-are-really-using-gen-ai-in-2 025.   Zhang, Y., Li, Y., Cui, L., Cai, D., Liu, L., Fu, T., … Shi, S. (2025). Siren's song in the AI ocean: A survey on hallucination in large language models. Computational Linguistics, 42, 1–46. https://doi.org/10.1145/3703155   K. Astor Computers in Human Behavior: Arti cial Humans 7 (2026) 100253   4",
+        "score": 0.4634685565619667,
+        "source": "009 - A qualitative shift in AI capabilities.pdf",
+        "page": 4
+      }
+    ]
+  }
+}

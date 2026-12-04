@@ -1,0 +1,33 @@
+[
+  {
+    "test_id": "ERR001",
+    "description": "Empty messages list",
+    "payload": {
+      "messages": []
+    },
+    "status_code": 400,
+    "latency_seconds": 0.15391620001173578,
+    "response_body": "{\"error\": {\"message\": \"messages must contain a user message\"}}",
+    "outcome": "Validation error"
+  },
+  {
+    "test_id": "ERR002",
+    "description": "Missing messages field",
+    "payload": {},
+    "status_code": 400,
+    "latency_seconds": 0.050318900001002476,
+    "response_body": "{\"error\": {\"message\": \"messages must contain a user message\"}}",
+    "outcome": "Validation error"
+  },
+  {
+    "test_id": "ERR003",
+    "description": "Incorrect messages data type",
+    "payload": {
+      "messages": "invalid"
+    },
+    "status_code": 502,
+    "latency_seconds": 0.050181099999463186,
+    "response_body": "Internal Server Error",
+    "outcome": "Server error"
+  }
+]

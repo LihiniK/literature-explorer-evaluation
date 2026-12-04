@@ -1,0 +1,24 @@
+{
+    "experiment_id": "E03",
+    "question": "What is WOLF?",
+    "retrieval": {
+        "chat_chunk_count": 5,
+        "context_chunk_count": 5,
+        "exact_context_match": true,
+        "chunk_jaccard": 1.0,
+        "document_jaccard": 1.0,
+        "exact_ranking_match": true,
+        "positional_agreement": 1.0,
+        "matched_unique_chunks": 5,
+        "score_mae": 0.0,
+        "max_score_difference": 0.0
+    },
+    "latency": {
+        "chat_seconds": 3.139383000001544,
+        "context_seconds": 0.40066609997302294,
+        "difference_seconds": 2.738716900028521,
+        "reduction_percent": 87.23742531660437,
+        "latency_ratio": 7.835409584721344
+    },
+    "additional_api_requests": 0
+}

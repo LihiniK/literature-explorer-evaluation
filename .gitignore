@@ -1,0 +1,158 @@
+# ==================================================
+# API credentials and sensitive configuration
+# ==================================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+credentials.json
+secrets.json
+
+
+# ==================================================
+# Python cache and compiled files
+# ==================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+
+# ==================================================
+# Python and Conda environments
+# ==================================================
+
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+
+# ==================================================
+# Python build artifacts
+# ==================================================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+
+# ==================================================
+# Jupyter Notebook temporary files
+# ==================================================
+
+.ipynb_checkpoints/
+.jupyter/
+
+
+# ==================================================
+# IDE and editor settings
+# ==================================================
+
+.vscode/
+.idea/
+
+*.swp
+*.swo
+
+
+# ==================================================
+# Operating system files
+# ==================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ==================================================
+# Original scientific paper collection
+# Download separately using assignment instructions
+# ==================================================
+
+data/papers/
+data/papers.zip
+papers.zip
+
+
+# ==================================================
+# Large intermediate PDF extraction files
+# Reproducible using pdf_processor.py
+# ==================================================
+
+data/processed/extracted_papers/
+
+
+# ==================================================
+# Temporary question-generation files
+# ==================================================
+
+data/processed/question_generation_cache/
+data/processed/testset_generation_progress.json
+
+
+# ==================================================
+# Archived and outdated datasets
+# ==================================================
+
+data/archive/
+
+
+# ==================================================
+# Temporary files and logs
+# ==================================================
+
+*.tmp
+*.temp
+*.bak
+*.log
+
+~$*
+
+
+# ==================================================
+# Submission archives
+# ==================================================
+
+/submission/
+*.zip
+
+
+# ==================================================
+# KEEP THE FOLLOWING IN THE REPOSITORY
+# ==================================================
+
+# src/
+# notebooks/
+# requirements.txt
+# README.md
+# .env.example
+
+# data/AI Engineering Literature.xlsx
+# data/test_dataset.jsonl
+# data/test_dataset.xlsx
+# data/raw_responses/
+
+# data/processed/literature_catalogue.csv
+# data/processed/literature_catalogue.json
+# data/processed/document_inventory.csv
+# data/processed/document_inventory.json
+# data/processed/testset_generation_stats.json
+# data/processed/pilot_dataset.jsonl
+# data/processed/evaluation_dataset.jsonl
+
+# results/metrics/
+# results/system_tests/
+# results/figures/
+# results/analysis/
+
+# report/

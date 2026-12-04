@@ -1,0 +1,92 @@
+{
+  "request_id": "00dc53b7-31ab-4507-8ab7-e2c4c37fd5ad",
+  "timestamp_utc": "2026-12-04T12:24:06.009796+00:00",
+  "endpoint": "/v1/chat/completions",
+  "question": "What accuracy was achieved by the fictional Zorvex-Agent-999 benchmark?",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What accuracy was achieved by the fictional Zorvex-Agent-999 benchmark?"
+      }
+    ]
+  },
+  "status_code": 200,
+  "success": true,
+  "cached": false,
+  "latency_seconds": 0.5573312999913469,
+  "total_elapsed_seconds": 0.5587409999861848,
+  "retry_wait_seconds": 0.0,
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "status_code": 200,
+      "latency_seconds": 0.5573312999913469,
+      "success": true,
+      "error": null,
+      "response_body": "{\"id\": \"chatcmpl-e28aa49d-4ce4-4bcf-af95-9911f91f83c3\", \"object\": \"chat.completion\", \"created\": 1796387047, \"model\": \"literatureexplorer\", \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\", \"message\": {\"role\": \"assistant\", \"content\": \"I don't know.\"}}], \"usage\": {\"prompt_tokens\": 1719, \"completion_tokens\": 7, \"total_tokens\": 1726}, \"contexts\": [{\"text\": \"However, that\\u2019s not how the authors evaluate models on NovelQA (and it\\u2019s also   15See: https://optuna.readthedocs.io/en/stable/tutorial/20_recipes/002_multi_ objective.html   26         https://llmagents.github.io/        https://optuna.readthedocs.io/en/stable/tutorial/20_recipes/002_multi_objective.html        https://optuna.readthedocs.io/en/stable/tutorial/20_recipes/002_multi_objective.htmlBenchmark Domain B en   ch m   ar k   de sc   rip tio   n   Le ve   l o f g   en er   al ity   H ol   do ut   se t   W ha   t i s h   el d   ou t   H ol   do ut   at th   e ap   pr op   ria te   ge ne   ra lit   y le   ve l?   Ex am   pl e   of id   ea l h   ol do   ut   MLAgentBench[19] Programming Measures the accuracy of agents specifically on machine learning experimentation.   Task-specific N/A Lacks a test set and doesn\\u2019t indicate plans to make one.   Research tasks in languages other than Python.   SWE-Bench[59] Programming Measures the accuracy of agents specifically on solving software engineering problems. Authors intend to include repositories in the benchmark beyond the 12 initially sampled.\", \"score\": 0.5178288297280849, \"source\": \"005 - AI Agents That Matter.pdf\", \"page\": 26}, {\"text\": \"[Figure 2]   3. Improvements to accuracy on agentic benchmarks are usually not accompanied by greater token efficiency. On 6 of 9 benchmarks, there is a positive correlation between token usage and accuracy. This is somewhat intuitive given the rise of inference-time scaling, but indicates this scaling has not yet yielded dramatic efficiency gains in long time horizon tasks. [Figure A2]   6Holistic Agent Leaderboard   0 200 400 600 800 0%   10%   20%   30%   40% AssistantBench   Scaffolds Browser-Use   0 100 200 300 400 500 0%   10%   20%   30%   40%   50%   CORE-Bench Hard   Scaffolds CORE-Agent HAL Generalist Agent   0 250 500 750 1000 1250 1500 0%   10%   20%   30%   40%   50%   60%   GAIA   Scaffolds HF Open Deep Research   0 500 1000 1500 0%   10%   20%   30%   40%   Online Mind2Web   Scaffolds Browser-Use SeeAct   0 500 1000 1500 0%   10%   20\", \"score\": 0.5031447265161565, \"source\": \"137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf\", \"page\": 6}, {\"text\": \"of Runs   Task ID   Performance Gap   Figure A28: Heatmap: best-agent vs. any-agent success.   Claude-3.7 Sonnet   Claude-3.7 Sonnet High   Claude Opus 4.1   Claude Opus 4.1 High   Gemini 2.0 Flash   DeepSeek V3   DeepSeek R1   GPT-4.1   o3 Medium   o4-mini High   o4-mini Low   GPT-5 Medium   Nov 2024 Dec 2024 Jan 2025 Feb 2025 Mar 2025 Apr 2025 May 2025 Jun 2025 Jul 2025 Aug 2025 Sep 2025 0   5   10   15   20   Anthropic Google DeepSeek OpenAI   Release Date   A c c u r a c y (   % )   Figure A29: Accuracy vs. model release date.   55Holistic Agent Leaderboard   A10.7 SCIENCEAGENTBENCH   Benchmark. ScienceAgentBench is a benchmark for rigourously evaluating the ability of lan- guage agents to conduct data-driven scientific discovery. It consists of 102 tasks validated by nine subject matter experts (senior PhD students and professors) to ensure quality. The tasks are sourced from 44 peer-reviewed publications.\", \"score\": 0.5028662738823186, \"source\": \"137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf\", \"page\": 55}, {\"text\": \"We see agents struggle with this benchmark, with the maximum score being only 34% (Table 4) despite increased attention in the community.   End-to-End Discovery: End-to-end discovery remains far from being meaningfully solved. Although the average research step completion scores appear reasonable (scores up to \\u223c70%, Table 10), the likelihood of completing all experiment steps remains near zero. For example, given \\u223c10 steps per experiment, and a success rate of 70% per step, the success rate to complete all steps in the experiment will be \\u2248 0.710 \\u2248 3% (see Table 20 for actual numbers, reaching a maximum of 5%). A lot more work is needed, and we hope these benchmarks will help push research forward in this direction.   6 CONCLUSION AND FUTURE WORK   In summary, we identify limitations of current approaches to benchmarking agents, and present methodology and tooling for doing so more rigorously. Using this methodology and tooling, we introduce AstaBench, a holistic benchmark suite for scientific research that addresses key limitations. AstaBench is the first major agent benchmark suite to come with standard environment and tools that enable controlled comparison of agents: the Asta Environment, the first scientific research environment for agents with realistic, controlled search tools.\", \"score\": 0.49875365216332984, \"source\": \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"page\": 10}, {\"text\": \"For example, the authors of SWE-Agent capped each run of the agent at $4 USD, which translates to hundreds of thousands of language model tokens.   As a result, agent benchmarking comes with distinct challenges. This paper empirically demonstrates these challenges and provides recommendations for addressing them. Specifically, we make five contributions.   1. AI agent evaluations must be cost-controlled (Section 2). The language models underlying most AI agents are stochastic. This means simply calling the underlying model multiple times can increase accuracy [27, 6, 26]. We introduce three new simple baseline agents and empirically   *Equal Contribution. Contact: {sayashk,stroebl}@princeton.edu   ar X   iv :2   40 7.   01 50   2v 1   [ cs   .L G   ] 1   J ul   2 02   4show that they outperform many SoTA complex agent architectures on HumanEval [64, 65, 44] while costing much less. Therefore, agent evaluations must be cost-controlled; otherwise it will encourage researchers to develop extremely costly agents just to claim they topped the leaderboard.   2. Jointly optimizing accuracy and cost can yield better agent design (Section 3). Visualizing evaluation results as a Pareto curve of accuracy and inference cost opens up a new space of agent design: jointly optimizing the two metrics.\", \"score\": 0.4982125810702325, \"source\": \"005 - AI Agents That Matter.pdf\", \"page\": 1}], \"sources\": [\"005 - AI Agents That Matter.pdf\", \"137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf\", \"137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf\", \"143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf\", \"005 - AI Agents That Matter.pdf\"]}"
+    }
+  ],
+  "error": null,
+  "response": {
+    "id": "chatcmpl-e28aa49d-4ce4-4bcf-af95-9911f91f83c3",
+    "object": "chat.completion",
+    "created": 1796387047,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1719,
+      "completion_tokens": 7,
+      "total_tokens": 1726
+    },
+    "contexts": [
+      {
+        "text": "However, that’s not how the authors evaluate models on NovelQA (and it’s also   15See: https://optuna.readthedocs.io/en/stable/tutorial/20_recipes/002_multi_ objective.html   26         https://llmagents.github.io/        https://optuna.readthedocs.io/en/stable/tutorial/20_recipes/002_multi_objective.html        https://optuna.readthedocs.io/en/stable/tutorial/20_recipes/002_multi_objective.htmlBenchmark Domain B en   ch m   ar k   de sc   rip tio   n   Le ve   l o f g   en er   al ity   H ol   do ut   se t   W ha   t i s h   el d   ou t   H ol   do ut   at th   e ap   pr op   ria te   ge ne   ra lit   y le   ve l?   Ex am   pl e   of id   ea l h   ol do   ut   MLAgentBench[19] Programming Measures the accuracy of agents specifically on machine learning experimentation.   Task-specific N/A Lacks a test set and doesn’t indicate plans to make one.   Research tasks in languages other than Python.   SWE-Bench[59] Programming Measures the accuracy of agents specifically on solving software engineering problems. Authors intend to include repositories in the benchmark beyond the 12 initially sampled.",
+        "score": 0.5178288297280849,
+        "source": "005 - AI Agents That Matter.pdf",
+        "page": 26
+      },
+      {
+        "text": "[Figure 2]   3. Improvements to accuracy on agentic benchmarks are usually not accompanied by greater token efficiency. On 6 of 9 benchmarks, there is a positive correlation between token usage and accuracy. This is somewhat intuitive given the rise of inference-time scaling, but indicates this scaling has not yet yielded dramatic efficiency gains in long time horizon tasks. [Figure A2]   6Holistic Agent Leaderboard   0 200 400 600 800 0%   10%   20%   30%   40% AssistantBench   Scaffolds Browser-Use   0 100 200 300 400 500 0%   10%   20%   30%   40%   50%   CORE-Bench Hard   Scaffolds CORE-Agent HAL Generalist Agent   0 250 500 750 1000 1250 1500 0%   10%   20%   30%   40%   50%   60%   GAIA   Scaffolds HF Open Deep Research   0 500 1000 1500 0%   10%   20%   30%   40%   Online Mind2Web   Scaffolds Browser-Use SeeAct   0 500 1000 1500 0%   10%   20",
+        "score": 0.5031447265161565,
+        "source": "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+        "page": 6
+      },
+      {
+        "text": "of Runs   Task ID   Performance Gap   Figure A28: Heatmap: best-agent vs. any-agent success.   Claude-3.7 Sonnet   Claude-3.7 Sonnet High   Claude Opus 4.1   Claude Opus 4.1 High   Gemini 2.0 Flash   DeepSeek V3   DeepSeek R1   GPT-4.1   o3 Medium   o4-mini High   o4-mini Low   GPT-5 Medium   Nov 2024 Dec 2024 Jan 2025 Feb 2025 Mar 2025 Apr 2025 May 2025 Jun 2025 Jul 2025 Aug 2025 Sep 2025 0   5   10   15   20   Anthropic Google DeepSeek OpenAI   Release Date   A c c u r a c y (   % )   Figure A29: Accuracy vs. model release date.   55Holistic Agent Leaderboard   A10.7 SCIENCEAGENTBENCH   Benchmark. ScienceAgentBench is a benchmark for rigourously evaluating the ability of lan- guage agents to conduct data-driven scientific discovery. It consists of 102 tasks validated by nine subject matter experts (senior PhD students and professors) to ensure quality. The tasks are sourced from 44 peer-reviewed publications.",
+        "score": 0.5028662738823186,
+        "source": "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+        "page": 55
+      },
+      {
+        "text": "We see agents struggle with this benchmark, with the maximum score being only 34% (Table 4) despite increased attention in the community.   End-to-End Discovery: End-to-end discovery remains far from being meaningfully solved. Although the average research step completion scores appear reasonable (scores up to ∼70%, Table 10), the likelihood of completing all experiment steps remains near zero. For example, given ∼10 steps per experiment, and a success rate of 70% per step, the success rate to complete all steps in the experiment will be ≈ 0.710 ≈ 3% (see Table 20 for actual numbers, reaching a maximum of 5%). A lot more work is needed, and we hope these benchmarks will help push research forward in this direction.   6 CONCLUSION AND FUTURE WORK   In summary, we identify limitations of current approaches to benchmarking agents, and present methodology and tooling for doing so more rigorously. Using this methodology and tooling, we introduce AstaBench, a holistic benchmark suite for scientific research that addresses key limitations. AstaBench is the first major agent benchmark suite to come with standard environment and tools that enable controlled comparison of agents: the Asta Environment, the first scientific research environment for agents with realistic, controlled search tools.",
+        "score": 0.49875365216332984,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 10
+      },
+      {
+        "text": "For example, the authors of SWE-Agent capped each run of the agent at $4 USD, which translates to hundreds of thousands of language model tokens.   As a result, agent benchmarking comes with distinct challenges. This paper empirically demonstrates these challenges and provides recommendations for addressing them. Specifically, we make five contributions.   1. AI agent evaluations must be cost-controlled (Section 2). The language models underlying most AI agents are stochastic. This means simply calling the underlying model multiple times can increase accuracy [27, 6, 26]. We introduce three new simple baseline agents and empirically   *Equal Contribution. Contact: {sayashk,stroebl}@princeton.edu   ar X   iv :2   40 7.   01 50   2v 1   [ cs   .L G   ] 1   J ul   2 02   4show that they outperform many SoTA complex agent architectures on HumanEval [64, 65, 44] while costing much less. Therefore, agent evaluations must be cost-controlled; otherwise it will encourage researchers to develop extremely costly agents just to claim they topped the leaderboard.   2. Jointly optimizing accuracy and cost can yield better agent design (Section 3). Visualizing evaluation results as a Pareto curve of accuracy and inference cost opens up a new space of agent design: jointly optimizing the two metrics.",
+        "score": 0.4982125810702325,
+        "source": "005 - AI Agents That Matter.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "005 - AI Agents That Matter.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "005 - AI Agents That Matter.pdf"
+    ]
+  }
+}

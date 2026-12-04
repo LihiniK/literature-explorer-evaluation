@@ -1,0 +1,12 @@
+{
+  "planned_tests": 5,
+  "executed_tests": 3,
+  "validation_errors": 2,
+  "unexpected_successes": 0,
+  "server_errors": 1,
+  "outcome_counts": {
+    "Validation error": 2,
+    "Server error": 1
+  },
+  "direct_requests_attempted": 3
+}

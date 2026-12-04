@@ -1,0 +1,500 @@
+{"event": "request_started", "request_id": "f0d73bab-a1d8-4876-9181-5f54ed9c7d5e", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:22:39.242580+00:00"}
+{"event": "request_started", "request_id": "bdcb7f55-303a-4b2d-988a-51feb4851803", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:22:39.242580+00:00"}
+{"event": "request_finished", "request_id": "f0d73bab-a1d8-4876-9181-5f54ed9c7d5e", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.003074000007473, "success": true, "error": null}
+{"event": "request_started", "request_id": "e79db758-9d78-461d-a4d3-f523d8324a57", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:22:40.256170+00:00"}
+{"event": "request_finished", "request_id": "e79db758-9d78-461d-a4d3-f523d8324a57", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.7873167999787256, "success": true, "error": null}
+{"event": "request_started", "request_id": "29f09188-061d-46f7-863d-bfff99b4dec8", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:22:41.042310+00:00"}
+{"event": "request_finished", "request_id": "29f09188-061d-46f7-863d-bfff99b4dec8", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.3427861999953166, "success": true, "error": null}
+{"event": "request_started", "request_id": "3819d1f3-6bf6-41f4-9829-df027b559b46", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:22:42.400476+00:00"}
+{"event": "request_finished", "request_id": "bdcb7f55-303a-4b2d-988a-51feb4851803", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 3.7911159000068437, "success": true, "error": null}
+{"event": "request_finished", "request_id": "3819d1f3-6bf6-41f4-9829-df027b559b46", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.4722390999959316, "success": true, "error": null}
+{"event": "request_started", "request_id": "9104187f-66bf-4f25-8cb2-f57b37ee5a6d", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:50.644156+00:00"}
+{"event": "request_started", "request_id": "fbdf760a-423b-481a-8bee-de48609e7f95", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:50.647560+00:00"}
+{"event": "request_finished", "request_id": "fbdf760a-423b-481a-8bee-de48609e7f95", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.030605400010245, "success": true, "error": null}
+{"event": "request_started", "request_id": "46fe7c9b-44d9-414f-9dd3-88bd1d61bcd2", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:51.686303+00:00"}
+{"event": "request_finished", "request_id": "9104187f-66bf-4f25-8cb2-f57b37ee5a6d", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.4562745000002906, "success": true, "error": null}
+{"event": "request_started", "request_id": "ee1a2713-bc39-45a8-b615-b8210e5ed54f", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:52.108051+00:00"}
+{"event": "request_finished", "request_id": "46fe7c9b-44d9-414f-9dd3-88bd1d61bcd2", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.1544354999787174, "success": true, "error": null}
+{"event": "request_started", "request_id": "efc57858-c37e-4408-aaaa-50aa94fa2b0f", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:52.843926+00:00"}
+{"event": "request_finished", "request_id": "ee1a2713-bc39-45a8-b615-b8210e5ed54f", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.0265930000168737, "success": true, "error": null}
+{"event": "request_started", "request_id": "2e0feb40-9e06-4952-8baa-d276497ecc3d", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:53.139133+00:00"}
+{"event": "request_finished", "request_id": "efc57858-c37e-4408-aaaa-50aa94fa2b0f", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.714405299979262, "success": true, "error": null}
+{"event": "request_started", "request_id": "ca5dc74c-3085-4841-989b-9b77145cc08a", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:53.564364+00:00"}
+{"event": "request_finished", "request_id": "2e0feb40-9e06-4952-8baa-d276497ecc3d", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.5266597000008915, "success": true, "error": null}
+{"event": "request_started", "request_id": "0e1a950c-3ee2-4f01-a23e-0da116779f05", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:54.668528+00:00"}
+{"event": "request_finished", "request_id": "ca5dc74c-3085-4841-989b-9b77145cc08a", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.7075745000038296, "success": true, "error": null}
+{"event": "request_started", "request_id": "e00af099-e976-4c96-803b-272ad5999ec5", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:55.296194+00:00"}
+{"event": "request_finished", "request_id": "0e1a950c-3ee2-4f01-a23e-0da116779f05", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.7996373999922071, "success": true, "error": null}
+{"event": "request_started", "request_id": "9455003c-3a9b-4892-b385-00be12399df1", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:55.476191+00:00"}
+{"event": "request_finished", "request_id": "e00af099-e976-4c96-803b-272ad5999ec5", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.8928311000054237, "success": true, "error": null}
+{"event": "request_started", "request_id": "ac3da570-cd78-4614-934f-c2fca7e79ae1", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:56.206681+00:00"}
+{"event": "request_finished", "request_id": "9455003c-3a9b-4892-b385-00be12399df1", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.5029381999920588, "success": true, "error": null}
+{"event": "request_started", "request_id": "69af3ab7-c961-4c4d-8b6c-1cebb0e09493", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:56.990865+00:00"}
+{"event": "request_finished", "request_id": "ac3da570-cd78-4614-934f-c2fca7e79ae1", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 2.8670825000153854, "success": true, "error": null}
+{"event": "request_started", "request_id": "d1b90081-c8cd-420a-8311-65c5861a1dc3", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:59.089142+00:00"}
+{"event": "request_finished", "request_id": "69af3ab7-c961-4c4d-8b6c-1cebb0e09493", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 2.2353617000044324, "success": true, "error": null}
+{"event": "request_started", "request_id": "718067ac-f05c-4ed7-8674-4e903b94e84d", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:23:59.228998+00:00"}
+{"event": "request_finished", "request_id": "d1b90081-c8cd-420a-8311-65c5861a1dc3", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.7894080999831203, "success": true, "error": null}
+{"event": "request_started", "request_id": "5eb6a064-9aea-44a0-b7c1-b538998b8830", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:00.894283+00:00"}
+{"event": "request_finished", "request_id": "718067ac-f05c-4ed7-8674-4e903b94e84d", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 2.036074200004805, "success": true, "error": null}
+{"event": "request_started", "request_id": "17da84dc-b91d-48a7-b997-1cba484daf94", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:01.278606+00:00"}
+{"event": "request_finished", "request_id": "17da84dc-b91d-48a7-b997-1cba484daf94", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.5948296999849845, "success": true, "error": null}
+{"event": "request_started", "request_id": "58b8cd59-6c0c-43fb-a250-df778bd61156", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:01.885280+00:00"}
+{"event": "request_finished", "request_id": "5eb6a064-9aea-44a0-b7c1-b538998b8830", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 1.3984620999835897, "success": true, "error": null}
+{"event": "request_started", "request_id": "c46a90ea-70f5-44e8-93b2-706e0b0e3238", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:02.305047+00:00"}
+{"event": "request_finished", "request_id": "58b8cd59-6c0c-43fb-a250-df778bd61156", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.74716199998511, "success": true, "error": null}
+{"event": "request_started", "request_id": "8ce44db1-2acd-4563-bafa-11416adc125b", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:02.657679+00:00"}
+{"event": "request_finished", "request_id": "c46a90ea-70f5-44e8-93b2-706e0b0e3238", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.6238238999794703, "success": true, "error": null}
+{"event": "request_started", "request_id": "250c079f-86f3-4732-9c53-6938271b6622", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:02.934011+00:00"}
+{"event": "request_finished", "request_id": "8ce44db1-2acd-4563-bafa-11416adc125b", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.9010487000050489, "success": true, "error": null}
+{"event": "request_started", "request_id": "a88fe437-c91a-444d-85d0-feb3d70eef36", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:03.568584+00:00"}
+{"event": "request_finished", "request_id": "250c079f-86f3-4732-9c53-6938271b6622", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.728868699981831, "success": true, "error": null}
+{"event": "request_started", "request_id": "6f9632e1-6a66-4803-b939-d88203409706", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:03.680612+00:00"}
+{"event": "request_finished", "request_id": "a88fe437-c91a-444d-85d0-feb3d70eef36", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.7128554999944754, "success": true, "error": null}
+{"event": "request_started", "request_id": "4510fc32-5275-4935-ba84-f7f833001543", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:04.292381+00:00"}
+{"event": "request_finished", "request_id": "6f9632e1-6a66-4803-b939-d88203409706", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.744412400003057, "success": true, "error": null}
+{"event": "request_started", "request_id": "9283d285-3152-4d77-97cd-dc11510d2985", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:04.432849+00:00"}
+{"event": "request_finished", "request_id": "4510fc32-5275-4935-ba84-f7f833001543", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.8509411000122782, "success": true, "error": null}
+{"event": "request_started", "request_id": "da50b4bd-f0e0-4aa0-9f72-297b2cb2960c", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:05.151965+00:00"}
+{"event": "request_finished", "request_id": "9283d285-3152-4d77-97cd-dc11510d2985", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.7596397000015713, "success": true, "error": null}
+{"event": "request_started", "request_id": "b942c1ba-02bd-4138-9214-f3080697a38f", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:05.203185+00:00"}
+{"event": "request_finished", "request_id": "da50b4bd-f0e0-4aa0-9f72-297b2cb2960c", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.812957699992694, "success": true, "error": null}
+{"event": "request_started", "request_id": "84c84136-8bfa-4e16-ab55-ce06dda692bb", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:05.967083+00:00"}
+{"event": "request_finished", "request_id": "b942c1ba-02bd-4138-9214-f3080697a38f", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.8130454000202008, "success": true, "error": null}
+{"event": "request_started", "request_id": "00dc53b7-31ab-4507-8ab7-e2c4c37fd5ad", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:06.009796+00:00"}
+{"event": "request_finished", "request_id": "00dc53b7-31ab-4507-8ab7-e2c4c37fd5ad", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.5573312999913469, "success": true, "error": null}
+{"event": "request_started", "request_id": "4b57c53a-4ac6-4e37-a9ae-4f1575cf4c59", "endpoint": "/v1/chat/completions", "attempt": 1, "timestamp_utc": "2026-12-04T12:24:06.589929+00:00"}
+{"event": "request_finished", "request_id": "84c84136-8bfa-4e16-ab55-ce06dda692bb", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.6403359999821987, "success": true, "error": null}
+{"event": "request_finished", "request_id": "4b57c53a-4ac6-4e37-a9ae-4f1575cf4c59", "endpoint": "/v1/chat/completions", "attempt": 1, "status_code": 200, "latency_seconds": 0.6184068000002299, "success": true, "error": null}
+{"event": "request_started", "request_id": "683089f5-cfcf-4575-b8b0-732e2e0cbe88", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:45:43.912483+00:00"}
+{"event": "request_started", "request_id": "e438cc1c-3d2c-436d-be34-d336ffcd5c38", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:45:43.912483+00:00"}
+{"event": "request_finished", "request_id": "683089f5-cfcf-4575-b8b0-732e2e0cbe88", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.419650099996943, "success": true, "error": null}
+{"event": "request_started", "request_id": "5820f654-1088-4a78-ac13-5bf29ea59a99", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:45:44.351786+00:00"}
+{"event": "request_finished", "request_id": "e438cc1c-3d2c-436d-be34-d336ffcd5c38", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.544577599997865, "success": true, "error": null}
+{"event": "request_started", "request_id": "8dd3e371-787d-46d1-ad81-1bed3dbef541", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:45:44.470000+00:00"}
+{"event": "request_finished", "request_id": "5820f654-1088-4a78-ac13-5bf29ea59a99", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.33587640000041574, "success": true, "error": null}
+{"event": "request_started", "request_id": "68849262-cb60-4cd9-879e-dae4b07966c9", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:45:44.695612+00:00"}
+{"event": "request_finished", "request_id": "8dd3e371-787d-46d1-ad81-1bed3dbef541", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.37138470000354573, "success": true, "error": null}
+{"event": "request_finished", "request_id": "68849262-cb60-4cd9-879e-dae4b07966c9", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2847215000074357, "success": true, "error": null}
+{"event": "request_started", "request_id": "4c0d5aac-b090-44ed-a879-21d7c1a943e4", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:42.054703+00:00"}
+{"event": "request_started", "request_id": "bc397db3-f4e6-4beb-9116-5ec5592442cd", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:42.054703+00:00"}
+{"event": "request_finished", "request_id": "4c0d5aac-b090-44ed-a879-21d7c1a943e4", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3977968000108376, "success": true, "error": null}
+{"event": "request_started", "request_id": "d4b5f4cd-cee1-4893-9415-81a3459f7c71", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:42.456552+00:00"}
+{"event": "request_finished", "request_id": "bc397db3-f4e6-4beb-9116-5ec5592442cd", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.4205798000039067, "success": true, "error": null}
+{"event": "request_started", "request_id": "8f20bde1-1bd1-44bf-82fa-39488a108961", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:42.480045+00:00"}
+{"event": "request_finished", "request_id": "d4b5f4cd-cee1-4893-9415-81a3459f7c71", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3302906999888364, "success": true, "error": null}
+{"event": "request_started", "request_id": "7d132d39-b4ff-4369-89a6-7651a76babde", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:42.793337+00:00"}
+{"event": "request_finished", "request_id": "8f20bde1-1bd1-44bf-82fa-39488a108961", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3310178999963682, "success": true, "error": null}
+{"event": "request_started", "request_id": "7bc68a41-402f-4747-9a26-5d43c067c30f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:42.820428+00:00"}
+{"event": "request_finished", "request_id": "7d132d39-b4ff-4369-89a6-7651a76babde", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.30951699998695403, "success": true, "error": null}
+{"event": "request_started", "request_id": "79474452-2141-4e0b-9e70-113e0453bab5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:43.105468+00:00"}
+{"event": "request_finished", "request_id": "7bc68a41-402f-4747-9a26-5d43c067c30f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.37397129999590106, "success": true, "error": null}
+{"event": "request_started", "request_id": "80ad62e5-6283-40cf-9b34-3d91e5acd8d5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:43.200840+00:00"}
+{"event": "request_finished", "request_id": "79474452-2141-4e0b-9e70-113e0453bab5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27006780001102015, "success": true, "error": null}
+{"event": "request_started", "request_id": "df59d7a1-b91a-4ce4-af3d-9c692937d3bd", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:43.384326+00:00"}
+{"event": "request_finished", "request_id": "80ad62e5-6283-40cf-9b34-3d91e5acd8d5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3133238000154961, "success": true, "error": null}
+{"event": "request_started", "request_id": "482a5736-5a00-49c3-af89-f3a493524e32", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:43.514744+00:00"}
+{"event": "request_finished", "request_id": "df59d7a1-b91a-4ce4-af3d-9c692937d3bd", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2765798000036739, "success": true, "error": null}
+{"event": "request_started", "request_id": "cbcccd67-fcf2-414a-ae46-efc87e6829ed", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:43.664685+00:00"}
+{"event": "request_finished", "request_id": "482a5736-5a00-49c3-af89-f3a493524e32", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.34173030001693405, "success": true, "error": null}
+{"event": "request_started", "request_id": "810c1a4a-7236-44a4-b551-d862c7949c77", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:43.865031+00:00"}
+{"event": "request_finished", "request_id": "cbcccd67-fcf2-414a-ae46-efc87e6829ed", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31676829999196343, "success": true, "error": null}
+{"event": "request_started", "request_id": "03547ff3-d4bb-4460-a9e4-ef1c49ee8412", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:43.988855+00:00"}
+{"event": "request_finished", "request_id": "810c1a4a-7236-44a4-b551-d862c7949c77", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29734910000115633, "success": true, "error": null}
+{"event": "request_started", "request_id": "fca14534-a10f-4ca0-bd0f-2ead54afc77a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:44.167821+00:00"}
+{"event": "request_finished", "request_id": "03547ff3-d4bb-4460-a9e4-ef1c49ee8412", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2766989000083413, "success": true, "error": null}
+{"event": "request_started", "request_id": "9c6aab9b-c03d-4826-a982-4cc1992e2c7c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:44.270553+00:00"}
+{"event": "request_finished", "request_id": "fca14534-a10f-4ca0-bd0f-2ead54afc77a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27489570001489483, "success": true, "error": null}
+{"event": "request_started", "request_id": "0e5e65e4-933e-456e-a916-f43ae1987641", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:44.450449+00:00"}
+{"event": "request_finished", "request_id": "9c6aab9b-c03d-4826-a982-4cc1992e2c7c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3483731000160333, "success": true, "error": null}
+{"event": "request_started", "request_id": "87e30a5d-63d4-483f-8767-08acc423122f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:44.629664+00:00"}
+{"event": "request_finished", "request_id": "0e5e65e4-933e-456e-a916-f43ae1987641", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.38847390000591986, "success": true, "error": null}
+{"event": "request_started", "request_id": "46f17f1e-5cee-46f3-b8b0-1f1788b325c3", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:44.851230+00:00"}
+{"event": "request_finished", "request_id": "87e30a5d-63d4-483f-8767-08acc423122f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.28697240000474267, "success": true, "error": null}
+{"event": "request_started", "request_id": "bd05da08-8847-4612-83dc-be3e3ca56af5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:44.924335+00:00"}
+{"event": "request_finished", "request_id": "46f17f1e-5cee-46f3-b8b0-1f1788b325c3", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2729919000121299, "success": true, "error": null}
+{"event": "request_started", "request_id": "d7c1d915-cd8e-4a8d-910a-505e58c80234", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:45.132936+00:00"}
+{"event": "request_finished", "request_id": "bd05da08-8847-4612-83dc-be3e3ca56af5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.34958569999434985, "success": true, "error": null}
+{"event": "request_started", "request_id": "17915258-6363-4af7-bc91-57673e31b5e4", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:45.297969+00:00"}
+{"event": "request_finished", "request_id": "d7c1d915-cd8e-4a8d-910a-505e58c80234", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3656792000110727, "success": true, "error": null}
+{"event": "request_started", "request_id": "a9794110-dca5-4f99-80a3-202903648bc8", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:45.521204+00:00"}
+{"event": "request_finished", "request_id": "17915258-6363-4af7-bc91-57673e31b5e4", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.381416199990781, "success": true, "error": null}
+{"event": "request_started", "request_id": "4650f499-01c5-44a4-9933-1abd29d05573", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:45.700312+00:00"}
+{"event": "request_finished", "request_id": "a9794110-dca5-4f99-80a3-202903648bc8", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.33199380000587553, "success": true, "error": null}
+{"event": "request_started", "request_id": "4d3394a0-0759-4b55-b566-ffc5941078c6", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:45.885172+00:00"}
+{"event": "request_finished", "request_id": "4650f499-01c5-44a4-9933-1abd29d05573", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.319023299991386, "success": true, "error": null}
+{"event": "request_started", "request_id": "56d6bfca-5e51-439f-9315-5a3ec9cec9de", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:46.039109+00:00"}
+{"event": "request_finished", "request_id": "4d3394a0-0759-4b55-b566-ffc5941078c6", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3146032000076957, "success": true, "error": null}
+{"event": "request_started", "request_id": "11769166-b84a-44b3-b7d8-23b12941e5c0", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:46.207682+00:00"}
+{"event": "request_finished", "request_id": "56d6bfca-5e51-439f-9315-5a3ec9cec9de", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.35506469997926615, "success": true, "error": null}
+{"event": "request_started", "request_id": "bdb47d77-ad46-4d87-8094-5e4d6540748c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:46.402151+00:00"}
+{"event": "request_finished", "request_id": "11769166-b84a-44b3-b7d8-23b12941e5c0", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2816869999805931, "success": true, "error": null}
+{"event": "request_started", "request_id": "ff8bc62e-2e3c-4c86-82c3-13f63212c87a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:46.508357+00:00"}
+{"event": "request_finished", "request_id": "bdb47d77-ad46-4d87-8094-5e4d6540748c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29658279998693615, "success": true, "error": null}
+{"event": "request_started", "request_id": "113ea283-ad6a-4681-973f-1616bc113253", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:46.708618+00:00"}
+{"event": "request_finished", "request_id": "ff8bc62e-2e3c-4c86-82c3-13f63212c87a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3386692000203766, "success": true, "error": null}
+{"event": "request_started", "request_id": "2bd19773-d14b-49a3-a333-dfc01adf0f42", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:46.848321+00:00"}
+{"event": "request_finished", "request_id": "113ea283-ad6a-4681-973f-1616bc113253", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.32222110001021065, "success": true, "error": null}
+{"event": "request_started", "request_id": "90f79ee4-6bfb-4f04-a142-c690dec03f42", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:47.042295+00:00"}
+{"event": "request_finished", "request_id": "2bd19773-d14b-49a3-a333-dfc01adf0f42", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3452147000061814, "success": true, "error": null}
+{"event": "request_started", "request_id": "34ee593a-e8aa-4558-a236-5c54822f81bd", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:47.213416+00:00"}
+{"event": "request_finished", "request_id": "90f79ee4-6bfb-4f04-a142-c690dec03f42", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3389178999932483, "success": true, "error": null}
+{"event": "request_started", "request_id": "0eab0eeb-e6e0-4305-b535-e8b7a50d66f3", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:47.401944+00:00"}
+{"event": "request_finished", "request_id": "34ee593a-e8aa-4558-a236-5c54822f81bd", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2802881000097841, "success": true, "error": null}
+{"event": "request_started", "request_id": "6044ae8c-4e34-49ea-bc57-768962b41866", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:47.494736+00:00"}
+{"event": "request_finished", "request_id": "0eab0eeb-e6e0-4305-b535-e8b7a50d66f3", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2638597000041045, "success": true, "error": null}
+{"event": "request_started", "request_id": "ac29abfd-12a9-41e8-84cd-4c6cbce91023", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:47.674573+00:00"}
+{"event": "request_finished", "request_id": "6044ae8c-4e34-49ea-bc57-768962b41866", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3154467999993358, "success": true, "error": null}
+{"event": "request_started", "request_id": "da4ccabe-eec3-4754-8246-25d4cb360a8c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:47.820077+00:00"}
+{"event": "request_finished", "request_id": "ac29abfd-12a9-41e8-84cd-4c6cbce91023", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.30749700000160374, "success": true, "error": null}
+{"event": "request_started", "request_id": "f6a194f9-6a2d-48d6-b118-8fc83d9816f8", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:47.989422+00:00"}
+{"event": "request_finished", "request_id": "da4ccabe-eec3-4754-8246-25d4cb360a8c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31194139999570325, "success": true, "error": null}
+{"event": "request_started", "request_id": "72d98427-6847-4e21-94f7-a11665ca2ddd", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:48.140364+00:00"}
+{"event": "request_finished", "request_id": "f6a194f9-6a2d-48d6-b118-8fc83d9816f8", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27463659999193624, "success": true, "error": null}
+{"event": "request_started", "request_id": "40cdba94-00f3-431f-80b7-9aeee09014a0", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:48.268487+00:00"}
+{"event": "request_finished", "request_id": "72d98427-6847-4e21-94f7-a11665ca2ddd", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26236079999944195, "success": true, "error": null}
+{"event": "request_started", "request_id": "f2a8ec64-024f-4add-a661-b72f2353ead1", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:48.408203+00:00"}
+{"event": "request_finished", "request_id": "40cdba94-00f3-431f-80b7-9aeee09014a0", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.32114489999366924, "success": true, "error": null}
+{"event": "request_started", "request_id": "73b6abb8-60ef-4cc3-81ed-8d243311da0a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:48.609208+00:00"}
+{"event": "request_finished", "request_id": "f2a8ec64-024f-4add-a661-b72f2353ead1", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.30402549999416806, "success": true, "error": null}
+{"event": "request_started", "request_id": "e97f1f37-c238-42a0-8512-1f2bacf5e43e", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:48.713922+00:00"}
+{"event": "request_finished", "request_id": "73b6abb8-60ef-4cc3-81ed-8d243311da0a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3510858000081498, "success": true, "error": null}
+{"event": "request_started", "request_id": "7b885711-2932-4cfb-889d-6f03e4727eaa", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:48.964262+00:00"}
+{"event": "request_finished", "request_id": "e97f1f37-c238-42a0-8512-1f2bacf5e43e", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2619204000220634, "success": true, "error": null}
+{"event": "request_started", "request_id": "1fce2dce-63ea-4c89-8126-b193ed01ba16", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:48.980095+00:00"}
+{"event": "request_finished", "request_id": "7b885711-2932-4cfb-889d-6f03e4727eaa", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29936640002415515, "success": true, "error": null}
+{"event": "request_finished", "request_id": "1fce2dce-63ea-4c89-8126-b193ed01ba16", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29123130001244135, "success": true, "error": null}
+{"event": "request_started", "request_id": "7aaf625f-9329-43d5-af4b-7593e879393f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:49.312691+00:00"}
+{"event": "request_started", "request_id": "67cf53e1-4fa2-493f-83df-b6acbda628e1", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:49.314716+00:00"}
+{"event": "request_finished", "request_id": "67cf53e1-4fa2-493f-83df-b6acbda628e1", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3182113999791909, "success": true, "error": null}
+{"event": "request_started", "request_id": "737dadd3-f5a4-443a-a14f-bf9b593c1387", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:49.666718+00:00"}
+{"event": "request_finished", "request_id": "7aaf625f-9329-43d5-af4b-7593e879393f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.36766139999963343, "success": true, "error": null}
+{"event": "request_started", "request_id": "76fe0c30-8a2b-4999-8d59-4e8a0a69ed4f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:49.698442+00:00"}
+{"event": "request_finished", "request_id": "737dadd3-f5a4-443a-a14f-bf9b593c1387", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29462459997739643, "success": true, "error": null}
+{"event": "request_finished", "request_id": "76fe0c30-8a2b-4999-8d59-4e8a0a69ed4f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.28631330002099276, "success": true, "error": null}
+{"event": "request_started", "request_id": "e4eaf4b8-903b-49fb-9bcb-ebeb1d22e77f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:50.004529+00:00"}
+{"event": "request_started", "request_id": "12b01ec4-9907-4f41-824c-d86b5a7753e7", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:50.006510+00:00"}
+{"event": "request_finished", "request_id": "12b01ec4-9907-4f41-824c-d86b5a7753e7", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2763481000147294, "success": true, "error": null}
+{"event": "request_started", "request_id": "078952e9-0616-4215-b59e-603a21233048", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:50.293489+00:00"}
+{"event": "request_finished", "request_id": "e4eaf4b8-903b-49fb-9bcb-ebeb1d22e77f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.32880019998992793, "success": true, "error": null}
+{"event": "request_started", "request_id": "894dd1bb-6d3e-4ddc-a836-24a29ee135a3", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:50.348454+00:00"}
+{"event": "request_finished", "request_id": "894dd1bb-6d3e-4ddc-a836-24a29ee135a3", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27113310000277124, "success": true, "error": null}
+{"event": "request_finished", "request_id": "078952e9-0616-4215-b59e-603a21233048", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3323068999743555, "success": true, "error": null}
+{"event": "request_started", "request_id": "ca443099-7f83-4497-8be8-6525b4c1ff17", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:50.650377+00:00"}
+{"event": "request_started", "request_id": "2548a10f-ea6a-4039-945c-a9f5f516156a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:50.652381+00:00"}
+{"event": "request_finished", "request_id": "ca443099-7f83-4497-8be8-6525b4c1ff17", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.33478189999004826, "success": true, "error": null}
+{"event": "request_started", "request_id": "64caf938-6bda-4eba-bc7f-e08d252a6303", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:50.991152+00:00"}
+{"event": "request_finished", "request_id": "2548a10f-ea6a-4039-945c-a9f5f516156a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3977252999902703, "success": true, "error": null}
+{"event": "request_started", "request_id": "d14e80da-c10e-43f9-8a03-e93d66a069f5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:51.062167+00:00"}
+{"event": "request_finished", "request_id": "64caf938-6bda-4eba-bc7f-e08d252a6303", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2859414000122342, "success": true, "error": null}
+{"event": "request_started", "request_id": "c739e6ba-5126-411d-8233-55c781436254", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:51.292950+00:00"}
+{"event": "request_finished", "request_id": "d14e80da-c10e-43f9-8a03-e93d66a069f5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.33751979999942705, "success": true, "error": null}
+{"event": "request_started", "request_id": "48fb2fd0-3162-446e-a464-af672481ea0a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:51.398725+00:00"}
+{"event": "request_finished", "request_id": "c739e6ba-5126-411d-8233-55c781436254", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29029209999134764, "success": true, "error": null}
+{"event": "request_started", "request_id": "0aab68ae-6ae0-4d32-bd2d-d45df3f04eda", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:51.593057+00:00"}
+{"event": "request_finished", "request_id": "48fb2fd0-3162-446e-a464-af672481ea0a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27335000000311993, "success": true, "error": null}
+{"event": "request_started", "request_id": "628a2834-e8cc-4268-b076-60992841a14b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:51.685252+00:00"}
+{"event": "request_finished", "request_id": "0aab68ae-6ae0-4d32-bd2d-d45df3f04eda", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26627550000557676, "success": true, "error": null}
+{"event": "request_started", "request_id": "7f3f9ff3-4820-46ca-a010-c4918b93ef32", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:51.874912+00:00"}
+{"event": "request_finished", "request_id": "628a2834-e8cc-4268-b076-60992841a14b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2757098999863956, "success": true, "error": null}
+{"event": "request_started", "request_id": "d012eb81-5e7f-49ec-80ed-3c3bff68b1c4", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:51.970432+00:00"}
+{"event": "request_finished", "request_id": "7f3f9ff3-4820-46ca-a010-c4918b93ef32", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3309087000088766, "success": true, "error": null}
+{"event": "request_finished", "request_id": "d012eb81-5e7f-49ec-80ed-3c3bff68b1c4", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25186640000902116, "success": true, "error": null}
+{"event": "request_started", "request_id": "5bd90143-8e9c-4d78-aea8-d94bbeeb4145", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:52.228873+00:00"}
+{"event": "request_started", "request_id": "89305ac7-c72a-490f-8a2a-954c5b448a06", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:52.228873+00:00"}
+{"event": "request_finished", "request_id": "89305ac7-c72a-490f-8a2a-954c5b448a06", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2737665000022389, "success": true, "error": null}
+{"event": "request_started", "request_id": "26974cb1-8806-46ae-bad1-5ca8ddc86a90", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:52.528115+00:00"}
+{"event": "request_finished", "request_id": "5bd90143-8e9c-4d78-aea8-d94bbeeb4145", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.33209069998702034, "success": true, "error": null}
+{"event": "request_started", "request_id": "21262a0b-8f40-46f4-aeb6-9a1093b6712a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:52.574689+00:00"}
+{"event": "request_finished", "request_id": "26974cb1-8806-46ae-bad1-5ca8ddc86a90", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2947486999910325, "success": true, "error": null}
+{"event": "request_started", "request_id": "c7ffb689-392d-4807-b52e-a4a5583c5949", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:52.830524+00:00"}
+{"event": "request_finished", "request_id": "21262a0b-8f40-46f4-aeb6-9a1093b6712a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2762267000216525, "success": true, "error": null}
+{"event": "request_started", "request_id": "55b9bbf3-223f-4d71-a457-5fbf3f89aeb3", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:52.854496+00:00"}
+{"event": "request_finished", "request_id": "c7ffb689-392d-4807-b52e-a4a5583c5949", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2787364999821875, "success": true, "error": null}
+{"event": "request_started", "request_id": "1afb52f4-5407-462a-b58a-cc97a86ff34b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:53.121884+00:00"}
+{"event": "request_finished", "request_id": "55b9bbf3-223f-4d71-a457-5fbf3f89aeb3", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.28605460000107996, "success": true, "error": null}
+{"event": "request_started", "request_id": "d9f153b3-59b0-46e3-809b-1419ca40566d", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:53.177609+00:00"}
+{"event": "request_finished", "request_id": "1afb52f4-5407-462a-b58a-cc97a86ff34b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2916177000151947, "success": true, "error": null}
+{"event": "request_started", "request_id": "fec07552-1d6f-43c6-b17d-fe3bb127af0f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:53.423670+00:00"}
+{"event": "request_finished", "request_id": "d9f153b3-59b0-46e3-809b-1419ca40566d", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3378099999972619, "success": true, "error": null}
+{"event": "request_started", "request_id": "75b8fb6e-65cf-4ef9-98ef-06fc13fe805c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:53.524604+00:00"}
+{"event": "request_finished", "request_id": "fec07552-1d6f-43c6-b17d-fe3bb127af0f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29860870001721196, "success": true, "error": null}
+{"event": "request_started", "request_id": "e4d70d1e-79fd-47a0-941b-49effe55e2d7", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:53.736760+00:00"}
+{"event": "request_finished", "request_id": "75b8fb6e-65cf-4ef9-98ef-06fc13fe805c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2544624999864027, "success": true, "error": null}
+{"event": "request_started", "request_id": "4496cc44-ade9-4f69-bb15-6cb70b2bb367", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:53.788233+00:00"}
+{"event": "request_finished", "request_id": "e4d70d1e-79fd-47a0-941b-49effe55e2d7", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2813064999936614, "success": true, "error": null}
+{"event": "request_started", "request_id": "894b00c1-b078-46ba-9987-1b04b36ad162", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:54.030664+00:00"}
+{"event": "request_finished", "request_id": "4496cc44-ade9-4f69-bb15-6cb70b2bb367", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3405408999824431, "success": true, "error": null}
+{"event": "request_started", "request_id": "d34bff11-cbe8-4ba4-8935-4f48b36ccc6e", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:54.135258+00:00"}
+{"event": "request_finished", "request_id": "894b00c1-b078-46ba-9987-1b04b36ad162", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.32901610000408255, "success": true, "error": null}
+{"event": "request_started", "request_id": "afcf608a-67e9-45ba-b59c-84d0be930069", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:54.374667+00:00"}
+{"event": "request_finished", "request_id": "d34bff11-cbe8-4ba4-8935-4f48b36ccc6e", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3223790999909397, "success": true, "error": null}
+{"event": "request_started", "request_id": "6eae8f6b-81d6-4d76-a3b5-aace6213835c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:54.470952+00:00"}
+{"event": "request_finished", "request_id": "afcf608a-67e9-45ba-b59c-84d0be930069", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.35191590001340955, "success": true, "error": null}
+{"event": "request_started", "request_id": "b396b58e-a35a-4816-816f-5c5eb88c666a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:54.740274+00:00"}
+{"event": "request_finished", "request_id": "6eae8f6b-81d6-4d76-a3b5-aace6213835c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.294845800002804, "success": true, "error": null}
+{"event": "request_started", "request_id": "6537750c-7dbe-4cf8-82ea-fad6d8971118", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:54.775076+00:00"}
+{"event": "request_finished", "request_id": "b396b58e-a35a-4816-816f-5c5eb88c666a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2651391999970656, "success": true, "error": null}
+{"event": "request_started", "request_id": "aaa806fd-1dbe-4cda-8888-4b26c22187d5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:55.010194+00:00"}
+{"event": "request_finished", "request_id": "6537750c-7dbe-4cf8-82ea-fad6d8971118", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2819913999992423, "success": true, "error": null}
+{"event": "request_started", "request_id": "8096d459-be2f-42af-bba0-036e6ed572db", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:55.071115+00:00"}
+{"event": "request_finished", "request_id": "aaa806fd-1dbe-4cda-8888-4b26c22187d5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27992520001134835, "success": true, "error": null}
+{"event": "request_started", "request_id": "fa1f996a-9f77-4d53-b6d2-26c0472e758a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:55.304830+00:00"}
+{"event": "request_finished", "request_id": "8096d459-be2f-42af-bba0-036e6ed572db", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2860346000234131, "success": true, "error": null}
+{"event": "request_started", "request_id": "e39bb8e6-9a75-4042-bd8b-7afe7d35e5e6", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:55.360860+00:00"}
+{"event": "request_finished", "request_id": "fa1f996a-9f77-4d53-b6d2-26c0472e758a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.28010400000493973, "success": true, "error": null}
+{"event": "request_started", "request_id": "6816a751-b9bd-4973-a88f-a4f91d541dcd", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:55.602296+00:00"}
+{"event": "request_finished", "request_id": "e39bb8e6-9a75-4042-bd8b-7afe7d35e5e6", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.34715529999812134, "success": true, "error": null}
+{"event": "request_started", "request_id": "00b462ae-9441-4d5d-a177-aef7e0c80aee", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:55.714516+00:00"}
+{"event": "request_finished", "request_id": "00b462ae-9441-4d5d-a177-aef7e0c80aee", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2879108000197448, "success": true, "error": null}
+{"event": "request_started", "request_id": "e3570244-f708-45b0-b0fc-b8cae9bdb8ec", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:56.014383+00:00"}
+{"event": "request_finished", "request_id": "6816a751-b9bd-4973-a88f-a4f91d541dcd", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.5474336999759544, "success": true, "error": null}
+{"event": "request_started", "request_id": "39014ca2-0a24-442b-a654-db95b8bc8f59", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:56.158823+00:00"}
+{"event": "request_finished", "request_id": "e3570244-f708-45b0-b0fc-b8cae9bdb8ec", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27711540000746027, "success": true, "error": null}
+{"event": "request_started", "request_id": "56bb8893-9949-4dbe-b820-7e5d4fd21c18", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:56.311470+00:00"}
+{"event": "request_finished", "request_id": "39014ca2-0a24-442b-a654-db95b8bc8f59", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25352230001590215, "success": true, "error": null}
+{"event": "request_started", "request_id": "48c86526-8557-4c12-89cb-c2c6dd03e0b1", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:56.422777+00:00"}
+{"event": "request_finished", "request_id": "56bb8893-9949-4dbe-b820-7e5d4fd21c18", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.24672799999825656, "success": true, "error": null}
+{"event": "request_started", "request_id": "f26476e4-26e3-424b-a165-4a1e3659a2b5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:56.567113+00:00"}
+{"event": "request_finished", "request_id": "48c86526-8557-4c12-89cb-c2c6dd03e0b1", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.30508080002618954, "success": true, "error": null}
+{"event": "request_started", "request_id": "448e1fc5-96eb-40c5-b78e-2a7ca1c09f68", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:56.735427+00:00"}
+{"event": "request_finished", "request_id": "f26476e4-26e3-424b-a165-4a1e3659a2b5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.28830899999593385, "success": true, "error": null}
+{"event": "request_started", "request_id": "0f748c2a-c009-46c1-81ae-6845ff5da2df", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:56.867244+00:00"}
+{"event": "request_finished", "request_id": "448e1fc5-96eb-40c5-b78e-2a7ca1c09f68", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.37551059998804703, "success": true, "error": null}
+{"event": "request_started", "request_id": "e14eb19f-3d3a-4350-8fce-6c0a696f02c9", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:57.120549+00:00"}
+{"event": "request_finished", "request_id": "0f748c2a-c009-46c1-81ae-6845ff5da2df", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2653518999868538, "success": true, "error": null}
+{"event": "request_started", "request_id": "bcac07b6-de8f-4c97-bb61-52e902a4fd20", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:57.155603+00:00"}
+{"event": "request_finished", "request_id": "e14eb19f-3d3a-4350-8fce-6c0a696f02c9", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2699920999875758, "success": true, "error": null}
+{"event": "request_started", "request_id": "396c99f1-c52b-4615-bb29-21e144a2ec0b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:57.409593+00:00"}
+{"event": "request_finished", "request_id": "bcac07b6-de8f-4c97-bb61-52e902a4fd20", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27252800000132993, "success": true, "error": null}
+{"event": "request_started", "request_id": "f7b972f5-f127-4d25-8375-5addb5da2db4", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:57.441128+00:00"}
+{"event": "request_finished", "request_id": "396c99f1-c52b-4615-bb29-21e144a2ec0b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26893180000479333, "success": true, "error": null}
+{"event": "request_started", "request_id": "08c74621-be57-4d88-a1a6-9728938932a0", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:57.684642+00:00"}
+{"event": "request_finished", "request_id": "f7b972f5-f127-4d25-8375-5addb5da2db4", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25190869998186827, "success": true, "error": null}
+{"event": "request_started", "request_id": "d04d946d-6dfc-485e-9747-fbd54af2148f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:57.711624+00:00"}
+{"event": "request_finished", "request_id": "08c74621-be57-4d88-a1a6-9728938932a0", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2856156000052579, "success": true, "error": null}
+{"event": "request_started", "request_id": "a8518612-dd7f-45c8-8794-6a641dfc645b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:57.983732+00:00"}
+{"event": "request_finished", "request_id": "d04d946d-6dfc-485e-9747-fbd54af2148f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3221215000085067, "success": true, "error": null}
+{"event": "request_started", "request_id": "53ee3b92-3af6-47c3-88b7-5d21e85300a5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:58.042865+00:00"}
+{"event": "request_finished", "request_id": "a8518612-dd7f-45c8-8794-6a641dfc645b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.32195479999063537, "success": true, "error": null}
+{"event": "request_started", "request_id": "ef58e4f7-ce8f-420e-b514-b46e6c5d1295", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:58.314861+00:00"}
+{"event": "request_finished", "request_id": "53ee3b92-3af6-47c3-88b7-5d21e85300a5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.28620329999830574, "success": true, "error": null}
+{"event": "request_started", "request_id": "718d01db-4cf0-467f-a041-e19838914717", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:58.324043+00:00"}
+{"event": "request_finished", "request_id": "ef58e4f7-ce8f-420e-b514-b46e6c5d1295", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26787169999442995, "success": true, "error": null}
+{"event": "request_started", "request_id": "f89b00b1-f59e-45a3-8d5b-7de911811bd6", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:58.596056+00:00"}
+{"event": "request_finished", "request_id": "718d01db-4cf0-467f-a041-e19838914717", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2667749999964144, "success": true, "error": null}
+{"event": "request_started", "request_id": "a48092d8-5df8-409b-9058-b9cd55edef8b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:58.626299+00:00"}
+{"event": "request_finished", "request_id": "a48092d8-5df8-409b-9058-b9cd55edef8b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2540659000223968, "success": true, "error": null}
+{"event": "request_started", "request_id": "0b63d897-631e-4396-afea-a3d2727e2deb", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:58.893712+00:00"}
+{"event": "request_finished", "request_id": "f89b00b1-f59e-45a3-8d5b-7de911811bd6", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3356611999915913, "success": true, "error": null}
+{"event": "request_started", "request_id": "4471c817-c5a5-402f-afb4-2dc14fbf4935", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:58.945638+00:00"}
+{"event": "request_finished", "request_id": "0b63d897-631e-4396-afea-a3d2727e2deb", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3018411999801174, "success": true, "error": null}
+{"event": "request_started", "request_id": "39d91aaa-7a1a-4b56-b116-53b0561154a5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:59.205231+00:00"}
+{"event": "request_finished", "request_id": "4471c817-c5a5-402f-afb4-2dc14fbf4935", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3016056999913417, "success": true, "error": null}
+{"event": "request_started", "request_id": "3d2b0c10-6537-4391-8d53-60edeae66b16", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:59.262016+00:00"}
+{"event": "request_finished", "request_id": "39d91aaa-7a1a-4b56-b116-53b0561154a5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.28866609997930937, "success": true, "error": null}
+{"event": "request_started", "request_id": "63653d76-7353-4da1-aa0e-893582217ada", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:59.495806+00:00"}
+{"event": "request_finished", "request_id": "3d2b0c10-6537-4391-8d53-60edeae66b16", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2562407999939751, "success": true, "error": null}
+{"event": "request_started", "request_id": "b39cac55-2d68-4959-9ceb-0b255c180371", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:59.511918+00:00"}
+{"event": "request_finished", "request_id": "63653d76-7353-4da1-aa0e-893582217ada", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2680751000007149, "success": true, "error": null}
+{"event": "request_started", "request_id": "764976d1-50f6-4fad-a6ef-ca7735f87c2b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:59.780778+00:00"}
+{"event": "request_finished", "request_id": "b39cac55-2d68-4959-9ceb-0b255c180371", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.32680510001955554, "success": true, "error": null}
+{"event": "request_started", "request_id": "4717776b-54c9-48c8-a5ae-cc603d9db373", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:46:59.860825+00:00"}
+{"event": "request_finished", "request_id": "764976d1-50f6-4fad-a6ef-ca7735f87c2b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2773594000027515, "success": true, "error": null}
+{"event": "request_started", "request_id": "e6bef02b-c614-4e62-b661-ba7c8bf2220e", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:00.063288+00:00"}
+{"event": "request_finished", "request_id": "4717776b-54c9-48c8-a5ae-cc603d9db373", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2863768999814056, "success": true, "error": null}
+{"event": "request_started", "request_id": "46c3dc87-1b0d-4491-9846-a3d356f92e3b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:00.147832+00:00"}
+{"event": "request_finished", "request_id": "e6bef02b-c614-4e62-b661-ba7c8bf2220e", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.266902699979255, "success": true, "error": null}
+{"event": "request_started", "request_id": "9a77dad7-c5c9-4ceb-8ada-29c02e92f611", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:00.348332+00:00"}
+{"event": "request_finished", "request_id": "46c3dc87-1b0d-4491-9846-a3d356f92e3b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25860149998334236, "success": true, "error": null}
+{"event": "request_started", "request_id": "c4605815-0e83-4ed0-9caa-6e6d27fc7ecc", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:00.432802+00:00"}
+{"event": "request_finished", "request_id": "9a77dad7-c5c9-4ceb-8ada-29c02e92f611", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29388049998669885, "success": true, "error": null}
+{"event": "request_started", "request_id": "fa4aae59-eef5-4905-8e6f-2cc66ac80704", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:00.650688+00:00"}
+{"event": "request_finished", "request_id": "c4605815-0e83-4ed0-9caa-6e6d27fc7ecc", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31187730000237934, "success": true, "error": null}
+{"event": "request_started", "request_id": "80ebe54e-2725-4a22-877c-626a23e0cad5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:00.756448+00:00"}
+{"event": "request_finished", "request_id": "fa4aae59-eef5-4905-8e6f-2cc66ac80704", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25247539998963475, "success": true, "error": null}
+{"event": "request_started", "request_id": "e8d0e50f-da48-4eae-a963-d618ea6beac5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:00.921954+00:00"}
+{"event": "request_finished", "request_id": "80ebe54e-2725-4a22-877c-626a23e0cad5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.38934309998876415, "success": true, "error": null}
+{"event": "request_started", "request_id": "8f22d9eb-3364-407d-8b69-edd17955272d", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:01.160632+00:00"}
+{"event": "request_finished", "request_id": "e8d0e50f-da48-4eae-a963-d618ea6beac5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26155860000289977, "success": true, "error": null}
+{"event": "request_started", "request_id": "1c26df41-c689-4f4c-933b-ce5d83355fd1", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:01.201231+00:00"}
+{"event": "request_finished", "request_id": "8f22d9eb-3364-407d-8b69-edd17955272d", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2678922000050079, "success": true, "error": null}
+{"event": "request_started", "request_id": "4f3519ea-7919-4f8a-9d1a-83c0e743b279", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:01.431449+00:00"}
+{"event": "request_finished", "request_id": "1c26df41-c689-4f4c-933b-ce5d83355fd1", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3791876999894157, "success": true, "error": null}
+{"event": "request_started", "request_id": "4255f766-c9bc-497d-9ce5-4af040bff3e7", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:01.590424+00:00"}
+{"event": "request_finished", "request_id": "4f3519ea-7919-4f8a-9d1a-83c0e743b279", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2796176999981981, "success": true, "error": null}
+{"event": "request_started", "request_id": "d048e228-785a-4ce4-81d1-c758375f9ca5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:01.719756+00:00"}
+{"event": "request_finished", "request_id": "4255f766-c9bc-497d-9ce5-4af040bff3e7", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2900202999881003, "success": true, "error": null}
+{"event": "request_started", "request_id": "1077def1-0eb4-4c44-bda6-557dd6db2560", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:01.878932+00:00"}
+{"event": "request_finished", "request_id": "d048e228-785a-4ce4-81d1-c758375f9ca5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2604826000169851, "success": true, "error": null}
+{"event": "request_started", "request_id": "f1fdcf55-2536-4036-95f5-cb7fe1e868e7", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:02.004069+00:00"}
+{"event": "request_finished", "request_id": "1077def1-0eb4-4c44-bda6-557dd6db2560", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.261799300002167, "success": true, "error": null}
+{"event": "request_started", "request_id": "e48ce7e8-9caa-4da4-99eb-4526aad61416", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:02.155939+00:00"}
+{"event": "request_finished", "request_id": "f1fdcf55-2536-4036-95f5-cb7fe1e868e7", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.24826240001129918, "success": true, "error": null}
+{"event": "request_started", "request_id": "3e476e7d-e09c-4e1d-9940-5b3c2b7f9efd", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:02.267661+00:00"}
+{"event": "request_finished", "request_id": "e48ce7e8-9caa-4da4-99eb-4526aad61416", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2875769999809563, "success": true, "error": null}
+{"event": "request_started", "request_id": "5f8e0857-24c7-4d10-ad49-04ca1df1d42b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:02.463581+00:00"}
+{"event": "request_finished", "request_id": "3e476e7d-e09c-4e1d-9940-5b3c2b7f9efd", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.259453200007556, "success": true, "error": null}
+{"event": "request_started", "request_id": "78392282-a6be-44c1-9875-0042f02009db", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:02.540854+00:00"}
+{"event": "request_finished", "request_id": "5f8e0857-24c7-4d10-ad49-04ca1df1d42b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26445930000045337, "success": true, "error": null}
+{"event": "request_started", "request_id": "d2481f2c-0a43-49da-9031-194a24d9091a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:02.735221+00:00"}
+{"event": "request_finished", "request_id": "78392282-a6be-44c1-9875-0042f02009db", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.24391889999969862, "success": true, "error": null}
+{"event": "request_started", "request_id": "47474671-ac64-49c0-9ac0-2a6c9f913819", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:02.788953+00:00"}
+{"event": "request_finished", "request_id": "d2481f2c-0a43-49da-9031-194a24d9091a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2605330999940634, "success": true, "error": null}
+{"event": "request_started", "request_id": "f5dc246e-b8ef-44f2-952e-7cb5dd523f73", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:02.994330+00:00"}
+{"event": "request_finished", "request_id": "47474671-ac64-49c0-9ac0-2a6c9f913819", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2860870999866165, "success": true, "error": null}
+{"event": "request_started", "request_id": "515ce94f-43e2-4464-980a-b2996ed685eb", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:03.094448+00:00"}
+{"event": "request_finished", "request_id": "f5dc246e-b8ef-44f2-952e-7cb5dd523f73", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.279419800004689, "success": true, "error": null}
+{"event": "request_started", "request_id": "ec34cc4a-33fd-40c1-b1ac-17f41959540a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:03.289586+00:00"}
+{"event": "request_finished", "request_id": "515ce94f-43e2-4464-980a-b2996ed685eb", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2594788999995217, "success": true, "error": null}
+{"event": "request_started", "request_id": "e178fddd-682f-43fd-b9e2-8edbbb5afe23", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:03.366798+00:00"}
+{"event": "request_finished", "request_id": "ec34cc4a-33fd-40c1-b1ac-17f41959540a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2529803999932483, "success": true, "error": null}
+{"event": "request_started", "request_id": "66873d67-b060-42ae-b77c-99749a1a8dda", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:03.554508+00:00"}
+{"event": "request_finished", "request_id": "e178fddd-682f-43fd-b9e2-8edbbb5afe23", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2660006000078283, "success": true, "error": null}
+{"event": "request_started", "request_id": "927549b4-bc60-405f-b23b-24b3a71794e1", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:03.641476+00:00"}
+{"event": "request_finished", "request_id": "66873d67-b060-42ae-b77c-99749a1a8dda", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2767509999976028, "success": true, "error": null}
+{"event": "request_started", "request_id": "a36634aa-9125-4a42-b7d5-d540864678a6", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:03.842234+00:00"}
+{"event": "request_finished", "request_id": "927549b4-bc60-405f-b23b-24b3a71794e1", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25945949999731965, "success": true, "error": null}
+{"event": "request_started", "request_id": "c237c8b1-63c6-4e9b-88c0-943a4f2559ae", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:03.918316+00:00"}
+{"event": "request_finished", "request_id": "a36634aa-9125-4a42-b7d5-d540864678a6", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2669537999900058, "success": true, "error": null}
+{"event": "request_started", "request_id": "7510ccdb-6be4-45d8-b3a8-1e724bdfa30a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:04.120017+00:00"}
+{"event": "request_finished", "request_id": "c237c8b1-63c6-4e9b-88c0-943a4f2559ae", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26503010001033545, "success": true, "error": null}
+{"event": "request_started", "request_id": "c4bc4cdc-b0be-4681-9c8e-832911a6029d", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:04.187707+00:00"}
+{"event": "request_finished", "request_id": "7510ccdb-6be4-45d8-b3a8-1e724bdfa30a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2549632999871392, "success": true, "error": null}
+{"event": "request_started", "request_id": "610bb9de-c416-410e-abe5-116eb57b488d", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:04.385657+00:00"}
+{"event": "request_finished", "request_id": "c4bc4cdc-b0be-4681-9c8e-832911a6029d", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25423039999441244, "success": true, "error": null}
+{"event": "request_started", "request_id": "cc6eedeb-605a-4248-832c-f07d5800ea12", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:04.465617+00:00"}
+{"event": "request_finished", "request_id": "610bb9de-c416-410e-abe5-116eb57b488d", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26911829999880865, "success": true, "error": null}
+{"event": "request_started", "request_id": "acc7c162-b788-4dbf-a4a8-8b3a7fc7b351", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:04.657022+00:00"}
+{"event": "request_finished", "request_id": "cc6eedeb-605a-4248-832c-f07d5800ea12", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26855839998461306, "success": true, "error": null}
+{"event": "request_started", "request_id": "25dd1800-a2f8-41ee-9d1c-2c9f59933518", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:04.735878+00:00"}
+{"event": "request_finished", "request_id": "acc7c162-b788-4dbf-a4a8-8b3a7fc7b351", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31214510000427254, "success": true, "error": null}
+{"event": "request_started", "request_id": "13d9a8dd-d3fe-49a2-bd37-0d947d855597", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:04.986076+00:00"}
+{"event": "request_finished", "request_id": "25dd1800-a2f8-41ee-9d1c-2c9f59933518", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27049819999956526, "success": true, "error": null}
+{"event": "request_started", "request_id": "ff6add9d-ae24-41b3-b873-926bb545f028", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:05.027131+00:00"}
+{"event": "request_finished", "request_id": "13d9a8dd-d3fe-49a2-bd37-0d947d855597", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3105253000103403, "success": true, "error": null}
+{"event": "request_started", "request_id": "78092dc6-9def-4293-b6a1-2083d42f1c6e", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:05.309607+00:00"}
+{"event": "request_finished", "request_id": "ff6add9d-ae24-41b3-b873-926bb545f028", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.34663720001117326, "success": true, "error": null}
+{"event": "request_started", "request_id": "81ee98a2-786e-4c55-ab18-7eddc9082bc2", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:05.385589+00:00"}
+{"event": "request_finished", "request_id": "78092dc6-9def-4293-b6a1-2083d42f1c6e", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29071589998784475, "success": true, "error": null}
+{"event": "request_started", "request_id": "232669d1-f9b1-4586-a3d7-595a303a55cc", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:05.620772+00:00"}
+{"event": "request_finished", "request_id": "81ee98a2-786e-4c55-ab18-7eddc9082bc2", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2871824999747332, "success": true, "error": null}
+{"event": "request_started", "request_id": "e304ba2f-5665-48df-991e-86c760f09d18", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:05.691768+00:00"}
+{"event": "request_finished", "request_id": "232669d1-f9b1-4586-a3d7-595a303a55cc", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.24864499998511747, "success": true, "error": null}
+{"event": "request_started", "request_id": "a2dffb61-c659-459a-ae55-978b0424db5a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:05.879638+00:00"}
+{"event": "request_finished", "request_id": "e304ba2f-5665-48df-991e-86c760f09d18", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2635407000198029, "success": true, "error": null}
+{"event": "request_started", "request_id": "42ba597c-a371-4fdc-8759-20c7f0bfd488", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:05.965016+00:00"}
+{"event": "request_finished", "request_id": "a2dffb61-c659-459a-ae55-978b0424db5a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.30285529998946004, "success": true, "error": null}
+{"event": "request_started", "request_id": "b61cc72b-0238-46e3-8fdc-ae8e802a839e", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:06.182440+00:00"}
+{"event": "request_finished", "request_id": "42ba597c-a371-4fdc-8759-20c7f0bfd488", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26139910001074895, "success": true, "error": null}
+{"event": "request_started", "request_id": "8d280348-7585-4dd6-8087-52964f3c62d9", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:06.243936+00:00"}
+{"event": "request_finished", "request_id": "b61cc72b-0238-46e3-8fdc-ae8e802a839e", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2626555000024382, "success": true, "error": null}
+{"event": "request_started", "request_id": "cd1a0a58-a778-4562-af53-1f98e249638f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:06.460788+00:00"}
+{"event": "request_finished", "request_id": "8d280348-7585-4dd6-8087-52964f3c62d9", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.24904619998415, "success": true, "error": null}
+{"event": "request_started", "request_id": "983a8742-3b42-4f79-bf02-10c22f6611d7", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:06.503378+00:00"}
+{"event": "request_finished", "request_id": "983a8742-3b42-4f79-bf02-10c22f6611d7", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25564240000676364, "success": true, "error": null}
+{"event": "request_finished", "request_id": "cd1a0a58-a778-4562-af53-1f98e249638f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2929615000030026, "success": true, "error": null}
+{"event": "request_started", "request_id": "91f68e41-8e80-461d-8278-1f82f16fbafc", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:06.778434+00:00"}
+{"event": "request_started", "request_id": "586deeb3-7dd4-4578-8ff5-98a1fbff366c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:06.790952+00:00"}
+{"event": "request_finished", "request_id": "586deeb3-7dd4-4578-8ff5-98a1fbff366c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26947860000655055, "success": true, "error": null}
+{"event": "request_started", "request_id": "5e78fab5-21f4-41a1-a9b6-76dd71a26d37", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:07.073268+00:00"}
+{"event": "request_finished", "request_id": "91f68e41-8e80-461d-8278-1f82f16fbafc", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3557452999812085, "success": true, "error": null}
+{"event": "request_started", "request_id": "5c91b2f0-2dd7-4c2f-8ab0-4dbfbc500c4c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:07.152822+00:00"}
+{"event": "request_finished", "request_id": "5e78fab5-21f4-41a1-a9b6-76dd71a26d37", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3548114000004716, "success": true, "error": null}
+{"event": "request_finished", "request_id": "5c91b2f0-2dd7-4c2f-8ab0-4dbfbc500c4c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2912369999976363, "success": true, "error": null}
+{"event": "request_started", "request_id": "88a16d40-75ec-408a-8dc5-46bfe41619f4", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:07.448105+00:00"}
+{"event": "request_started", "request_id": "293026d1-6daf-4e48-8c85-e0be345397c8", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:07.466782+00:00"}
+{"event": "request_finished", "request_id": "88a16d40-75ec-408a-8dc5-46bfe41619f4", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27654530000290833, "success": true, "error": null}
+{"event": "request_started", "request_id": "449c121d-4015-4f4f-8e25-7775602c3cd8", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:07.744509+00:00"}
+{"event": "request_finished", "request_id": "293026d1-6daf-4e48-8c85-e0be345397c8", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2825332999927923, "success": true, "error": null}
+{"event": "request_started", "request_id": "5e302bf0-0c4f-481b-8fe2-49663404c454", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:07.783308+00:00"}
+{"event": "request_finished", "request_id": "449c121d-4015-4f4f-8e25-7775602c3cd8", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25883770000655204, "success": true, "error": null}
+{"event": "request_started", "request_id": "dbb3604b-a670-405f-88b4-ab1cca5c68cc", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:08.018466+00:00"}
+{"event": "request_finished", "request_id": "5e302bf0-0c4f-481b-8fe2-49663404c454", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2574871999968309, "success": true, "error": null}
+{"event": "request_started", "request_id": "959be33e-4698-4d73-9424-bb12d0edd891", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:08.067668+00:00"}
+{"event": "request_finished", "request_id": "dbb3604b-a670-405f-88b4-ab1cca5c68cc", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.290830999991158, "success": true, "error": null}
+{"event": "request_started", "request_id": "d0cb7a13-8e15-48ca-90ca-c7cb163e1474", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:08.316734+00:00"}
+{"event": "request_finished", "request_id": "959be33e-4698-4d73-9424-bb12d0edd891", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2699057999998331, "success": true, "error": null}
+{"event": "request_started", "request_id": "21624620-3823-47b3-89a0-7bd238c7499c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:08.346621+00:00"}
+{"event": "request_finished", "request_id": "d0cb7a13-8e15-48ca-90ca-c7cb163e1474", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31539970001904294, "success": true, "error": null}
+{"event": "request_started", "request_id": "bc1dee14-b2a4-4bd4-aa0c-80b6cd380dba", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:08.635939+00:00"}
+{"event": "request_finished", "request_id": "21624620-3823-47b3-89a0-7bd238c7499c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.33326889999443665, "success": true, "error": null}
+{"event": "request_started", "request_id": "3b8619f6-e22e-43a9-8e03-e2df2b1e6de9", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:08.684778+00:00"}
+{"event": "request_finished", "request_id": "bc1dee14-b2a4-4bd4-aa0c-80b6cd380dba", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2666717999964021, "success": true, "error": null}
+{"event": "request_started", "request_id": "60cd533f-4950-4f1e-aa5e-03e60e335b0a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:08.916444+00:00"}
+{"event": "request_finished", "request_id": "3b8619f6-e22e-43a9-8e03-e2df2b1e6de9", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2574026999936905, "success": true, "error": null}
+{"event": "request_started", "request_id": "56d83c1f-88be-4700-8b4c-5722153e6709", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:47:08.962980+00:00"}
+{"event": "request_finished", "request_id": "60cd533f-4950-4f1e-aa5e-03e60e335b0a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26590940001187846, "success": true, "error": null}
+{"event": "request_finished", "request_id": "56d83c1f-88be-4700-8b4c-5722153e6709", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.25749570000334643, "success": true, "error": null}
+{"event": "request_started", "request_id": "15009529-7553-45ef-8f28-a14c1135c2a6", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:21.573901+00:00"}
+{"event": "request_finished", "request_id": "15009529-7553-45ef-8f28-a14c1135c2a6", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.47255790000781417, "success": true, "error": null}
+{"event": "request_started", "request_id": "0b7d59a8-2504-400e-9f50-e96ea4a5022d", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:22.056560+00:00"}
+{"event": "request_finished", "request_id": "0b7d59a8-2504-400e-9f50-e96ea4a5022d", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3113193000026513, "success": true, "error": null}
+{"event": "request_started", "request_id": "8566573d-4ecd-4337-bab3-e70227f08bd0", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:22.371607+00:00"}
+{"event": "request_finished", "request_id": "8566573d-4ecd-4337-bab3-e70227f08bd0", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29326819998095743, "success": true, "error": null}
+{"event": "request_started", "request_id": "1f64b47f-c0e1-452b-baa8-3f493da7ae7c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:22.675630+00:00"}
+{"event": "request_finished", "request_id": "1f64b47f-c0e1-452b-baa8-3f493da7ae7c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31738469999982044, "success": true, "error": null}
+{"event": "request_started", "request_id": "18ee4107-1a46-4b52-8469-7179515caa30", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:23.003645+00:00"}
+{"event": "request_finished", "request_id": "18ee4107-1a46-4b52-8469-7179515caa30", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.26919289998477325, "success": true, "error": null}
+{"event": "request_started", "request_id": "7f7e8ad0-fd72-4c76-9f2a-16d2d2f2f099", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:23.278611+00:00"}
+{"event": "request_finished", "request_id": "7f7e8ad0-fd72-4c76-9f2a-16d2d2f2f099", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.256677800003672, "success": true, "error": null}
+{"event": "request_started", "request_id": "5ff049b9-0f6f-4a00-b578-269235cd7772", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:23.545465+00:00"}
+{"event": "request_finished", "request_id": "5ff049b9-0f6f-4a00-b578-269235cd7772", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3213205999927595, "success": true, "error": null}
+{"event": "request_started", "request_id": "9712ea29-2a35-42db-820e-bcc293d6f544", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:23.874183+00:00"}
+{"event": "request_finished", "request_id": "9712ea29-2a35-42db-820e-bcc293d6f544", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.284822699992219, "success": true, "error": null}
+{"event": "request_started", "request_id": "17d1faeb-99d7-4763-ac9c-c84a0d34a50a", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:24.164788+00:00"}
+{"event": "request_finished", "request_id": "17d1faeb-99d7-4763-ac9c-c84a0d34a50a", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3288651999901049, "success": true, "error": null}
+{"event": "request_started", "request_id": "5f138e7a-b5e9-4249-bcdd-e5ffb5299fc4", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:24.500244+00:00"}
+{"event": "request_finished", "request_id": "5f138e7a-b5e9-4249-bcdd-e5ffb5299fc4", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2689358000061475, "success": true, "error": null}
+{"event": "request_started", "request_id": "07741d9f-690d-4b37-9c68-541a9831e0ee", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:24.774777+00:00"}
+{"event": "request_finished", "request_id": "07741d9f-690d-4b37-9c68-541a9831e0ee", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3273173999914434, "success": true, "error": null}
+{"event": "request_started", "request_id": "6d440f83-4fa2-4eb4-8ce9-7bbcd180c890", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:25.108688+00:00"}
+{"event": "request_finished", "request_id": "6d440f83-4fa2-4eb4-8ce9-7bbcd180c890", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.30082050000783056, "success": true, "error": null}
+{"event": "request_started", "request_id": "46fc0d18-7fd2-44df-abb0-89a3e610a751", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:25.423983+00:00"}
+{"event": "request_finished", "request_id": "46fc0d18-7fd2-44df-abb0-89a3e610a751", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2793775000027381, "success": true, "error": null}
+{"event": "request_started", "request_id": "278b1768-3a0a-4a47-83a9-c1329e6ea082", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:25.708853+00:00"}
+{"event": "request_finished", "request_id": "278b1768-3a0a-4a47-83a9-c1329e6ea082", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3575927000201773, "success": true, "error": null}
+{"event": "request_started", "request_id": "a599db0e-01cc-486f-8fdf-013347d959da", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:26.072204+00:00"}
+{"event": "request_finished", "request_id": "a599db0e-01cc-486f-8fdf-013347d959da", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2562954000022728, "success": true, "error": null}
+{"event": "request_started", "request_id": "4a41fde7-be4d-4450-a84e-000d98f373a9", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:26.336800+00:00"}
+{"event": "request_finished", "request_id": "4a41fde7-be4d-4450-a84e-000d98f373a9", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3206343999772798, "success": true, "error": null}
+{"event": "request_started", "request_id": "304b9151-320e-4ddc-b9a1-403ab7402ce5", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:26.671792+00:00"}
+{"event": "request_finished", "request_id": "304b9151-320e-4ddc-b9a1-403ab7402ce5", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3088458999991417, "success": true, "error": null}
+{"event": "request_started", "request_id": "5e80d1cc-d4bd-4275-9eda-1ebdd02c2328", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:26.985802+00:00"}
+{"event": "request_finished", "request_id": "5e80d1cc-d4bd-4275-9eda-1ebdd02c2328", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3007503999979235, "success": true, "error": null}
+{"event": "request_started", "request_id": "f8f97131-5f52-4787-a559-b02a0c08a593", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:27.294716+00:00"}
+{"event": "request_finished", "request_id": "f8f97131-5f52-4787-a559-b02a0c08a593", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.29290479997871444, "success": true, "error": null}
+{"event": "request_started", "request_id": "590e66f7-b69f-4ff8-8a81-18fcb1d06ed0", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:27.605642+00:00"}
+{"event": "request_finished", "request_id": "590e66f7-b69f-4ff8-8a81-18fcb1d06ed0", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3347131999908015, "success": true, "error": null}
+{"event": "request_started", "request_id": "5ba75422-26e6-4529-b0fa-748fa5e7275c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:27.946269+00:00"}
+{"event": "request_finished", "request_id": "5ba75422-26e6-4529-b0fa-748fa5e7275c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2930608000024222, "success": true, "error": null}
+{"event": "request_started", "request_id": "97b285e6-cd60-4d43-8922-33e1d1d5ace1", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:28.247365+00:00"}
+{"event": "request_finished", "request_id": "97b285e6-cd60-4d43-8922-33e1d1d5ace1", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2559166999999434, "success": true, "error": null}
+{"event": "request_started", "request_id": "e070c8f6-4167-4589-9b81-a5ba1ad95808", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:28.509443+00:00"}
+{"event": "request_finished", "request_id": "e070c8f6-4167-4589-9b81-a5ba1ad95808", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.24164689998724498, "success": true, "error": null}
+{"event": "request_started", "request_id": "75517452-d2d9-4921-9aee-c7519a495db9", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:28.764836+00:00"}
+{"event": "request_finished", "request_id": "75517452-d2d9-4921-9aee-c7519a495db9", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.27967449999414384, "success": true, "error": null}
+{"event": "request_started", "request_id": "59c68fef-1522-4c70-b0e5-5095429c23e2", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:29.057456+00:00"}
+{"event": "request_finished", "request_id": "59c68fef-1522-4c70-b0e5-5095429c23e2", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.283675199985737, "success": true, "error": null}
+{"event": "request_started", "request_id": "a5ceebf5-dcd9-4f71-b362-c469545d324c", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:29.350549+00:00"}
+{"event": "request_finished", "request_id": "a5ceebf5-dcd9-4f71-b362-c469545d324c", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31185899997944944, "success": true, "error": null}
+{"event": "request_started", "request_id": "1e835e72-8fff-4068-bd9d-9c82b9281956", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:29.669439+00:00"}
+{"event": "request_finished", "request_id": "1e835e72-8fff-4068-bd9d-9c82b9281956", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31383530001039617, "success": true, "error": null}
+{"event": "request_started", "request_id": "da6cb421-147b-42c4-b9ee-077132d88810", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:29.996609+00:00"}
+{"event": "request_finished", "request_id": "da6cb421-147b-42c4-b9ee-077132d88810", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3511004999745637, "success": true, "error": null}
+{"event": "request_started", "request_id": "5425fbcd-f1e3-48fd-a555-1da1badf996f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:30.372534+00:00"}
+{"event": "request_finished", "request_id": "5425fbcd-f1e3-48fd-a555-1da1badf996f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.2578897000057623, "success": true, "error": null}
+{"event": "request_started", "request_id": "ca1a41e8-e900-47af-9455-fc9e8a80b2d2", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:30.645345+00:00"}
+{"event": "request_finished", "request_id": "ca1a41e8-e900-47af-9455-fc9e8a80b2d2", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3394470000057481, "success": true, "error": null}
+{"event": "request_started", "request_id": "18770ea4-b65b-4fb7-b38b-23cc07bc417f", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:31.003956+00:00"}
+{"event": "request_finished", "request_id": "18770ea4-b65b-4fb7-b38b-23cc07bc417f", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3072299000050407, "success": true, "error": null}
+{"event": "request_started", "request_id": "fc379e75-cdfe-45c7-a469-2a5ee4b531a7", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:31.323275+00:00"}
+{"event": "request_finished", "request_id": "fc379e75-cdfe-45c7-a469-2a5ee4b531a7", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.31326190000982024, "success": true, "error": null}
+{"event": "request_started", "request_id": "4795cd87-60f8-477b-9f27-794d45cc4bb2", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:31.661810+00:00"}
+{"event": "request_finished", "request_id": "4795cd87-60f8-477b-9f27-794d45cc4bb2", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.3340347000048496, "success": true, "error": null}
+{"event": "request_started", "request_id": "8f859f61-6fad-40f0-8e7c-aa81d39e5446", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:31.997187+00:00"}
+{"event": "request_finished", "request_id": "8f859f61-6fad-40f0-8e7c-aa81d39e5446", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.28492849998292513, "success": true, "error": null}
+{"event": "request_started", "request_id": "5e205378-5f66-4d85-987d-04b95060a48b", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:32.307621+00:00"}
+{"event": "request_finished", "request_id": "5e205378-5f66-4d85-987d-04b95060a48b", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.33713739999802783, "success": true, "error": null}
+{"event": "request_started", "request_id": "16d37e7d-72e2-4fdd-8801-9fbdd3ba339e", "endpoint": "/v1/context", "attempt": 1, "timestamp_utc": "2026-12-04T12:50:32.666215+00:00"}
+{"event": "request_finished", "request_id": "16d37e7d-72e2-4fdd-8801-9fbdd3ba339e", "endpoint": "/v1/context", "attempt": 1, "status_code": 200, "latency_seconds": 0.30562029997236095, "success": true, "error": null}

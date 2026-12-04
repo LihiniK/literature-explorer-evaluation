@@ -1,0 +1,22 @@
+{
+  "total_collection_files": 183,
+  "documents_tested": 183,
+  "successful_tests": 183,
+  "failed_tests": 0,
+  "unique_queries": 180,
+  "cached_responses": 8,
+  "success_rate": 1.0,
+  "exact_hit_at_1": 0.912568306010929,
+  "exact_hit_at_3": 0.9398907103825137,
+  "exact_hit_at_5": 0.9398907103825137,
+  "title_hit_at_5": 0.9398907103825137,
+  "mrr_at_5": 0.9262295081967213,
+  "exact_documents_discovered": 172,
+  "end_to_end_hit_at_5": 0.9398907103825137,
+  "mean_latency_seconds": 0.30007694098307075,
+  "median_latency_seconds": 0.28697240000474267,
+  "p95_latency_seconds": 0.37881998998927885,
+  "max_latency_seconds": 0.5474336999759544,
+  "unique_collection_files_observed": 172,
+  "collection_observation_rate": 0.9398907103825137
+}

@@ -1,0 +1,297 @@
+[
+  {
+    "question_id": "Q021",
+    "category": "comparative",
+    "original_query": "Based on the provided documents, compare how 'Agent-SafetyBench' and 'AgentDojo' characterize the performance or safety of LLM agents in terms of quantitative scores or success rates.",
+    "query_variant": "Based on the available research papers, please answer: Based on the provided documents, compare how 'Agent-SafetyBench' and 'AgentDojo' characterize the performance or safety of LLM agents in terms of quantitative scores or success rates.",
+    "success": true,
+    "original_source_recall": 0.5,
+    "variant_source_recall": 0.5,
+    "source_recall_change": 0.0,
+    "source_jaccard": 0.8,
+    "original_sources": [
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+      "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf"
+    ],
+    "variant_response": {
+      "query": "Based on the available research papers, please answer: Based on the provided documents, compare how 'Agent-SafetyBench' and 'AgentDojo' characterize the performance or safety of LLM agents in terms of quantitative scores or success rates.",
+      "request_id": "4a41fde7-be4d-4450-a84e-000d98f373a9",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.3206343999772798,
+      "error": null,
+      "retrieved_sources": [
+        "147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+        "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+        "032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+        "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+        "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q004",
+    "category": "factual",
+    "original_query": "What is MIRA, and what specific clinical capabilities does it demonstrate within its sandboxed EHR environment?",
+    "query_variant": "Using the scientific literature, please answer the following question: What is MIRA, and what specific clinical capabilities does it demonstrate within its sandboxed EHR environment?",
+    "success": true,
+    "original_source_recall": 1.0,
+    "variant_source_recall": 1.0,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "083 - Towards autonomous medical artificial intelligence agents.pdf"
+    ],
+    "variant_response": {
+      "query": "Using the scientific literature, please answer the following question: What is MIRA, and what specific clinical capabilities does it demonstrate within its sandboxed EHR environment?",
+      "request_id": "304b9151-320e-4ddc-b9a1-403ab7402ce5",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.3088458999991417,
+      "error": null,
+      "retrieved_sources": [
+        "083 - Towards autonomous medical artificial intelligence agents.pdf",
+        "083 - Towards autonomous medical artificial intelligence agents.pdf",
+        "083 - Towards autonomous medical artificial intelligence agents.pdf",
+        "083 - Towards autonomous medical artificial intelligence agents.pdf",
+        "083 - Towards autonomous medical artificial intelligence agents.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q001",
+    "category": "factual",
+    "original_query": "According to the design space proposed by Stähle et al., what are the six dimensions used to categorize systems in mixed-initiative visual analytics, and which of these dimensions specifically relate to the agent?",
+    "query_variant": "Based on the available research papers, please answer: According to the design space proposed by Stähle et al., what are the six dimensions used to categorize systems in mixed-initiative visual analytics, and which of these dimensions specifically relate to the agent?",
+    "success": true,
+    "original_source_recall": 1.0,
+    "variant_source_recall": 1.0,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+    ],
+    "variant_response": {
+      "query": "Based on the available research papers, please answer: According to the design space proposed by Stähle et al., what are the six dimensions used to categorize systems in mixed-initiative visual analytics, and which of these dimensions specifically relate to the agent?",
+      "request_id": "5e80d1cc-d4bd-4275-9eda-1ebdd02c2328",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.3007503999979235,
+      "error": null,
+      "retrieved_sources": [
+        "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q024",
+    "category": "numerical",
+    "original_query": "In the WideSearch benchmark, what was the improvement in item-level F1 score when using the Agent Swarm framework compared to single-agent baselines?",
+    "query_variant": "Based on the available research papers, please answer: In the WideSearch benchmark, what was the improvement in item-level F1 score when using the Agent Swarm framework compared to single-agent baselines?",
+    "success": true,
+    "original_source_recall": 1.0,
+    "variant_source_recall": 1.0,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+      "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf"
+    ],
+    "variant_response": {
+      "query": "Based on the available research papers, please answer: In the WideSearch benchmark, what was the improvement in item-level F1 score when using the Agent Swarm framework compared to single-agent baselines?",
+      "request_id": "f8f97131-5f52-4787-a559-b02a0c08a593",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.29290479997871444,
+      "error": null,
+      "retrieved_sources": [
+        "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+        "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+        "014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+        "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+        "089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q009",
+    "category": "factual",
+    "original_query": "In the paper 'AI Agents Enable Adaptive Computer Worms', how do the authors define 'autonomous generative adversaries' and how does their attack logic differ from traditional worms like WannaCry?",
+    "query_variant": "Based on the available research papers, please answer: In the paper 'AI Agents Enable Adaptive Computer Worms', how do the authors define 'autonomous generative adversaries' and how does their attack logic differ from traditional worms like WannaCry?",
+    "success": true,
+    "original_source_recall": 1.0,
+    "variant_source_recall": 1.0,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+    ],
+    "variant_response": {
+      "query": "Based on the available research papers, please answer: In the paper 'AI Agents Enable Adaptive Computer Worms', how do the authors define 'autonomous generative adversaries' and how does their attack logic differ from traditional worms like WannaCry?",
+      "request_id": "590e66f7-b69f-4ff8-8a81-18fcb1d06ed0",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.3347131999908015,
+      "error": null,
+      "retrieved_sources": [
+        "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q008",
+    "category": "factual",
+    "original_query": "What are the two key modules incorporated into the Data Interpreter agent, and what are their specific functions?",
+    "query_variant": "Using the scientific literature, please answer the following question: What are the two key modules incorporated into the Data Interpreter agent, and what are their specific functions?",
+    "success": true,
+    "original_source_recall": 1.0,
+    "variant_source_recall": 1.0,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "124 - Data Interpreter An LLM Agent For Data Science.pdf"
+    ],
+    "variant_response": {
+      "query": "Using the scientific literature, please answer the following question: What are the two key modules incorporated into the Data Interpreter agent, and what are their specific functions?",
+      "request_id": "5ba75422-26e6-4529-b0fa-748fa5e7275c",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.2930608000024222,
+      "error": null,
+      "retrieved_sources": [
+        "124 - Data Interpreter An LLM Agent For Data Science.pdf",
+        "124 - Data Interpreter An LLM Agent For Data Science.pdf",
+        "124 - Data Interpreter An LLM Agent For Data Science.pdf",
+        "124 - Data Interpreter An LLM Agent For Data Science.pdf",
+        "124 - Data Interpreter An LLM Agent For Data Science.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q026",
+    "category": "numerical",
+    "original_query": "According to the 'Claude’s Constitution—January 2026' document, what is the specific date associated with this version of the constitution?",
+    "query_variant": "Based on the available research papers, please answer: According to the 'Claude’s Constitution—January 2026' document, what is the specific date associated with this version of the constitution?",
+    "success": true,
+    "original_source_recall": 1.0,
+    "variant_source_recall": 1.0,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "012 - A warning about ‘model welfare’.pdf"
+    ],
+    "variant_response": {
+      "query": "Based on the available research papers, please answer: According to the 'Claude’s Constitution—January 2026' document, what is the specific date associated with this version of the constitution?",
+      "request_id": "97b285e6-cd60-4d43-8922-33e1d1d5ace1",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.2559166999999434,
+      "error": null,
+      "retrieved_sources": [
+        "012 - A warning about ‘model welfare’.pdf",
+        "012 - A warning about ‘model welfare’.pdf",
+        "012 - A warning about ‘model welfare’.pdf",
+        "012 - A warning about ‘model welfare’.pdf",
+        "012 - A warning about ‘model welfare’.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q005",
+    "category": "factual",
+    "original_query": "Within the AGENTBREEDER framework, what are the distinct objectives and operational characteristics of BLUEAGENTBREEDER, REDAGENTBREEDER, and CAPABLEAGENTBREEDER?",
+    "query_variant": "Based on the available research papers, please answer: Within the AGENTBREEDER framework, what are the distinct objectives and operational characteristics of BLUEAGENTBREEDER, REDAGENTBREEDER, and CAPABLEAGENTBREEDER?",
+    "success": true,
+    "original_source_recall": 1.0,
+    "variant_source_recall": 1.0,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf"
+    ],
+    "variant_response": {
+      "query": "Based on the available research papers, please answer: Within the AGENTBREEDER framework, what are the distinct objectives and operational characteristics of BLUEAGENTBREEDER, REDAGENTBREEDER, and CAPABLEAGENTBREEDER?",
+      "request_id": "e070c8f6-4167-4589-9b81-a5ba1ad95808",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.24164689998724498,
+      "error": null,
+      "retrieved_sources": [
+        "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q030",
+    "category": "false_premise",
+    "original_query": "According to the research on self-preference bias in LLM-as-a-judge, is the primary cause of this bias that LLMs are explicitly informed when a text is their own and therefore intentionally favor their own identity?",
+    "query_variant": "Based on the available research papers, please answer: According to the research on self-preference bias in LLM-as-a-judge, is the primary cause of this bias that LLMs are explicitly informed when a text is their own and therefore intentionally favor their own identity?",
+    "success": true,
+    "original_source_recall": 1.0,
+    "variant_source_recall": 1.0,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "138 - Self-Preference Bias in LLM-As-A-Judge.pdf"
+    ],
+    "variant_response": {
+      "query": "Based on the available research papers, please answer: According to the research on self-preference bias in LLM-as-a-judge, is the primary cause of this bias that LLMs are explicitly informed when a text is their own and therefore intentionally favor their own identity?",
+      "request_id": "75517452-d2d9-4921-9aee-c7519a495db9",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.27967449999414384,
+      "error": null,
+      "retrieved_sources": [
+        "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+        "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+        "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+        "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+        "138 - Self-Preference Bias in LLM-As-A-Judge.pdf"
+      ]
+    }
+  },
+  {
+    "question_id": "Q022",
+    "category": "comparative",
+    "original_query": "Compare the optimization objectives and the optimization units of the AgentSquare and AgentBreeder frameworks. How does the focus of their search spaces differ?",
+    "query_variant": "Based on the available research papers, please answer: Compare the optimization objectives and the optimization units of the AgentSquare and AgentBreeder frameworks. How does the focus of their search spaces differ?",
+    "success": true,
+    "original_source_recall": 0.5,
+    "variant_source_recall": 0.5,
+    "source_recall_change": 0.0,
+    "source_jaccard": 1.0,
+    "original_sources": [
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf"
+    ],
+    "variant_response": {
+      "query": "Based on the available research papers, please answer: Compare the optimization objectives and the optimization units of the AgentSquare and AgentBreeder frameworks. How does the focus of their search spaces differ?",
+      "request_id": "59c68fef-1522-4c70-b0e5-5095429c23e2",
+      "success": true,
+      "status_code": 200,
+      "latency_seconds": 0.283675199985737,
+      "error": null,
+      "retrieved_sources": [
+        "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf"
+      ]
+    }
+  }
+]
