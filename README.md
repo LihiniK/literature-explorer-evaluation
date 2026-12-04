@@ -1,6 +1,5 @@
 # LiteratureExplorer: RAG System Evaluation
 
-**AI Engineering – Assignment 2 | University of Oulu | December 2026**
 
 ## 1. Reproduce the evaluation
 
