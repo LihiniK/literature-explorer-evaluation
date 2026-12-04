@@ -2,7 +2,117 @@
 
 **AI Engineering – Assignment 2 | University of Oulu | December 2026**
 
-## 1. Introduction
+## 1. Reproduce the evaluation
+
+This repository accompanies the Assignment 2 report. The submitted dataset and saved responses are the basis of the reported results. **Start with the offline analysis** to reproduce the tables and figures without contacting LiteratureExplorer or Lehmus AI. Fresh API evaluations are optional and can yield different scores.
+
+### 1.1 Set up the environment
+
+The original evaluation was conducted on Windows 11 with Python 3.11.16 and Ragas 0.2.15. Run the following in PowerShell from a machine with Git and Conda installed:
+
+```powershell
+git clone https://github.com/LihiniK/literature-explorer-evaluation.git
+cd literature-explorer-evaluation
+conda create -n rag_evaluation python=3.11.16 -y
+conda activate rag_evaluation
+python -m pip install -r requirements.txt
+python -m pip check
+```
+
+The dependency list was exported from the original environment; platform-specific packages may require adjustments on other operating systems. Run all module commands from the repository root.
+
+### 1.2 Reproduce the saved results offline (recommended)
+
+```powershell
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+python -m src.results_analysis
+```
+
+No API key or VPN is needed for this step. The script reads the model ID from the local configuration to locate the saved metric files. Keep `JUDGE_LLM_MODEL=wnofibsjlomanbprgbdp` when reproducing the submitted results.
+
+Expected checks: 34 dataset records, 31 Ragas-evaluated records, 155 valid metric scores and 14 cases flagged by exploratory diagnostic criteria. Six figures are regenerated in PNG and PDF formats in `results/figures/`; the consolidated workbook and failure-case CSV are written to `results/analysis/`. This reproduces the analysis of saved scores, not the LLM judgments themselves.
+
+### 1.3 Inspect the submitted evidence without API access
+
+| Deliverable | Location |
+|---|---|
+| Report | Submitted with the assignment; repository copy in `report/` if included |
+| Evaluation code | [`src/`](src/) |
+| Frozen test set | [`data/test_dataset.jsonl`](data/test_dataset.jsonl) / [`Excel version`](data/test_dataset.xlsx) |
+| Raw endpoint responses | [`data/raw_responses/`](data/raw_responses/) |
+| Collected answers and contexts | [`data/processed/evaluation_dataset.jsonl`](data/processed/evaluation_dataset.jsonl) |
+| Metric and system results | [`results/metrics/`](results/metrics/), [`results/system_tests/`](results/system_tests/) |
+| Combined analysis | [`final_evaluation_analysis.xlsx`](results/analysis/final_evaluation_analysis.xlsx) |
+
+Each answerable test record contains `question_id`, `category`, `difficulty`, `user_input`, `reference`, `expected_sources` and supporting evidence with filenames, page numbers and quotations. The `answerable` flag distinguishes the three unsupported questions. The processed evaluation records link the question IDs to the original API request IDs, responses, retrieved contexts and timing metadata. Raw request records are retained under `data/raw_responses/requests/`; the earlier exploratory responses and direct malformed-request results are stored separately. Direct error-test response bodies are in `results/system_tests/error_handling/error_handling_results.json`.
+
+The following offline example checks the question-to-response linkage and prints a selected failure case, including the retrieved passages:
+
+```python
+import json
+from pathlib import Path
+
+root = Path('.')
+def read_jsonl(path):
+    return [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
+
+questions = read_jsonl(root / 'data/test_dataset.jsonl')
+responses = read_jsonl(root / 'data/processed/evaluation_dataset.jsonl')
+assert len(questions) == len(responses) == 34
+assert len({q['question_id'] for q in questions}) == 34
+assert {q['question_id'] for q in questions} == {r['question_id'] for r in responses}
+row = next(r for r in responses if r['question_id'] == 'Q021')
+for field in ('user_input', 'reference', 'response', 'expected_sources',
+              'retrieval_metadata', 'retrieved_contexts', 'request_id'):
+    print(field, ':', row.get(field))
+raw_path = root / 'data/raw_responses/requests' / f"{row['request_id']}.json"
+print('Raw record:', raw_path, 'exists:', raw_path.is_file())
+```
+
+### 1.4 Configure authorized API access (optional)
+
+Use a separate working copy for new experiments, since scripts may update caches and overwrite output files. Set the following variables in a private `.env` using course-provided credentials:
+
+```ini
+RAG_BASE_URL=
+RAG_API_KEY=
+JUDGE_BASE_URL=
+JUDGE_API_KEY=
+JUDGE_LLM_MODEL=wnofibsjlomanbprgbdp
+JUDGE_EMBEDDING_MODEL=sxnzyzvwqxurdogkfxoe
+JUDGE_TIMEOUT_SECONDS=120
+```
+
+Lehmus AI requires the university network or VPN. Model availability can change; using a different judge constitutes a different evaluation. Never commit actual credentials or confidential endpoint URLs. The original paper collection and full extracted text are excluded from the repository; obtain the source archive through the course instructions if rebuilding the dataset.
+
+### 1.5 Run the evaluation scripts
+
+The commands below document the workflow and important parameters. They are **not required** for checking the submitted results.
+
+| Stage | Command (PowerShell) | Purpose |
+|---|---|---|
+| Catalogue | `python -m src.literature_loader` | Normalize the supplied Excel catalogue |
+| PDF extraction | `python -m src.pdf_processor` | Extract page text and inventory from `data/papers/` |
+| Test generation | `python -m src.generate_testset` | Generate and filter a new dataset (optional) |
+| Collection pilot | `python -m src.data_collection --limit 5 --previous-requests 10 --output data/processed/pilot_dataset.jsonl` | Collect five answers |
+| Ragas pilot | `python -m src.ragas_evaluation --input data/processed/pilot_dataset.jsonl --limit 2` | Check judge compatibility |
+| Full collection | `python -m src.data_collection --previous-requests 10` | Collect the frozen test set |
+| Full Ragas | `python -m src.ragas_evaluation --batch-size 4` | Evaluate answerable samples |
+| FC recovery | `python -m src.recover_factual_correctness` | Recover missing FC scores if required |
+| Discoverability pilot | `python -m src.document_coverage --limit 5 --previous-requests 10` | Check retrieval parsing |
+| Full discoverability | `python -m src.document_coverage --previous-requests 10` | Test all supplied files |
+| System tests | `python -m src.system_evaluation` | Source recall, consistency, prefix variants, follow-up, abstention and latency |
+| Error handling | `python -m src.error_handling` | Bounded malformed-request test |
+| Judge reliability | `python -m src.judge_reliability` | Repeat FC on five selected records |
+| Analysis | `python -m src.results_analysis` | Regenerate statistics and figures offline |
+
+For a new dataset, first extract the course paper archive into `data/papers/` and place the catalogue at `data/AI Engineering Literature.xlsx`. The generator refuses to overwrite an existing dataset; archive the existing JSONL and Excel files first. The submitted filtered dataset should be used for reproducing the reported evaluation rather than regenerating questions.
+
+`--limit` selects a subset; `--input` selects a collected JSONL dataset for Ragas; `--output` selects the collection output file; `--batch-size` sets the Ragas batch size; `--model` optionally selects an alternative judge ID. `--previous-requests` is a historical allowance for calls not tracked by the client, not the total number of calls made so far. The value 10 reflects the original experiment. Adjust it for actual untracked calls; `system_evaluation.py` uses a fixed allowance of ten. The three direct error-handling calls bypassed the client counter. Do not repeatedly run malformed-input tests, particularly after server errors.
+
+The original workflow used at most two concurrent LiteratureExplorer requests and four Ragas metric jobs, with caching and checkpoints. Existing cached results may be reused on rerun; an independent fresh experiment requires a separate cache/output state. No stress testing was performed. The saved Factual Correctness scores were recovered after correcting a result-column naming mismatch; successful scores from the other metrics were preserved. Exact numerical reproduction of fresh judge calls is not guaranteed.
+
+## 2. Introduction
 
 This assignment evaluates LiteratureExplorer, a retrieval-augmented generation (RAG) system that answers questions about scientific literature in AI Engineering. The objective was to assess the relevance of retrieved information, the accuracy of generated answers and the system’s performance across different question types.
 
@@ -16,7 +126,7 @@ The assignment also provided practical experience in designing a RAG evaluation 
 - How does it behave when questions require multiple papers or cannot be answered?
 - How reliable is the LLM used to evaluate the answers?
 
-## 2. Tools and models
+## 3. Tools and models
 
 | Component | Tool or model |
 |---|---|
@@ -31,7 +141,7 @@ The assignment also provided practical experience in designing a RAG evaluation 
 
 The system models are based on the assignment description. The university-provided Lehmus AI service was used for question generation, reference verification and Ragas evaluation.
 
-## 3. Implementation
+## 4. Implementation
 
 The following diagram illustrates the main stages of the evaluation pipeline.
 
@@ -52,7 +162,7 @@ flowchart TD
 
 The implementation was organized into smaller Python modules to enable independent testing of each stage, preserve intermediate results and minimize repeated API calls. The examples below illustrate the main steps. The complete scripts are available in [`src/`](src/).
 
-### 3.1 Accessing the LiteratureExplorer API
+### 4.1 Accessing the LiteratureExplorer API
 
 Two available endpoints were initially tested: `/v1/chat/completions` for generated answers and `/v1/context` for retrieved context. As the chat endpoint also provides retrieval information, it was used to collect the main evaluation dataset.
 
@@ -78,7 +188,7 @@ A reusable API client was implemented with caching, timeouts, retries and reques
 
 Complete implementation: [`src/rag_client.py`](src/rag_client.py) and [`src/config.py`](src/config.py).
 
-### 3.2 Loading the literature collection and extracting PDF text
+### 4.2 Loading the literature collection and extracting PDF text
 
 The supplied Excel file was used to identify paper titles and research categories, while the original PDFs were used to construct reference answers independently of LiteratureExplorer.
 
@@ -119,7 +229,7 @@ Three titles occurred twice in the catalogue. One numeric paper ID was also dupl
 
 Complete implementation: [`src/literature_loader.py`](src/literature_loader.py) and [`src/pdf_processor.py`](src/pdf_processor.py).
 
-### 3.3 Constructing the test dataset
+### 4.3 Constructing the test dataset
 
 Papers were selected through category-aware random sampling with seed 42. Lehmus AI generated candidate questions, reference answers and supporting quotations from the extracted passages. The quotations were checked against the source text, and a second LLM call was used to assess whether the evidence supported the reference answer.
 
@@ -137,6 +247,8 @@ The initial target was 40 questions. However, many comparative candidates did no
 
 A total of 31 out of 110 answerable candidates were accepted, including only two of 40 comparative candidates. The three unsupported questions were added separately. The accepted questions reference 32 distinct PDFs.
 
+To reduce bias toward easy questions, the questions were constructed from the supplied literature before querying LiteratureExplorer, rather than selected using its answers or scores. Technical, numerical, comparative and false-premise questions were intentionally included alongside factual questions. The filter was based on evidence support, not endpoint performance. Nevertheless, LLM-based generation and verification can favour questions that are easier to formulate or verify, and the low comparative acceptance rate leaves an important coverage gap. No claim of an unbiased or representative benchmark is made.
+
 The final dataset was saved before collecting LiteratureExplorer's answers. Each answerable record contains the question, reference answer, category, expected PDF filenames and supporting evidence with page numbers.
 
 The dataset can be inspected with Pandas:
@@ -151,7 +263,7 @@ print(questions[["question_id", "user_input", "reference"]].head())
 
 Complete implementation: [`src/generate_testset.py`](src/generate_testset.py). The final dataset is available in [JSONL](data/test_dataset.jsonl) and [Excel](data/test_dataset.xlsx) formats.
 
-### 3.4 Collecting answers and running Ragas
+### 4.4 Collecting answers and running Ragas
 
 The 34 questions were submitted to LiteratureExplorer, and the generated answers, retrieved contexts, source filenames and response times were recorded. All 34 requests succeeded. The 31 answerable questions were evaluated using five Ragas metrics, while the three unsupported questions were assessed separately for abstention.
 
@@ -202,7 +314,7 @@ During the initial evaluation, a result-column naming mismatch was identified: R
 
 Complete implementation: [`src/data_collection.py`](src/data_collection.py), [`src/ragas_evaluation.py`](src/ragas_evaluation.py) and [`src/recover_factual_correctness.py`](src/recover_factual_correctness.py).
 
-### 3.5 System-level evaluation
+### 4.5 System-level evaluation
 
 In addition to the Ragas evaluation, the following system-level experiments were conducted:
 
@@ -239,7 +351,7 @@ Complete implementation: [`src/document_coverage.py`](src/document_coverage.py),
 
 LiteratureExplorer concurrency was limited to two workers, and Ragas evaluation was limited to four concurrent metric jobs. No stress testing was performed. The accounted request total was 263, including an allowance of ten earlier requests and three direct malformed requests.
 
-## 4. Data analysis and results
+## 5. Data analysis and results
 
 Pandas and Matplotlib were used to summarize individual scores, compare question categories and visualize the results. The following example uses the saved results without calling either API.
 
@@ -272,7 +384,7 @@ plt.show()
 
 The complete [`results_analysis.py`](src/results_analysis.py) script generates six figures and a consolidated Excel workbook. It also flags questions with missing expected sources or low metric scores for further investigation.
 
-### 4.1 Overall RAG quality
+### 5.1 Overall RAG quality
 
 All five metrics were successfully calculated for all 31 answerable questions, resulting in 155 valid scores.
 
@@ -288,7 +400,7 @@ All five metrics were successfully calculated for all 31 answerable questions, r
 
 A notable finding was the difference between Faithfulness (0.8946) and Factual Correctness (0.4723). This illustrates that an answer can be supported by retrieved context while remaining incomplete or differing from the reference answer. The difference may also partly reflect judge uncertainty. These scores are metric averages, not percentages of correct answers.
 
-### 4.2 Performance by question type
+### 5.2 Performance by question type
 
 | Category | n | CP | CR | FF | AR | FC |
 |---|---:|---:|---:|---:|---:|---:|
@@ -306,7 +418,7 @@ The distribution of individual scores is shown below.
 
 ![Metric score distributions](results/figures/03_metric_distributions.png)
 
-### 4.3 Document discoverability
+### 5.3 Document discoverability
 
 | Measurement | Result |
 |---|---:|
@@ -323,7 +435,7 @@ The distribution of individual scores is shown below.
 
 The system showed strong discoverability for explicitly named papers. When the query was reduced to the paper title alone, three initially missed documents, including *Attention Is All You Need*, were recovered. This highlights the influence of query formulation on retrieval. Eight files remained undiscovered under both targeted formulations, although this does not establish that they are absent from the index.
 
-### 4.4 Latency and retrieval consistency
+### 5.4 Latency and retrieval consistency
 
 Client-side response latency was measured, and repeated title-query observations were excluded from the context latency analysis.
 
@@ -351,7 +463,7 @@ The repeated-query experiment produced a mean document-set Jaccard similarity of
 
 The two latency datasets use different questions, so their difference is not an exact measurement of generation time.
 
-### 4.5 Unsupported questions and API error handling
+### 5.5 Unsupported questions and API error handling
 
 All three unsupported questions received the response `I don't know.` Although unrelated documents were retrieved, the system did not invent the requested values. This was a useful observation about abstention, but the sample is small.
 
@@ -365,7 +477,7 @@ All three unsupported questions received the response `I don't know.` Although u
 
 The experiment was stopped after the HTTP 502 response to avoid unnecessary requests. The result suggests a possible issue with input-type validation, but the internal cause could not be determined without server logs.
 
-### 4.6 Reliability of the LLM judge
+### 5.6 Reliability of the LLM judge
 
 Factual Correctness was evaluated three additional times for five selected questions, with the local prompt cache disabled. All 15 repeated scores were valid.
 
@@ -383,7 +495,7 @@ The mean within-question standard deviation was 0.0196. However, Q001 changed fr
 
 The original evaluation was batched and used a local prompt cache, whereas the repeated evaluations were sequential with that cache disabled. The cause of the variation could not be isolated. The original aggregate score was retained rather than selectively replacing scores with more favourable ones.
 
-## 5. Recommendations
+## 6. Recommendations
 
 Based on the experimental results, the following improvements are proposed in order of priority.
 
@@ -398,7 +510,7 @@ Based on the experimental results, the following improvements are proposed in or
 
 These are proposed improvements and evaluation targets; no corresponding changes were implemented in LiteratureExplorer.
 
-## 6. Repository structure
+## 7. Repository structure
 
 ```text
 literature-explorer-evaluation/
@@ -423,70 +535,6 @@ literature-explorer-evaluation/
 ```
 
 The original PDF archive, extracted full-text documents, temporary generation cache and private `.env` are excluded from the repository. Source material and excerpts should only be shared as permitted by the course and their respective rights.
-
-## 7. How to reproduce the evaluation
-
-### Step 1 – Set up the environment
-
-```powershell
-git clone https://github.com/LihiniK/literature-explorer-evaluation.git
-cd literature-explorer-evaluation
-conda create -n rag_evaluation python=3.11.16 -y
-conda activate rag_evaluation
-python -m pip install -r requirements.txt
-```
-
-The original experiments used Windows 11 and Ragas 0.2.15. Some dependencies may need adjustment on other operating systems.
-
-### Step 2 – Reproduce the analysis offline
-
-```powershell
-Copy-Item .env.example .env
-python -m src.results_analysis
-```
-
-Run the copy command only if `.env` does not already exist. The saved results and model ID in the template are sufficient for offline analysis; actual API credentials and VPN access are not required. This is the simplest way to reproduce the reported figures and tables.
-
-### Step 3 – Configure API access (for new experiments)
-
-Set the following variables in your local `.env` using authorized course credentials:
-
-```ini
-RAG_BASE_URL=
-RAG_API_KEY=
-JUDGE_BASE_URL=
-JUDGE_API_KEY=
-JUDGE_LLM_MODEL=wnofibsjlomanbprgbdp
-JUDGE_EMBEDDING_MODEL=sxnzyzvwqxurdogkfxoe
-```
-
-The Lehmus AI service requires the university network or VPN. The original model availability may change. Keep API credentials private and do not commit `.env`.
-
-### Step 4 – Rebuild the dataset (optional)
-
-Download the original paper archive using the assignment instructions, extract it to `data/papers/` and keep the supplied Excel catalogue in `data/`.
-
-```powershell
-python -m src.literature_loader
-python -m src.pdf_processor
-python -m src.generate_testset
-```
-
-The generator refuses to overwrite an existing dataset. Archive the existing JSONL and Excel files first if intentionally rebuilding. A fixed seed controls sampling, but LLM generation can still vary. Use the submitted frozen test set to reproduce the reported experiment.
-
-### Step 5 – Run the evaluations (optional)
-
-```powershell
-python -m src.data_collection --previous-requests 10
-python -m src.ragas_evaluation
-python -m src.document_coverage --previous-requests 10
-python -m src.system_evaluation
-python -m src.error_handling
-python -m src.judge_reliability
-python -m src.results_analysis
-```
-
-These commands are listed to document the original evaluation sequence. They require authorized API access, consume requests and may overwrite results. Use a separate working copy for new experiments and adjust the historical request allowance to reflect actual untracked calls. The system evaluation script uses a fixed historical allowance of ten; update it if necessary. Direct malformed requests bypass the client budget tracker and should not be repeatedly executed. The factual correctness recovery script is only needed if the original result-column extraction issue occurs.
 
 ## 8. Main result files
 
@@ -520,7 +568,7 @@ Overall, LiteratureExplorer appears useful for initial literature exploration. H
 
 ## 11. Use of AI tools
 
-ChatGPT was used to support coding, debugging and writing. Lehmus AI was used for test set generation, reference verification and Ragas evaluation. The experiments were run locally, and the measured results are reported.
+ChatGPT was used to support evaluation planning, coding, debugging and writing. Lehmus AI was used for test set generation, reference verification and Ragas evaluation. The experiments were run locally, and the measured results are reported.
 
 ## References
 
