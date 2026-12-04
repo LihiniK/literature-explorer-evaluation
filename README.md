@@ -4,11 +4,11 @@
 
 ## 1. Introduction
 
-In this assignment, I evaluated LiteratureExplorer, a retrieval-augmented generation (RAG) system that answers questions about scientific literature in AI Engineering. My goal was to understand how well the system retrieves relevant information, generates accurate answers and handles different types of questions.
+This assignment evaluates LiteratureExplorer, a retrieval-augmented generation (RAG) system that answers questions about scientific literature in AI Engineering. The objective was to assess the relevance of retrieved information, the accuracy of generated answers and the system’s performance across different question types.
 
-Since I only had access to the system through its API, I treated it as a black box. I used Ragas for retrieval and answer quality evaluation, and implemented additional Python experiments to study document coverage, latency, retrieval consistency and error handling.
+As access was limited to the API, LiteratureExplorer was evaluated as a black box. Ragas was used to assess retrieval and answer quality, while additional Python experiments were implemented to examine document coverage, latency, retrieval consistency and error handling.
 
-Through this assignment, I wanted to learn how to design a RAG evaluation pipeline, choose suitable metrics and interpret the results critically. I focused on the following questions:
+The assignment also provided practical experience in designing a RAG evaluation pipeline, selecting appropriate metrics and critically interpreting experimental results. The evaluation focused on the following questions:
 
 - Does the system retrieve the information needed to answer a question?
 - Are the generated answers relevant, grounded and factually correct?
@@ -29,11 +29,11 @@ Through this assignment, I wanted to learn how to design a RAG evaluation pipeli
 | Programming environment | Python 3.11.16, Conda, Windows 11 |
 | Main libraries | Requests, Pandas, NumPy, OpenAI, LangChain, PyMuPDF, OpenPyXL and Matplotlib |
 
-The system models are based on the assignment description. I used the university-provided Lehmus AI service for question generation, reference verification and Ragas evaluation.
+The system models are based on the assignment description. The university-provided Lehmus AI service was used for question generation, reference verification and Ragas evaluation.
 
 ## 3. Implementation
 
-The following diagram shows the main steps of my evaluation pipeline.
+The following diagram illustrates the main stages of the evaluation pipeline.
 
 ```mermaid
 flowchart TD
@@ -50,11 +50,11 @@ flowchart TD
     I --> J
 ```
 
-I divided the implementation into smaller Python modules so that I could test each stage separately, save intermediate results and avoid repeating API calls. The examples below illustrate the main steps. The complete scripts are available in [`src/`](src/).
+The implementation was organized into smaller Python modules to enable independent testing of each stage, preserve intermediate results and minimize repeated API calls. The examples below illustrate the main steps. The complete scripts are available in [`src/`](src/).
 
 ### 3.1 Accessing the LiteratureExplorer API
 
-I first tested the two available endpoints: `/v1/chat/completions` for generated answers and `/v1/context` for retrieved context. The chat endpoint also provides retrieval information, so I used it to collect the main evaluation dataset.
+Two available endpoints were initially tested: `/v1/chat/completions` for generated answers and `/v1/context` for retrieved context. As the chat endpoint also provides retrieval information, it was used to collect the main evaluation dataset.
 
 ```python
 from src.config import load_rag_config
@@ -74,13 +74,13 @@ finally:
     client.close()
 ```
 
-I implemented a reusable API client with caching, timeouts, retries and request-budget tracking. This helped avoid sending unnecessary requests during development. The example uses the historical allowance from my original experiment; adjust it to account for actual earlier requests when running new experiments.
+A reusable API client was implemented with caching, timeouts, retries and request-budget tracking to minimize unnecessary requests during development. The example uses the historical request allowance from the original experiment; this should be adjusted to account for actual earlier requests when running new experiments.
 
 Complete implementation: [`src/rag_client.py`](src/rag_client.py) and [`src/config.py`](src/config.py).
 
 ### 3.2 Loading the literature collection and extracting PDF text
 
-I used the supplied Excel file to identify paper titles and research categories, and the original PDFs to construct reference answers independently of LiteratureExplorer.
+The supplied Excel file was used to identify paper titles and research categories, while the original PDFs were used to construct reference answers independently of LiteratureExplorer.
 
 ```powershell
 python -m src.literature_loader
@@ -115,15 +115,15 @@ The original paper archive must be extracted locally before running this example
 | Extracted words | 3,018,149 |
 | Documents with at least one empty extracted page | 5 |
 
-Three titles occurred twice in the catalogue. One numeric paper ID was also duplicated. I therefore used PDF filenames for source-level evaluation rather than relying only on the catalogue IDs.
+Three titles occurred twice in the catalogue. One numeric paper ID was also duplicated. PDF filenames were therefore used for source-level evaluation rather than relying solely on catalogue IDs.
 
 Complete implementation: [`src/literature_loader.py`](src/literature_loader.py) and [`src/pdf_processor.py`](src/pdf_processor.py).
 
 ### 3.3 Constructing the test dataset
 
-I used category-aware random sampling with seed 42 to select papers. Lehmus AI generated candidate questions, reference answers and supporting quotations from the extracted passages. The quotations were checked against the source text, and a second LLM call checked whether the evidence supported the reference answer.
+Papers were selected through category-aware random sampling with seed 42. Lehmus AI generated candidate questions, reference answers and supporting quotations from the extracted passages. The quotations were checked against the source text, and a second LLM call was used to assess whether the evidence supported the reference answer.
 
-I initially planned to generate 40 questions. However, many comparative candidates did not pass the evidence checks. I decided to keep the 34-question dataset rather than accept questions with insufficient supporting evidence. This reduced the size of the comparative category, which I consider a limitation of my evaluation.
+The initial target was 40 questions. However, many comparative candidates did not pass the evidence checks. The final dataset of 34 questions was retained rather than accepting questions with insufficient supporting evidence. The resulting small comparative category is a limitation of the evaluation.
 
 | Question type | Planned | Final |
 |---|---:|---:|
@@ -153,9 +153,9 @@ Complete implementation: [`src/generate_testset.py`](src/generate_testset.py). T
 
 ### 3.4 Collecting answers and running Ragas
 
-I sent the 34 questions to LiteratureExplorer and saved its answers, retrieved contexts, source filenames and response times. All 34 requests succeeded. I evaluated the 31 answerable questions using five Ragas metrics. The three unsupported questions were evaluated separately for abstention.
+The 34 questions were submitted to LiteratureExplorer, and the generated answers, retrieved contexts, source filenames and response times were recorded. All 34 requests succeeded. The 31 answerable questions were evaluated using five Ragas metrics, while the three unsupported questions were assessed separately for abstention.
 
-| Metric | What I wanted to measure |
+| Metric | Evaluation objective |
 |---|---|
 | Context Precision (CP) | Whether relevant chunks are ranked ahead of irrelevant chunks |
 | Context Recall (CR) | Whether retrieved information supports the reference answer |
@@ -198,13 +198,13 @@ print(result.to_pandas())
 
 This example requires authorized Lehmus AI access and consumes judge requests. The full script evaluates in batches and saves checkpoints, so completed scores can be reused.
 
-During the first run, I encountered a result-column naming mismatch: Ragas returned `factual_correctness(mode=f1)`, but my code expected `factual_correctness`. I corrected the extraction and recalculated only the missing scores, keeping the other four metrics unchanged.
+During the initial evaluation, a result-column naming mismatch was identified: Ragas returned `factual_correctness(mode=f1)`, whereas the implementation expected `factual_correctness`. The extraction logic was corrected, and only the missing scores were recalculated, preserving the results of the other four metrics.
 
 Complete implementation: [`src/data_collection.py`](src/data_collection.py), [`src/ragas_evaluation.py`](src/ragas_evaluation.py) and [`src/recover_factual_correctness.py`](src/recover_factual_correctness.py).
 
 ### 3.5 System-level evaluation
 
-Besides Ragas, I performed the following experiments:
+In addition to the Ragas evaluation, the following system-level experiments were conducted:
 
 | Experiment | Test design |
 |---|---|
@@ -237,11 +237,11 @@ These are illustrative sets, not experimental observations. In the actual implem
 
 Complete implementation: [`src/document_coverage.py`](src/document_coverage.py), [`src/system_evaluation.py`](src/system_evaluation.py), [`src/error_handling.py`](src/error_handling.py) and [`src/judge_reliability.py`](src/judge_reliability.py).
 
-I limited LiteratureExplorer concurrency to two workers and Ragas to four concurrent metric jobs. No stress testing was performed. The accounted request total was 263, including an allowance of ten earlier requests and three direct malformed requests.
+LiteratureExplorer concurrency was limited to two workers, and Ragas evaluation was limited to four concurrent metric jobs. No stress testing was performed. The accounted request total was 263, including an allowance of ten earlier requests and three direct malformed requests.
 
 ## 4. Data analysis and results
 
-I used Pandas and Matplotlib to summarize the individual scores, compare question categories and visualize the results. The following example uses the saved results without calling either API.
+Pandas and Matplotlib were used to summarize individual scores, compare question categories and visualize the results. The following example uses the saved results without calling either API.
 
 ```python
 import pandas as pd
@@ -286,7 +286,7 @@ All five metrics were successfully calculated for all 31 answerable questions, r
 
 ![Overall Ragas metrics](results/figures/01_overall_ragas_metrics.png)
 
-What surprised me was the difference between Faithfulness (0.8946) and Factual Correctness (0.4723). I learned that an answer can be supported by the retrieved context but still be incomplete or disagree with the reference answer. The difference may also partly reflect judge uncertainty. These scores are metric averages, not percentages of correct answers.
+A notable finding was the difference between Faithfulness (0.8946) and Factual Correctness (0.4723). This illustrates that an answer can be supported by retrieved context while remaining incomplete or differing from the reference answer. The difference may also partly reflect judge uncertainty. These scores are metric averages, not percentages of correct answers.
 
 ### 4.2 Performance by question type
 
@@ -321,11 +321,11 @@ The distribution of individual scores is shown below.
 
 ![Document discoverability](results/figures/04_document_coverage.png)
 
-I found that the system was good at retrieving explicitly named papers. When I changed the query to the paper title alone, three initially missed documents, including *Attention Is All You Need*, were recovered. This helped me understand how query formulation can affect retrieval. Eight files remained undiscovered under both targeted formulations, but I cannot conclude that they are absent from the index.
+The system showed strong discoverability for explicitly named papers. When the query was reduced to the paper title alone, three initially missed documents, including *Attention Is All You Need*, were recovered. This highlights the influence of query formulation on retrieval. Eight files remained undiscovered under both targeted formulations, although this does not establish that they are absent from the index.
 
 ### 4.4 Latency and retrieval consistency
 
-I measured client-side response latency and removed repeated title-query observations from the context latency analysis.
+Client-side response latency was measured, and repeated title-query observations were excluded from the context latency analysis.
 
 | Endpoint | n | Mean (s) | Median (s) | P25–P75 (s) | P95 (s) |
 |---|---:|---:|---:|---:|---:|
@@ -363,11 +363,11 @@ All three unsupported questions received the response `I don't know.` Although u
 | Empty retrieval query | Not tested |
 | Missing retrieval query | Not tested |
 
-I stopped the experiment after the HTTP 502 response to avoid unnecessary requests. The result suggests a possible issue with input-type validation, but the internal cause could not be determined without server logs.
+The experiment was stopped after the HTTP 502 response to avoid unnecessary requests. The result suggests a possible issue with input-type validation, but the internal cause could not be determined without server logs.
 
 ### 4.6 Reliability of the LLM judge
 
-I repeated Factual Correctness three times for five selected questions, disabling the local prompt cache. All 15 repeated scores were valid.
+Factual Correctness was evaluated three additional times for five selected questions, with the local prompt cache disabled. All 15 repeated scores were valid.
 
 | Question | Original | Run 1 | Run 2 | Run 3 |
 |---|---:|---:|---:|---:|
@@ -381,11 +381,11 @@ I repeated Factual Correctness three times for five selected questions, disablin
 
 The mean within-question standard deviation was 0.0196. However, Q001 changed from 0.67 in the original evaluation to a mean of 0.9067 in the repeated evaluation. Its generated answer appears to contain the six requested dimensions and correctly identify the five agent-related dimensions. This illustrates why an LLM score should not automatically be treated as ground truth.
 
-The original evaluation was batched and used a local prompt cache, whereas the repeated evaluations were sequential with that cache disabled. I cannot isolate the cause of the variation. I kept the original aggregate score rather than replacing selected scores with more favourable ones.
+The original evaluation was batched and used a local prompt cache, whereas the repeated evaluations were sequential with that cache disabled. The cause of the variation could not be isolated. The original aggregate score was retained rather than selectively replacing scores with more favourable ones.
 
 ## 5. Recommendations
 
-Based on the results, I would prioritize the following improvements.
+Based on the experimental results, the following improvements are proposed in order of priority.
 
 | Priority | Suggested improvement | How to evaluate it |
 |---|---|---|
@@ -396,7 +396,7 @@ Based on the results, I would prioritize the following improvements.
 | Medium | Validate request schemas before processing | Return informative HTTP 4xx responses for malformed requests |
 | Lower | Detect insufficient or irrelevant evidence | Preserve correct abstention while reducing irrelevant retrieval and incorrect refusals |
 
-These are proposed improvements and evaluation targets, not changes that I implemented in LiteratureExplorer.
+These are proposed improvements and evaluation targets; no corresponding changes were implemented in LiteratureExplorer.
 
 ## 6. Repository structure
 
@@ -510,17 +510,17 @@ PDF extraction and fuzzy title matching may also introduce errors. Eleven eligib
 
 Finally, the experiments were conducted under a limited workload without internal logs or stress testing. The query variants were simple instruction-prefix modifications, and only three malformed requests were tested. The judge repeatability experiment measured consistency rather than agreement with human judgments.
 
-## 10. Conclusion and what I learned
+## 10. Conclusion and learning outcomes
 
-From this evaluation, I found that LiteratureExplorer is fast and generally effective at retrieving explicitly named scientific papers. It also showed relatively high Faithfulness and stable document retrieval in the repeated-query tests. However, the low Factual Correctness score and the failures on both comparative questions suggest that more work is needed on answer completeness and multi-document retrieval.
+The evaluation indicates that LiteratureExplorer is fast and generally effective at retrieving explicitly named scientific papers. Relatively high Faithfulness and stable document retrieval were also observed in the repeated-query tests. However, the low Factual Correctness score and the failures on both comparative questions highlight potential areas for improvement in answer completeness and multi-document retrieval.
 
-I also learned that evaluating a RAG system requires more than a single score. Document-level retrieval, passage relevance, answer grounding and factual agreement measure different aspects of performance. The variability of the LLM judge is another important factor to consider when interpreting the results.
+A key learning outcome of this assignment was the importance of evaluating RAG systems using multiple complementary metrics rather than relying on a single score. Document-level retrieval, passage relevance, answer grounding and factual agreement capture different aspects of performance. The observed variability of the LLM judge also emphasizes the need for careful interpretation of automated evaluation results.
 
-Overall, I would consider LiteratureExplorer useful for initial literature exploration, but I would still verify its answers against the original papers, especially for complex scientific questions.
+Overall, LiteratureExplorer appears useful for initial literature exploration. However, verification against the original papers is recommended, particularly for complex scientific questions.
 
 ## 11. Use of AI tools
 
-I used ChatGPT to help with evaluation planning, coding, debugging and writing. I used Lehmus AI for test set generation, reference verification and Ragas evaluation. I ran the experiments locally and reported the measured results.
+ChatGPT was used to support coding, debugging and writing. Lehmus AI was used for test set generation, reference verification and Ragas evaluation. The experiments were run locally, and the measured results are reported.
 
 ## References
 
